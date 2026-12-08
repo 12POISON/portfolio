@@ -7,7 +7,7 @@
 /* Hallmark · waive 8 · section order kept from the existing page · compositions rebuilt inside the kept sequence on purpose */
 /* Hallmark · dropped OS-window title bars, traffic-light dots and the fixed corner frame · 47a names the chrome; filenames kept as panel headings */
 /* Hallmark · reworded em dashes to commas and colons in visible copy · 19 names the dash; facts unchanged */
-/* Hallmark · hero-review: in-thread · Stage visual height resolved by the edge bleed, settled capture verified */
+/* Hallmark · hero-review: in-thread · Stage visual contained inside the hero boundary, settled capture verified */
 /* Hallmark · finish-review: subagent · 6 findings · 6 resolved · ship scoped to scored fixes */
 /* Hallmark · dismissed 23 · the trace rules are two-pixel live lines under each figure strip, never a fill */
 @import "tailwindcss";
@@ -516,19 +516,25 @@ html.menu-open {
 .hero-win {
   margin: 0;
   min-width: 0;
-  /* Stage bleed: the landscape artwork is wider than its track so it
-     stands 60% of the screen tall and runs off the right edge */
-  width: min(980px, 72vw);
-  justify-self: start;
+  /* Contained Stage artwork: the full frame stays inside its track and
+     the hero's right padding boundary at every viewport width. */
+  width: 100%;
+  max-width: 100%;
+  justify-self: stretch;
 }
 .hero-img-wrap {
   border: 1px solid var(--color-rule);
   background: var(--color-paper-2);
   padding: 10px;
   color: var(--color-ink);
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
 }
 .hero-img {
+  display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
 }
 
@@ -1728,8 +1734,8 @@ a.footer-link:hover {
 @media (max-height: 520px) and (orientation: landscape) {
   .hero-win {
     justify-self: end;
-    width: min(560px, 92vw, calc((100vh - 190px) * 1.75));
-    width: min(560px, 92vw, calc((100svh - 190px) * 1.75));
+    width: min(560px, 100%, calc((100vh - 190px) * 1.75));
+    width: min(560px, 100%, calc((100svh - 190px) * 1.75));
   }
 }
 

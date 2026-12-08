@@ -175,7 +175,7 @@ A blue-tinted night palette with one amber signal voice and a single light band 
 
 A single long page of semantic sections inside a `clamp(20px, 4vw, 64px)` page pad, with chapters capped at 1240px and case pages at 1100px. The theme container is 1440px on a 64px gutter with 32px column gaps; gutter and section gaps step down at 60rem and 40rem (144px section gap to 96px, then 72px). Section rhythm is generous and measured: 120px / 144px / 176px gaps, chapter padding clamp(48px, 9vh, 104px).
 
-The hero is a Stage: type on the left five columns and the dithered artwork bleeding off the right edge (wider than its track, overflow clipped), over faint channel lanes every 96px, minimum 100svh. Below 900px the hero and the two-column grids stack to one column and the artwork centers at its readable width. At 640px the stat, commit-counter, and footer columns go single-column; at 400px the nav sheds its buttons. Landscape phones, notch insets (safe-area padding on nav, hero, chapters, case, and menu), short-landscape caps, and coarse-pointer 44px targets are all part of the layout contract: every surface works from small phones to ultrawide, by touch or mouse.
+The hero is a Stage: type on the left five columns and the dithered artwork contained inside its right-hand track and the hero padding, over faint channel lanes every 96px, minimum 100svh. Below 900px the hero and the two-column grids stack to one column and the artwork centers at its readable width. At 640px the stat, commit-counter, and footer columns go single-column; at 400px the nav sheds its buttons. Landscape phones, notch insets (safe-area padding on nav, hero, chapters, case, and menu), short-landscape caps, and coarse-pointer 44px targets are all part of the layout contract: every surface works from small phones to ultrawide, by touch or mouse.
 
 ## Elevation & Depth
 
@@ -187,7 +187,7 @@ Flat. The card shadow token is `none`, and depth is carried by tonal steps (nigh
 
 ## Shapes
 
-Square corners everywhere the eye lands: the card radius token is 0px, buttons and chips are bordered rectangles, and panels are hairline-bordered blocks with a filename heading row. The theme also defines a pill radius token, but the built surfaces stay square. Geometry is ruled, not rounded: 1px hairlines divide lanes, 2px amber traces sweep across hovered rows, and 3px amber rules sit under every proof figure. Artwork bleeds off the stage edge and is clipped by the hero rather than framed into the grid.
+Square corners everywhere the eye lands: the card radius token is 0px, buttons and chips are bordered rectangles, and panels are hairline-bordered blocks with a filename heading row. The theme also defines a pill radius token, but the built surfaces stay square. Geometry is ruled, not rounded: 1px hairlines divide lanes, 2px amber traces sweep across hovered rows, and 3px amber rules sit under every proof figure. Artwork sits inside its framed track at the stage edge; the full border stays within the hero boundary.
 
 ## Components
 
@@ -218,7 +218,7 @@ Square corners everywhere the eye lands: the card radius token is 0px, buttons a
 
 ### Signature Components
 
-- **Hero Visual Panel:** The Creation of Adam clip (muted looping MP4, grayscale poster frame, live 1-bit filter) in a hairline frame under the hero actions, with its own pause control; the dithered hand-orb bleeds off the stage edge opposite it.
+- **Hero Visual Panel:** The Creation of Adam clip (muted looping MP4, grayscale poster frame, live 1-bit filter) in a hairline frame under the hero actions, with its own pause control; the dithered hand-orb sits framed inside its track opposite it.
 - **Stat and Case Figures:** Huge tabular mono values (stat clamp(48px, 9vw, 140px); case clamp(40px, 6vw, 96px)) each carrying a full-width 3px amber rule directly beneath the glyphs, then unit and label in body-face small text. The rule is part of the figure, never decoration beside it.
 - **Work Row and README Dropdown:** Index rows in a named grid (number, name, line, meta, status, case link) separated by hairlines. Hover or focus-within inverts the row to ink and sweeps the 2px amber trace along its bottom edge (scaleX, 220ms ease-out). The README unfolds as an absolute black panel beneath the hovered row (night-ground fill, 1px ink border, scroll capped at min(480px, 62dvh)) so rows below never shift; on touch devices a full-width tap strip unfolds the same panel instead of hover. The case link stays legible in both states.
 - **Section Foot Folios:** A dim small line at the foot of the proof sections states its source and freshness (the résumé-and-repos line, the GitHub sync line, the cache and snapshot line). It is the receipt under each channel, set in the body face at label size.
