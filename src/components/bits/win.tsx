@@ -20,10 +20,12 @@ export default function Win({
 }) {
   return (
     <div className={`win ${className}`}>
-      <div className="win-bar">
-        <span className="mono win-title">{title}</span>
-        <span className="mono win-meta">{meta ?? ""}</span>
-      </div>
+      {(title || meta) && (
+        <div className="win-bar">
+          <span className="mono win-title">{title}</span>
+          <span className="mono win-meta">{meta ?? ""}</span>
+        </div>
+      )}
       <div className={`win-body ${bodyClass}`}>{children}</div>
     </div>
   );

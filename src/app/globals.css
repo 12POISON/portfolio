@@ -530,6 +530,10 @@ html.menu-open {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
 }
+/* headless portrait panel: the photo takes the full row */
+.who-portrait .win:not(:has(.win-bar)) {
+  grid-template-rows: minmax(0, 1fr);
+}
 .who-portrait .win-body {
   display: grid;
   grid-template-rows: minmax(0, 1fr);

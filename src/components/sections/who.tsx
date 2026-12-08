@@ -24,7 +24,7 @@ export default function Who() {
 
       <div className="who-grid">
         <div className="who-portrait" data-reveal>
-          <Win title="portrait.pcx" meta="1-bit, Bayer-8">
+          <Win title="" meta="">
             <DitherImg
               name="portrait-id"
               alt="dithered 1-bit ID-style portrait"
@@ -34,7 +34,7 @@ export default function Who() {
         </div>
 
         <div className="who-right">
-          <Win title="who.dat" meta="Ego and record, unedited">
+          <Win title="who.dat">
             <p className="mono win-sec">Ambition</p>
             <ol className="principles principles-sm">
               <li className="principle">
