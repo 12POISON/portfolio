@@ -30,7 +30,6 @@ const WINDOWS: Record<EggId, { title: string; body: React.ReactNode }> = {
     title: "alt_node.pid",
     body: (
       <pre>{`$ ssh alt_node@12POISON
-> archvision-ai-uml lives here.
 > the other account exists.`}</pre>
     ),
   },

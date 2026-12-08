@@ -1,7 +1,7 @@
 # WHITEJACK5
 
-> Applied AI engineer and full-stack builder. Navi Mumbai, India. B.Tech Computer
-> Engineering — AI & ML specialization (2024–2028). I turn messy data and product
+> Applied AI engineer and full-stack builder. Navi Mumbai, India. B.Tech in
+> Artificial Intelligence & ML (2024–2028). I turn messy data and product
 > ideas into systems that are measurable and explainable — fraud risk engines,
 > calibrated models, and the interfaces that make them usable.
 
@@ -20,8 +20,6 @@
 - RegRAG — citation-grounded QA over RBI regulation; verbatim quotes verified by
   code; refuses when the corpus does not support the answer. (building, D2/20)
   https://github.com/WHITEJACK5/RegRAG
-- ArchVision AI — natural language / OpenAPI / SQL DDL → UML diagrams, 300 ms
-  two-way sync, budgeted GPT-4o/Claude copilot. https://github.com/12POISON/ARCHvision-AI-uml
 ## Recognition
 - Arohan 2.0 — national-level hackathon (2025): 4th place
 - GitHub Pull Shark ×2 · 9 public repos · GPA 8.8/10.0

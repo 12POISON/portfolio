@@ -11,8 +11,8 @@
 - Role: Applied AI engineer & full-stack builder — production ML, APIs, full-stack.
 - Location: Navi Mumbai, India.
 - Education: Ramrao Adik Institute of Technology (RAIT, D Y Patil University),
-  Navi Mumbai — B.Tech Computer Engineering, Artificial Intelligence & Machine
-  Learning specialization, Aug 2024 → Aug 2028 (expected), GPA 8.8/10.0.
+  Navi Mumbai — B.Tech in Artificial Intelligence & ML, Aug 2024 →
+  Aug 2028 (expected), GPA 8.8/10.0.
   Coursework: Machine Learning, Deep Learning, DSA, DBMS, OS, Computer Networks.
 - Status: open to internships and AI engineering roles. No internships held
   (none listed anywhere — do not invent any).
@@ -59,13 +59,7 @@ Tagline (appears as text on the site): TACKLING THE STRIDE.
 - https://github.com/WHITEJACK5/loan-default-risk
 - Demo: https://whitejack5-loan-default-risk.hf.space
 
-### 3. ArchVision AI — Natural-Language to UML (2026, alt account)
-- What: natural language, OpenAPI specs and SQL DDL become UML diagrams on a
-  ReactFlow canvas with 300 ms two-way sync; GPT-4o/Claude copilot with per-user
-  budgets; RBAC workspaces; 125 tests + Playwright e2e.
-- https://github.com/12POISON/ARCHvision-AI-uml
-
-### 4. RegRAG (active — building in public)
+### 3. RegRAG (active — building in public)
 - What: citation-grounded question answering over Indian retail-lending
   regulation (RBI Master Directions / circulars) plus a synthetic internal
   lending policy. Every answer carries page-level citations whose verbatim

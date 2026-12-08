@@ -29,7 +29,7 @@ export const OWNER = {
     school: "Ramrao Adik Institute of Technology (RAIT)",
     system: "D Y Patil University",
     place: "Navi Mumbai",
-    course: "B.Tech Computer Engineering, Artificial Intelligence & Machine Learning",
+    course: "B.Tech in Artificial Intelligence & ML",
     span: "2024.08 to 2028.08",
     gpa: "8.8 / 10.0",
     coursework: ["Machine Learning", "Deep Learning", "DSA", "DBMS", "OS", "Computer Networks"],
@@ -39,7 +39,7 @@ export const OWNER = {
     linkedin: "https://www.linkedin.com/in/devireddybharadwaja",
     leetcode: "https://leetcode.com/u/devireddy5",
     instagram: "https://www.instagram.com/futurebug5",
-    alt: "https://github.com/12POISON", // ArchVision lives here, easter-egg lore
+    alt: "https://github.com/12POISON", // alt account, easter-egg lore
   },
   hud: {
     coords: "19.03N 73.01E, Navi Mumbai",
@@ -143,38 +143,8 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: "archvision",
-    num: "03",
-    name: "ARCHVISION AI",
-    year: "2026",
-    stack: "Next.js, ReactFlow, Prisma, PostgreSQL",
-    line: "Natural language and OpenAPI specs become UML diagrams with 300 ms two-way sync.",
-    status: "Alt node, 12POISON",
-    repo: "https://github.com/12POISON/ARCHvision-AI-uml",
-    caseStudy: {
-      problem: [
-        "Teams describe architectures in prose that nobody can maintain, diagrams drift from reality within a sprint.",
-      ],
-      approach: [
-        "Natural language, OpenAPI specs and SQL DDL become editable UML on a ReactFlow canvas.",
-        "300 ms two-way sync between diagram and spec; GPT-4o / Claude copilot with per-user budgets under RBAC workspaces.",
-        "125 tests plus Playwright end-to-end cover the round-trips.",
-      ],
-      numbers: [
-        { v: "300", k: "ms · two-way sync" },
-        { v: "125", k: "tests · + e2e" },
-        { v: "2-WAY", k: "spec ⇄ canvas" },
-        { v: "RBAC", k: "budgeted copilot access" },
-      ],
-      limits: [
-        "Large polyglot repos exceed the copilot's per-user budget by design.",
-        "UML fidelity is only as good as the spec language it reads, garbage in, arcs out.",
-      ],
-    },
-  },
-  {
     slug: "regrag",
-    num: "04",
+    num: "03",
     name: "REGRAG",
     year: "2026",
     stack: "Python, retrieval, evaluation",
@@ -248,7 +218,7 @@ export const TOOLBOX: {
 export type LogEntry = { d: string; t: string; m: string };
 
 export const LOG: LogEntry[] = [
-  { d: "2024.08", t: "Enrollment, B.Tech Computer Engineering, AI & ML", m: `${OWNER.education.school}, Navi Mumbai` },
+  { d: "2024.08", t: "Enrollment, B.Tech in Artificial Intelligence & ML", m: `${OWNER.education.school}, Navi Mumbai` },
   { d: "2025", t: "Arohan 2.0, 4th place", m: "National-level hackathon" },
   { d: "2026", t: "LabourLink built", m: "Workers' welfare platform, five role portals" },
   { d: "2026", t: "TRACER ships, Razorpay Buildathon", m: "53 ms p50, 18 rps, hash-chained ledger" },
