@@ -108,7 +108,7 @@ components:
 
 **Creative North Star: "The Telemetry Strip"**
 
-One huge figure conducts each strip: claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters.
+Claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters.
 
 The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.
 
@@ -127,7 +127,7 @@ A blue-tinted night palette with one amber signal voice and a single light band 
 
 ### Primary
 
-- **Amber Signal** (oklch(76% 0.15 78)): The only chromatic accent on the night surfaces. It appears as the 2px rule under each hero metric strip, the 3px rule under stat and case figures, the sweep under a hovered work row, the signal status line, text selection, and caret. **Amber Focus** (oklch(74% 0.17 78)) is its sibling for the instant `:focus-visible` outline (2px solid, 3px offset).
+- **Amber Signal** (oklch(76% 0.15 78)): The only chromatic accent on the night surfaces. It appears as lane rules in the hero, the 3px rule under stat and case figures, the sweep under a hovered work row, the signal status line, text selection, and caret. **Amber Focus** (oklch(74% 0.17 78)) is its sibling for the instant `:focus-visible` outline (2px solid, 3px offset).
 
 ### Secondary
 
@@ -163,7 +163,7 @@ A blue-tinted night palette with one amber signal voice and a single light band 
 - **Title** (700, clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem), line-height 1.2): Subsection heads, including case block heads above their hairline rule.
 - **Body** (400, 1rem, line-height 1.65): Reading text. Leads use `--text-lead` (clamp(1.125rem, 0.35vw + 1rem, 1.375rem)) capped near 38ch in the hero; case paragraphs run 17px capped at 66ch.
 - **Label** (400, 0.875rem, line-height 1.45): Small UI labels, meta lanes, and footnotes, set in the body face, sentence case, untracked. The legacy `.mono` class name now sets this body-face label style.
-- **Figure** (JetBrains Mono, tabular-nums): Numbers with proof attached: hero strip values (clamp(20px, 2vw, 28px)), stat figures (clamp(48px, 9vw, 140px), line-height 0.9), case numbers (clamp(40px, 6vw, 96px), line-height 0.9), boot and event logs, README code, and the mailto field.
+- **Figure** (JetBrains Mono, tabular-nums): Numbers with proof attached: stat figures (clamp(48px, 9vw, 140px), line-height 0.9), case numbers (clamp(40px, 6vw, 96px), line-height 0.9), boot and event logs, README code, and the mailto field.
 
 ### Named Rules
 
@@ -187,7 +187,7 @@ Flat. The card shadow token is `none`, and depth is carried by tonal steps (nigh
 
 ## Shapes
 
-Square corners everywhere the eye lands: the card radius token is 0px, buttons and chips are bordered rectangles, and panels are hairline-bordered blocks with a filename heading row. The theme also defines a pill radius token, but the built surfaces stay square. Geometry is ruled, not rounded: 1px hairlines divide lanes, 2px amber traces run under strips and sweep across hovered rows, and 3px amber rules sit under every proof figure. Artwork bleeds off the stage edge and is clipped by the hero rather than framed into the grid.
+Square corners everywhere the eye lands: the card radius token is 0px, buttons and chips are bordered rectangles, and panels are hairline-bordered blocks with a filename heading row. The theme also defines a pill radius token, but the built surfaces stay square. Geometry is ruled, not rounded: 1px hairlines divide lanes, 2px amber traces sweep across hovered rows, and 3px amber rules sit under every proof figure. Artwork bleeds off the stage edge and is clipped by the hero rather than framed into the grid.
 
 ## Components
 
@@ -218,7 +218,7 @@ Square corners everywhere the eye lands: the card radius token is 0px, buttons a
 
 ### Signature Components
 
-- **Metric Channel Strip (hero):** Four strips, each pairing a tabular mono figure (112px column) with its lowercase label over a faint lane border, closed by a full-width 2px amber rule. The strips sit on the hero's 96px channel lanes under the lede and actions.
+- **Hero Visual Panel:** The Creation of Adam clip (muted looping MP4, grayscale poster frame, live 1-bit filter) in a hairline frame under the hero actions, with its own pause control; the dithered hand-orb bleeds off the stage edge opposite it.
 - **Stat and Case Figures:** Huge tabular mono values (stat clamp(48px, 9vw, 140px); case clamp(40px, 6vw, 96px)) each carrying a full-width 3px amber rule directly beneath the glyphs, then unit and label in body-face small text. The rule is part of the figure, never decoration beside it.
 - **Work Row and README Dropdown:** Index rows in a named grid (number, name, line, meta, status, case link) separated by hairlines. Hover or focus-within inverts the row to ink and sweeps the 2px amber trace along its bottom edge (scaleX, 220ms ease-out). The README unfolds as an absolute black panel beneath the hovered row (night-ground fill, 1px ink border, scroll capped at min(480px, 62dvh)) so rows below never shift; on touch devices a full-width tap strip unfolds the same panel instead of hover. The case link stays legible in both states.
 - **Section Foot Folios:** A dim small line at the foot of the proof sections states its source and freshness (the résumé-and-repos line, the GitHub sync line, the cache and snapshot line). It is the receipt under each channel, set in the body face at label size.

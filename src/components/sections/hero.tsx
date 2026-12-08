@@ -1,7 +1,8 @@
 import DitherImg from "@/components/bits/dither-img";
+import HeroVisual from "@/components/bits/hero-visual";
 import LiveClock from "@/components/bits/live-clock";
 import ScrambleText from "@/components/bits/scramble-text";
-import { OWNER, PROJECTS } from "@/lib/content";
+import { OWNER } from "@/lib/content";
 
 // 00 — HERO (Stage): headline, one sentence and the two real actions on
 // columns 1 to 5; the dithered hand-and-orb on columns 7 to 12. No name,
@@ -30,16 +31,7 @@ export default function Hero() {
             Résumé
           </a>
         </div>
-        <div className="hero-strips" data-hero-bit>
-          {PROJECTS.slice(0, 4).map((p) => (
-            <div className="hero-strip" key={p.slug}>
-              <span className="hero-strip-v">{p.caseStudy.numbers[0].v}</span>
-              <span className="hero-strip-k mono">
-                {p.name}: {p.caseStudy.numbers[0].k}
-              </span>
-            </div>
-          ))}
-        </div>
+        <HeroVisual />
         <p className="hero-meta mono" data-hero-bit>
           <LiveClock />
         </p>

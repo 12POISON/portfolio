@@ -94,11 +94,11 @@
       "css": ".ds-mailto { display: grid; gap: 8px; font-family: Archivo, sans-serif; } .ds-mailto-label { color: var(--ink-dim, oklch(78% 0.015 250)); font-size: 14px; } .ds-mailto-input { background: var(--color-paper, oklch(12% 0.02 250)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); font-family: JetBrains Mono, monospace; font-size: 14px; min-height: 48px; padding: 10px; border-radius: 0; resize: vertical; } .ds-mailto-input:focus-visible { outline: 2px solid var(--color-focus, oklch(74% 0.17 78)); outline-offset: 0; }"
     },
     {
-      "name": "Metric Channel Strip",
+      "name": "Hero Visual Panel",
       "kind": "custom",
-      "description": "Hero signature: one tabular figure conducting its lane, closed by a full-width amber trace rule.",
-      "html": "<dl class='ds-strip'><div class='ds-strip-row'><dt class='ds-strip-v'>53 ms</dt><dd class='ds-strip-k'>p50 fraud-risk latency, scored live</dd></div></dl>",
-      "css": ".ds-strip { margin: 0; border-top: 1px solid var(--color-rule, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; } .ds-strip-row { position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 9px 0 11px; border-bottom: 1px solid var(--color-rule-faint, oklch(95% 0.01 240 / 0.07)); } .ds-strip-row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--color-accent, oklch(76% 0.15 78)); } .ds-strip-v { margin: 0; font-family: JetBrains Mono, monospace; font-variant-numeric: tabular-nums; font-size: clamp(20px, 2vw, 28px); color: var(--color-ink, oklch(95% 0.01 240)); white-space: nowrap; } .ds-strip-k { margin: 0; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-transform: lowercase; }"
+      "description": "Hero visual: the Creation of Adam clip quantized live to 1-bit inside a hairline frame, poster frame and pause control included.",
+      "html": "<figure class='ds-herovis'><video muted loop playsinline poster='creation-adam-poster.jpg' src='creation-adam.mp4'></video><button type='button'>Pause</button></figure>",
+      "css": ".ds-herovis { position: relative; margin: 0; border: 1px solid var(--color-rule, oklch(31% 0.02 250)); background: var(--color-paper-2, oklch(17% 0.022 250)); padding: 10px; } .ds-herovis video { width: 100%; height: auto; display: block; filter: grayscale(1) url(#wj-onebit) contrast(1.06); } .ds-herovis button { position: absolute; right: 12px; bottom: 12px; min-height: 40px; padding: 0 14px; background: var(--color-paper, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule-2, oklch(48% 0.025 250)); font-family: Archivo, sans-serif; }"
     },
     {
       "name": "Stat Figure",
@@ -124,7 +124,7 @@
   ],
   "narrative": {
     "northStar": "The Telemetry Strip",
-    "overview": "One huge figure conducts each strip: claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters. The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.",
+    "overview": "Claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters. The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.",
     "keyCharacteristics": [
       "Deep blue-black ground with a blue-tinted neutral lane scale, never a pure absolute surface",
       "One amber accent, painted as rules and sweeps under figures rather than fills",

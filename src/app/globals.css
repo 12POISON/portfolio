@@ -502,42 +502,16 @@ html.menu-open {
   color: var(--color-muted);
   margin: 0;
 }
-/* telemetry strips: one figure conducting each lane, trace rule beneath */
-.hero-strips {
-  display: grid;
-  border-top: 1px solid var(--color-rule);
+/* hero visual: the Creation clip, quantized live like LIFE */
+.hero-visual {
+  position: relative;
   margin: 0;
 }
-.hero-strip {
-  position: relative;
-  display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 16px;
-  align-items: baseline;
-  padding: 9px 0 11px;
-  border-bottom: 1px solid var(--color-rule-faint);
-}
-.hero-strip::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -1px;
-  height: 2px;
+.hero-visual-video {
   width: 100%;
-  background: var(--color-accent);
-}
-.hero-strip-v {
-  font-family: var(--font-outlier);
-  font-variant-numeric: tabular-nums;
-  font-size: clamp(20px, 2vw, 28px);
-  color: var(--color-ink);
-  white-space: nowrap;
-}
-.hero-strip-k {
-  color: var(--color-muted);
-  font-size: var(--text-sm);
-  text-transform: lowercase;
-  min-width: 0;
+  height: auto;
+  display: block;
+  filter: grayscale(1) url(#wj-onebit) contrast(1.06);
 }
 .hero-win {
   margin: 0;
@@ -1718,10 +1692,6 @@ a.footer-link:hover {
   /* work rows: tighter title so long repo names still breathe on 320-360px */
   .row-name {
     font-size: clamp(20px, 6.4vw, 26px);
-  }
-  /* hero telemetry strips slim on small phones */
-  .hero-strip {
-    grid-template-columns: 84px minmax(0, 1fr);
   }
   /* signal index: slim the fixed columns, keep the value readable */
   .signal-row {
