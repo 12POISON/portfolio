@@ -18,16 +18,18 @@ export default function Frame() {
   const clicks = useRef<{ n: number; t: number }>({ n: 0, t: 0 });
 
   useEffect(() => {
-    const fmt = () =>
-      new Intl.DateTimeFormat("en-GB", {
-        timeZone: IST,
-        hour12: false,
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-      }).format(new Date());
-    fmt();
-    const iv = window.setInterval(fmt, 1000);
+    const tick = () =>
+      setClock(
+        new Intl.DateTimeFormat("en-GB", {
+          timeZone: IST,
+          hour12: false,
+          hour: "2-digit",
+          minute: "2-digit",
+          second: "2-digit",
+        }).format(new Date())
+      );
+    tick();
+    const iv = window.setInterval(tick, 1000);
     return () => window.clearInterval(iv);
   }, []);
 

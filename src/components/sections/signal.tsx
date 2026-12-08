@@ -17,8 +17,6 @@ const SOCIALS = [
 export default function Signal() {
   return (
     <section data-chapter="signal" id="signal" className="chapter signal" aria-label="signal">
-      <ChapHead num="07" title="Signal" note="Open to internships and AI roles" />
-
       <h2 className="signal-cta serif" data-reveal>
         Let&rsquo;s build something measurable and explainable.
       </h2>
@@ -50,6 +48,7 @@ export default function Signal() {
       <p className="mono signal-status" data-reveal>
         B.Tech &rsquo;28 in progress. Open to internships and AI engineering roles.
       </p>
+      <ChapHead num="07" title="Signal" note="Open to internships and AI roles" />
     </section>
   );
 }

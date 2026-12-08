@@ -81,8 +81,6 @@ export default async function Commits() {
 
   return (
     <section data-chapter="commits" id="commits" className="chapter commits" aria-label="commits">
-      <ChapHead num="03" title="Commits" note={data.live ? "Live data" : `Cached ${snapshot.fetched_at?.slice(0, 10) ?? "2026.11.10"}`} />
-
       <h2 className="chapter-title serif" data-reveal>
         The graph is the ledger.
       </h2>
@@ -162,6 +160,7 @@ export default async function Commits() {
       <p className="mono who-foot" data-reveal>
         * Cache 5 min. Rate-limit fallback is the bundled snapshot, as of {OWNER.as_of}
       </p>
+      <ChapHead num="03" title="Commits" note={data.live ? "Live data" : `Cached ${snapshot.fetched_at?.slice(0, 10) ?? "2026.11.10"}`} />
     </section>
   );
 }

@@ -18,12 +18,6 @@ export default async function Work() {
 
   return (
     <section data-chapter="work" id="work" className="chapter work" aria-label="work">
-      <ChapHead
-        num="02"
-        title="Work"
-        note={`${String(total).padStart(2, "0")} public artifacts, ${live ? "live feed" : "cached"}`}
-      />
-
       <h2 className="chapter-title serif" data-reveal>
         Systems that survive review.
       </h2>
@@ -93,6 +87,11 @@ export default async function Work() {
       <Marquee
         className="work-marquee"
         items={["Tracer, 53 ms", "AUPRC 83% of ceiling", "PR-AUC 0.35", "+$7.4M policy", "D2/20", "74.4% coverage", "WHITEJACK5"]}
+      />
+      <ChapHead
+        num="02"
+        title="Work"
+        note={`${String(total).padStart(2, "0")} public artifacts, ${live ? "live feed" : "cached"}`}
       />
     </section>
   );

@@ -168,17 +168,8 @@ class Director {
     const chapter = root.querySelector<HTMLElement>(`[data-chapter="${id}"]`);
     if (!chapter) return;
 
-    const targets = chapter.querySelectorAll<HTMLElement>("[data-reveal]");
-    if (targets.length) {
-      gsap.from(targets, {
-        y: 24,
-        opacity: 0,
-        duration: 0.8,
-        ease: "power3.out",
-        stagger: 0.07,
-        scrollTrigger: { trigger: chapter, start: "top 92%", once: true },
-      });
-    }
+    /* No generic section reveal: content is visible by default and the
+       hero timeline is the one authored entrance. Rules still draw. */
     const rules = chapter.querySelectorAll<HTMLElement>("[data-rule]");
     if (rules.length) {
       gsap.from(rules, {

@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { Archivo, JetBrains_Mono } from "next/font/google";
 import EasterEggs from "@/components/easter-eggs";
 import Frame from "@/components/frame";
 import LenisProvider from "@/components/lenis-provider";
@@ -10,14 +10,16 @@ import { OWNER } from "@/lib/content";
 import "./globals.css";
 
 // Fonts: self-hosted woff2 via next/font, latin subset, swap — LCP-safe.
-const serif = Instrument_Serif({
-  weight: "400",
-  style: ["normal", "italic"],
+// Telemetry world: Archivo carries display (heavy) and body (regular) in two
+// loads by weight; JetBrains Mono is the outlier for figures, code and logs.
+const serif = Archivo({
+  weight: ["700", "800", "900"],
   subsets: ["latin"],
   variable: "--font-serif",
   display: "swap",
 });
-const body = Space_Grotesk({
+const body = Archivo({
+  weight: ["400", "500", "600"],
   subsets: ["latin"],
   variable: "--font-body",
   display: "swap",

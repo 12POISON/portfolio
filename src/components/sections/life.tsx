@@ -25,8 +25,6 @@ export default function Life() {
 
   return (
     <section data-chapter="life" id="life" className="chapter life" aria-label="life">
-      <ChapHead num="06" title="Life" note="One-bit human gallery" />
-
       <h2 className="chapter-title serif" data-reveal>
         Data is cold. I am not.
       </h2>
@@ -57,6 +55,7 @@ export default function Life() {
           {playing ? "Pause" : "Play"}
         </button>
       </figure>
+      <ChapHead num="06" title="Life" note="One-bit human gallery" />
     </section>
   );
 }

@@ -12,8 +12,6 @@ import { AMBITIONS, OWNER } from "@/lib/content";
 export default function Who() {
   return (
     <section data-chapter="who" id="who" className="chapter who" aria-label="who">
-      <ChapHead num="01" title="Who" note={OWNER.handle} />
-
       <div className="who-statements">
         {OWNER.positioning.map((s, i) => (
           <p key={i} className="statement serif" data-reveal>
@@ -103,6 +101,7 @@ export default function Who() {
           </ol>
         </Win>
       </div>
+      <ChapHead num="01" title="Who" note={OWNER.handle} />
     </section>
   );
 }

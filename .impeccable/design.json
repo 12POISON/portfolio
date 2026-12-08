@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T18:09:00.6569270+05:30",
+  "title": "Design System: WHITEJACK5 Telemetry Strip",
+  "extensions": {
+    "colorMeta": {
+      "night-ground": { "role": "neutral", "displayName": "Night Ground", "canonical": "oklch(12% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "night-raised": { "role": "neutral", "displayName": "Night Raised", "canonical": "oklch(17% 0.022 250)", "tonalRamp": ["oklch(15% 0.02 250)", "oklch(27% 0.022 250)", "oklch(39% 0.021 250)", "oklch(51% 0.018 250)", "oklch(63% 0.013 250)", "oklch(75% 0.009 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "lane-1": { "role": "neutral", "displayName": "Lane 1", "canonical": "oklch(21% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "lane-2": { "role": "neutral", "displayName": "Lane 2", "canonical": "oklch(33% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "lane-3": { "role": "neutral", "displayName": "Lane 3", "canonical": "oklch(50% 0.018 250)", "tonalRamp": ["oklch(15% 0.016 250)", "oklch(27% 0.018 250)", "oklch(39% 0.017 250)", "oklch(51% 0.015 250)", "oklch(63% 0.011 250)", "oklch(75% 0.007 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
+      "lane-4": { "role": "neutral", "displayName": "Lane 4", "canonical": "oklch(68% 0.014 250)", "tonalRamp": ["oklch(15% 0.013 250)", "oklch(27% 0.014 250)", "oklch(39% 0.013 250)", "oklch(51% 0.011 250)", "oklch(63% 0.009 250)", "oklch(75% 0.006 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
+      "lane-5": { "role": "neutral", "displayName": "Lane 5", "canonical": "oklch(86% 0.01 240)", "tonalRamp": ["oklch(15% 0.009 240)", "oklch(27% 0.01 240)", "oklch(39% 0.009 240)", "oklch(51% 0.008 240)", "oklch(63% 0.006 240)", "oklch(75% 0.004 240)", "oklch(87% 0.002 240)", "oklch(95% 0.001 240)"] },
+      "signal-ink": { "role": "neutral", "displayName": "Signal Ink", "canonical": "oklch(95% 0.01 240)", "tonalRamp": ["oklch(15% 0.008 240)", "oklch(27% 0.009 240)", "oklch(39% 0.01 240)", "oklch(51% 0.009 240)", "oklch(63% 0.007 240)", "oklch(75% 0.005 240)", "oklch(87% 0.003 240)", "oklch(95% 0.001 240)"] },
+      "muted-ink": { "role": "neutral", "displayName": "Muted Ink", "canonical": "oklch(78% 0.015 250)", "tonalRamp": ["oklch(15% 0.013 250)", "oklch(27% 0.015 250)", "oklch(39% 0.014 250)", "oklch(51% 0.012 250)", "oklch(63% 0.009 250)", "oklch(75% 0.006 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
+      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "oklch(31% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "rule-strong": { "role": "neutral", "displayName": "Rule Strong", "canonical": "oklch(48% 0.025 250)", "tonalRamp": ["oklch(15% 0.022 250)", "oklch(27% 0.025 250)", "oklch(39% 0.024 250)", "oklch(51% 0.02 250)", "oklch(63% 0.015 250)", "oklch(75% 0.01 250)", "oklch(87% 0.006 250)", "oklch(95% 0.003 250)"] },
+      "amber-signal": { "role": "primary", "displayName": "Amber Signal", "canonical": "oklch(76% 0.15 78)", "tonalRamp": ["oklch(15% 0.09 78)", "oklch(27% 0.12 78)", "oklch(39% 0.145 78)", "oklch(51% 0.15 78)", "oklch(63% 0.13 78)", "oklch(75% 0.09 78)", "oklch(87% 0.05 78)", "oklch(95% 0.02 78)"] },
+      "amber-focus": { "role": "primary", "displayName": "Amber Focus", "canonical": "oklch(74% 0.17 78)", "tonalRamp": ["oklch(15% 0.1 78)", "oklch(27% 0.14 78)", "oklch(39% 0.16 78)", "oklch(51% 0.165 78)", "oklch(63% 0.14 78)", "oklch(75% 0.1 78)", "oklch(87% 0.055 78)", "oklch(95% 0.02 78)"] },
+      "cyan-trace": { "role": "secondary", "displayName": "Cyan Trace", "canonical": "oklch(79% 0.13 195)", "tonalRamp": ["oklch(15% 0.08 195)", "oklch(27% 0.11 195)", "oklch(39% 0.125 195)", "oklch(51% 0.13 195)", "oklch(63% 0.11 195)", "oklch(75% 0.08 195)", "oklch(87% 0.045 195)", "oklch(95% 0.018 195)"] },
+      "day-surface": { "role": "neutral", "displayName": "Day Surface", "canonical": "oklch(90% 0.012 240)", "tonalRamp": ["oklch(15% 0.006 240)", "oklch(27% 0.008 240)", "oklch(39% 0.01 240)", "oklch(51% 0.011 240)", "oklch(63% 0.01 240)", "oklch(75% 0.008 240)", "oklch(87% 0.005 240)", "oklch(95% 0.002 240)"] },
+      "day-ink": { "role": "neutral", "displayName": "Day Ink", "canonical": "oklch(16% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "day-dim": { "role": "neutral", "displayName": "Day Dim", "canonical": "oklch(42% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "day-amber": { "role": "primary", "displayName": "Day Amber", "canonical": "oklch(44% 0.16 75)", "tonalRamp": ["oklch(15% 0.09 75)", "oklch(27% 0.13 75)", "oklch(39% 0.155 75)", "oklch(51% 0.16 75)", "oklch(63% 0.14 75)", "oklch(75% 0.1 75)", "oklch(87% 0.055 75)", "oklch(95% 0.02 75)"] },
+      "night-scrim": { "role": "neutral", "displayName": "Night Scrim", "canonical": "oklch(12% 0.02 250 / 0.88)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
+      "rule-faint": { "role": "neutral", "displayName": "Rule Faint", "canonical": "oklch(95% 0.01 240 / 0.07)", "tonalRamp": ["oklch(15% 0.008 240)", "oklch(27% 0.009 240)", "oklch(39% 0.01 240)", "oklch(51% 0.009 240)", "oklch(63% 0.007 240)", "oklch(75% 0.005 240)", "oklch(87% 0.003 240)", "oklch(95% 0.001 240)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Stage-scale headings only: hero head, chapter titles, case names, footer tagline. Archivo 700-900, tracking -0.02em." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings at the text-section step." },
+      "title": { "displayName": "Title", "purpose": "Subsection and case block heads above their hairline rule." },
+      "body": { "displayName": "Body", "purpose": "Reading text and ledes in Archivo regular." },
+      "label": { "displayName": "Label", "purpose": "Small UI labels, meta lanes, and section foot folios. Body face, sentence case, untracked; never mono." },
+      "figure": { "displayName": "Figure", "purpose": "JetBrains Mono for figures, code, and logs only, tabular numbers where values are read as proof." }
+    },
+    "shadows": [
+      { "name": "card-none", "value": "none", "purpose": "The card shadow token is none. Depth is tonal layering, 1px hairlines, and inversion on state, never drop shadow." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default easing for state transitions and the work-row trace sweep." },
+      { "name": "ease-in", "value": "cubic-bezier(0.7, 0, 0.84, 0)", "purpose": "Exit easing in the theme motion tokens." },
+      { "name": "ease-in-out", "value": "cubic-bezier(0.65, 0, 0.35, 1)", "purpose": "Two-way easing in the theme motion tokens." },
+      { "name": "dur-micro", "value": "120ms", "purpose": "Micro state changes." },
+      { "name": "dur-short", "value": "220ms", "purpose": "The work-row amber trace sweep duration, paired with ease-out." },
+      { "name": "dur-long", "value": "420ms", "purpose": "Longer reveals; all motion stills under prefers-reduced-motion and the motion-off control." }
+    ],
+    "breakpoints": [
+      { "name": "tokens-md", "value": "60rem" },
+      { "name": "tokens-sm", "value": "40rem" },
+      { "name": "stack", "value": "900px" },
+      { "name": "phone", "value": "640px" },
+      { "name": "tiny", "value": "400px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Hero primary action: ink block on night ground, square, inverts with an inset amber ring on hover or focus.",
+      "html": "<a class='ds-btn-primary' href='#work'>SEE THE WORK</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); font-family: Archivo, sans-serif; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 0; transition: background 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover, .ds-btn-primary:focus-visible { background: var(--d1, oklch(21% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); box-shadow: inset 0 0 0 2px var(--color-accent, oklch(76% 0.15 78)); outline: none; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary bordered action beside the primary; transparent at rest, inverts on hover or focus.",
+      "html": "<a class='ds-btn-ghost' href='/resume.pdf'>RESUME</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: transparent; color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--line-strong, oklch(48% 0.025 250)); font-family: Archivo, sans-serif; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 0; transition: background 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:hover, .ds-btn-ghost:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; } .ds-btn-ghost:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Top Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-topbar",
+      "description": "Edge-aligned fixed top bar with muted controls that invert on hover, focus, or pressed, plus the meta lane.",
+      "html": "<header class='ds-nav'><span class='ds-nav-meta'>NAVI MUMBAI 19.03N 73.02E</span><nav class='ds-nav-links'><a class='ds-nav-btn' href='#who'>WHO</a><a class='ds-nav-btn' href='#work'>WORK</a><a class='ds-nav-btn' href='#signal'>CONTACT</a></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 0 clamp(20px, 4vw, 64px); background: var(--color-paper, oklch(12% 0.02 250)); border-bottom: 1px solid var(--color-rule, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; } .ds-nav-meta { color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; white-space: nowrap; overflow: hidden; } .ds-nav-links { display: flex; gap: 8px; align-items: center; } .ds-nav-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 2px 8px; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-decoration: none; } .ds-nav-btn:hover, .ds-nav-btn:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; }"
+    },
+    {
+      "name": "Bordered Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Raised square panel with filename heading row and hairline rules; the container for case and proof blocks.",
+      "html": "<section class='ds-panel'><div class='ds-panel-bar'><span class='ds-panel-title'>tracer.case</span><span class='ds-panel-meta'>FastAPI · XGBoost</span></div><div class='ds-panel-body'><p>Fraud risk scored in milliseconds, with limits stated beside the numbers.</p></div></section>",
+      "css": ".ds-panel { background: var(--color-paper-2, oklch(17% 0.022 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); border-radius: 0; font-family: Archivo, sans-serif; } .ds-panel-bar { display: flex; align-items: baseline; gap: 16px; padding: 12px 16px; border-bottom: 1px solid var(--color-rule, oklch(31% 0.02 250)); } .ds-panel-title { font-size: 15px; font-weight: 600; } .ds-panel-meta { margin-left: auto; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-align: right; } .ds-panel-body { padding: 16px; font-size: 16px; line-height: 1.65; }"
+    },
+    {
+      "name": "Mailto Input",
+      "kind": "input",
+      "refersTo": "input-mailto",
+      "description": "Signature night input inside the day close: mono text, square corners, amber focus ring.",
+      "html": "<div class='ds-mailto'><label class='ds-mailto-label' for='ds-mail-subject'>Subject</label><textarea class='ds-mailto-input' id='ds-mail-subject' rows='2'>Interview: shipped systems review</textarea></div>",
+      "css": ".ds-mailto { display: grid; gap: 8px; font-family: Archivo, sans-serif; } .ds-mailto-label { color: var(--ink-dim, oklch(78% 0.015 250)); font-size: 14px; } .ds-mailto-input { background: var(--color-paper, oklch(12% 0.02 250)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); font-family: JetBrains Mono, monospace; font-size: 14px; min-height: 48px; padding: 10px; border-radius: 0; resize: vertical; } .ds-mailto-input:focus-visible { outline: 2px solid var(--color-focus, oklch(74% 0.17 78)); outline-offset: 0; }"
+    },
+    {
+      "name": "Metric Channel Strip",
+      "kind": "custom",
+      "description": "Hero signature: one tabular figure conducting its lane, closed by a full-width amber trace rule.",
+      "html": "<dl class='ds-strip'><div class='ds-strip-row'><dt class='ds-strip-v'>53 ms</dt><dd class='ds-strip-k'>p50 fraud-risk latency, scored live</dd></div></dl>",
+      "css": ".ds-strip { margin: 0; border-top: 1px solid var(--color-rule, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; } .ds-strip-row { position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 9px 0 11px; border-bottom: 1px solid var(--color-rule-faint, oklch(95% 0.01 240 / 0.07)); } .ds-strip-row::after { content: ''; position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--color-accent, oklch(76% 0.15 78)); } .ds-strip-v { margin: 0; font-family: JetBrains Mono, monospace; font-variant-numeric: tabular-nums; font-size: clamp(20px, 2vw, 28px); color: var(--color-ink, oklch(95% 0.01 240)); white-space: nowrap; } .ds-strip-k { margin: 0; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-transform: lowercase; }"
+    },
+    {
+      "name": "Stat Figure",
+      "kind": "custom",
+      "description": "Proof figure at stage scale: tabular mono value carrying its full-width amber rule directly beneath the glyphs.",
+      "html": "<div class='ds-stat'><span class='ds-stat-v'>0.35</span><span class='ds-stat-u'>PR-AUC</span><span class='ds-stat-l'>calibrated credit PD, 1.35M loans</span></div>",
+      "css": ".ds-stat { display: grid; gap: 4px; font-family: Archivo, sans-serif; } .ds-stat-v { font-family: JetBrains Mono, monospace; font-variant-numeric: tabular-nums; font-size: clamp(48px, 9vw, 140px); line-height: 0.9; letter-spacing: -0.02em; color: var(--color-ink, oklch(95% 0.01 240)); } .ds-stat-v::after { content: ''; display: block; height: 3px; width: 100%; margin-top: 10px; background: var(--color-accent, oklch(76% 0.15 78)); } .ds-stat-u { color: var(--color-ink, oklch(95% 0.01 240)); } .ds-stat-l { color: var(--ink-dim, oklch(78% 0.015 250)); }"
+    },
+    {
+      "name": "Work Row with README Dropdown",
+      "kind": "custom",
+      "description": "Signature index row: hover inverts the row, sweeps the amber trace, and unfolds the black README panel beneath without shifting rows.",
+      "html": "<article class='ds-work-row'><span class='ds-work-num'>01</span><h3 class='ds-work-name'>Tracer</h3><p class='ds-work-line'>Fraud-risk engine scored in 53 ms.</p><a class='ds-work-case' href='#case'>CASE</a><div class='ds-readme-drop'><div class='ds-readme-bar'><span class='ds-readme-title'>WHITEJACK5/Tracer README</span></div><div class='ds-readme-scroll'><p class='ds-readme-body'>Live rendered README beside its claim.</p></div></div></article>",
+      "css": ".ds-work-row { position: relative; display: grid; grid-template-columns: 64px minmax(180px, 1fr) 2fr auto; gap: 2px 18px; align-items: baseline; padding: 18px 10px; border-bottom: 1px solid var(--line, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; color: var(--color-ink, oklch(95% 0.01 240)); } .ds-work-row::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--color-accent, oklch(76% 0.15 78)); transform: scaleX(0); transform-origin: left center; transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-work-row:hover, .ds-work-row:focus-within { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); z-index: 20; } .ds-work-row:hover::after, .ds-work-row:focus-within::after { transform: scaleX(1); } .ds-work-name { margin: 0; font-size: clamp(26px, 4vw, 46px); line-height: 1; } .ds-work-line { margin: 0; font-size: 15px; } .ds-work-case { border: 1px solid var(--line-strong, oklch(48% 0.025 250)); padding: 3px 8px; background: var(--bg, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); text-decoration: none; justify-self: end; } .ds-readme-drop { display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 30; background: var(--bg, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-ink, oklch(95% 0.01 240)); } .ds-work-row:hover .ds-readme-drop, .ds-work-row:focus-within .ds-readme-drop { display: block; } .ds-readme-bar { padding: 6px 10px; border-bottom: 1px solid var(--color-ink, oklch(95% 0.01 240)); font-weight: 700; } .ds-readme-scroll { max-height: min(480px, 62dvh); overflow: auto; overscroll-behavior: contain; } .ds-readme-body { margin: 0; padding: 12px 14px; font-size: 12px; line-height: 1.6; }"
+    },
+    {
+      "name": "Signal Day Close",
+      "kind": "custom",
+      "description": "White-day close band: day surface and ink with day-amber status, while the mail panel inside stays night.",
+      "html": "<section class='ds-signal'><p class='ds-signal-status'>Open to AI/ML and full-stack roles</p><div class='ds-signal-panel'><span class='ds-signal-panel-title'>Write to WHITEJACK5</span><a class='ds-signal-mail' href='mailto:hello@example.com'>hello@example.com</a></div></section>",
+      "css": ".ds-signal { background: var(--color-day, oklch(90% 0.012 240)); color: var(--color-day-ink, oklch(16% 0.02 250)); padding: clamp(20px, 4vw, 64px); font-family: Archivo, sans-serif; } .ds-signal-status { margin: 0 0 16px; color: var(--color-day-amber, oklch(44% 0.16 75)); font-size: clamp(17px, 2.4vw, 26px); font-weight: 700; font-variant-numeric: tabular-nums; } .ds-signal-panel { display: grid; gap: 8px; background: var(--color-paper-2, oklch(17% 0.022 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); padding: 16px; } .ds-signal-mail { color: var(--color-ink, oklch(95% 0.01 240)); font-size: clamp(15px, 2.6vw, 34px); text-transform: lowercase; text-decoration: none; } .ds-signal-mail:hover, .ds-signal-mail:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Telemetry Strip",
+    "overview": "One huge figure conducts each strip: claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters. The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.",
+    "keyCharacteristics": [
+      "Deep blue-black ground with a blue-tinted neutral lane scale, never a pure absolute surface",
+      "One amber accent, painted as rules and sweeps under figures rather than fills",
+      "Archivo in both slots: heavy (700-900) for display, regular (400-600) for body",
+      "JetBrains Mono reserved for figures, code, and logs, always tabular where it counts",
+      "Square corners, 1px hairlines, flat tonal layering, and no drop shadows",
+      "Every device supported: touch targets, safe-area insets, and reduced-motion fallbacks"
+    ],
+    "rules": [
+      { "name": "The Blue-Tinted Neutral Rule", "body": "Neutrals are tinted toward the trace hue (240-250); no surface is a pure absolute black or white.", "section": "colors" },
+      { "name": "The Accent-Is-A-Rule Rule", "body": "Amber paints lines (2-3px rules, sweeps, small status text), not large surfaces. If amber fills an area, it is wrong.", "section": "colors" },
+      { "name": "The Mono-Is-Figures-Only Rule", "body": "JetBrains Mono carries figures, code, and logs. Words, labels, and navigation are set in Archivo; mono text that reads as prose is a defect.", "section": "typography" },
+      { "name": "The Heavy Display Rule", "body": "The display slot is Archivo at 700-900 with -0.02em tracking. There is no lighter display voice.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "Surfaces are flat at rest. State change is shown by inversion and by the amber trace sweep, never by shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do build on the blue-tinted night tokens (night-ground, lane scale, signal-ink) and keep amber as rules and sweeps under figures.",
+      "Do set every proof figure in JetBrains Mono with tabular numbers, with its 2-3px amber rule attached.",
+      "Do set labels, navigation, and prose in Archivo; reserve mono for figures, code, and logs.",
+      "Do keep surfaces square, flat, and hairline-divided; show state by inversion, not shadow.",
+      "Do support every width by touch and mouse, with 44px coarse-pointer targets, safe-area insets, instant amber focus rings, and reduced-motion fallbacks that still the marquee, blink, and reveals.",
+      "Do open the README in an absolute panel that never shifts the rows beneath it, by hover on capable devices and by tap strip on touch.",
+      "Do keep the visible identity to the handle; the legal name lives only in invisible JSON-LD metadata and no phone number ever appears on the site."
+    ],
+    "donts": [
+      "Don't paint large surfaces amber, cyan, or any second chromatic fill; cyan-trace is a defined token, not an applied accent on the built surfaces.",
+      "Don't set words in JetBrains Mono, and don't track small labels into uppercase eyebrows; labels are body-face, sentence case, untracked.",
+      "Don't add drop shadows, rounded cards, or pill shapes; the radius token is 0px and the shadow token is none.",
+      "Don't detach the amber rule from its figure, or publish a figure with no source line beneath its section.",
+      "Don't put the legal name or a phone number in any visible surface.",
+      "Don't let the README panel, marquee, or reveal motion survive a reduced-motion setting."
+    ]
+  }
+}

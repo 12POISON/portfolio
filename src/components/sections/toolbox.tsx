@@ -9,8 +9,6 @@ import { TOOLBOX } from "@/lib/content";
 export default function Toolbox() {
   return (
     <section data-chapter="toolbox" id="toolbox" className="chapter toolbox" aria-label="toolbox">
-      <ChapHead num="04" title="Toolbox" note="Core first, explored second" />
-
       <h2 className="chapter-title serif" data-reveal>
         The machine room.
       </h2>
@@ -68,6 +66,7 @@ export default function Toolbox() {
         <Marquee items={TOOLBOX.marquee[0]} duration={30} />
         <Marquee items={TOOLBOX.marquee[1]} duration={24} reverse />
       </div>
+      <ChapHead num="04" title="Toolbox" note="Core first, explored second" />
     </section>
   );
 }

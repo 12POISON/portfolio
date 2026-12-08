@@ -17,8 +17,8 @@
   --color-error: oklch(72% 0.17 27);
   --color-success: oklch(78% 0.12 150);
   /* Brand palette mapped onto the project's existing token names
-     (--bg, --ink, --line in globals.css :root): warm-tinted neutrals
-     toward the golden accent hue, never a pure absolute. */
+     (--bg, --ink, --line in globals.css :root): blue-tinted neutrals
+     toward the trace hue, never a pure absolute. */
   --color-paper: var(--bg);
   --color-paper-2: var(--bg-raised);
   --color-paper-3: var(--d1);
@@ -27,13 +27,18 @@
   --color-muted: var(--ink-dim);
   --color-rule: var(--line);
   --color-rule-2: var(--line-strong);
-  --color-accent: oklch(79% 0.12 84);
+  --color-accent: oklch(76% 0.15 78);
   --color-accent-ink: var(--color-paper);
-  --color-focus: oklch(78% 0.16 84);
-  --color-scrim: oklch(4% 0.008 80 / 0.88);
-  --color-rule-faint: oklch(94% 0.008 80 / 0.07);
+  --color-focus: oklch(74% 0.17 78);
+  --color-scrim: oklch(12% 0.02 250 / 0.88);
+  --color-rule-faint: oklch(95% 0.01 240 / 0.07);
+  --color-trace: oklch(79% 0.13 195);
+  --color-day: oklch(90% 0.012 240);
+  --color-day-ink: oklch(16% 0.02 250);
+  --color-day-dim: oklch(42% 0.02 250);
+  --color-day-amber: oklch(44% 0.16 75);
   /* --font-body is the project's existing next/font variable, mapped as-is. */
-  --font-display: var(--font-serif), Georgia, serif;
+  --font-display: var(--font-serif), ui-sans-serif, sans-serif;
   --font-outlier: var(--font-mono), monospace;
   --radius-card: 0px;
   --radius-pill: 999px;

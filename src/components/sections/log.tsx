@@ -7,8 +7,6 @@ import { LOG } from "@/lib/content";
 export default function Log() {
   return (
     <section data-chapter="log" id="log" className="chapter log" aria-label="log">
-      <ChapHead num="05" title="Log" note="Education, builds, recognition" />
-
       <h2 className="chapter-title serif" data-reveal>
         Append-only history.
       </h2>
@@ -29,6 +27,7 @@ export default function Log() {
           </span>
         </li>
       </ol>
+      <ChapHead num="05" title="Log" note="Education, builds, recognition" />
     </section>
   );
 }
