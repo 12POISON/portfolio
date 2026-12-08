@@ -87,7 +87,7 @@ export default async function Work() {
       </div>
 
       <p className="mono who-foot" data-reveal>
-        * Index synced to github.com/WHITEJACK5. Cache 5 min. Case pages for the six flagships.
+        * Index synced to github.com/WHITEJACK5. Cache 5 min. Case pages for the four flagships.
       </p>
 
       <Marquee

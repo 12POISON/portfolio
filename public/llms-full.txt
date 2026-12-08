@@ -76,22 +76,6 @@ Tagline (appears as text on the site): TACKLING THE STRIDE.
   legal or financial advice.
 - https://github.com/WHITEJACK5/RegRAG (basics: /rag-basics)
 
-### 5. WHITE COLLARS — Professional Job Portal (2026, live)
-- What: scrapes real listings from company career pages; one-click apply with
-  saved resumes/cover letters; mandatory video-intro uploads for select roles.
-- Architecture: staged build — hardened Express+EJS monolith, then Turborepo
-  microservices (gateway, auth, users, jobs, applications) behind OpenAPI
-  contracts.
-- https://github.com/WHITEJACK5/white-collars · https://white-collars.vercel.app
-
-### 6. DRQR — Dynamic QR Platform (2026; repo keeps the legacy name DYNAMIC-QR)
-- What: self-hosted QR generation + analytics on Flask/PostgreSQL/Redis — 25+ QR
-  types, dynamic retargeting after print, per-scan analytics with geo
-  enrichment, review capture with LLM sentiment summaries, JWT rotation + TOTP
-  2FA, nginx/Gunicorn.
-- Numbers: 74.4% test coverage.
-- https://github.com/WHITEJACK5/DYNAMIC-QR
-
 Also resume-verified but private (no public repo — excluded from the WORK index):
 LabourLink, a React + Express worker-welfare platform with five role portals
 (registration, job matching, QR attendance, wages, disputes), offline sync and

@@ -202,66 +202,6 @@ export const PROJECTS: Project[] = [
       ],
     },
   },
-  {
-    slug: "white-collars",
-    num: "05",
-    name: "WHITE COLLARS",
-    year: "2026",
-    stack: "Express, Turborepo, PostgreSQL, OpenAPI",
-    line: "A job portal that scrapes real listings from company career pages, one-click apply, staged into Turborepo microservices.",
-    status: "Live on Vercel",
-    repo: "https://github.com/WHITEJACK5/white-collars",
-    site: "https://white-collars.vercel.app",
-    caseStudy: {
-      problem: [
-        "Aggregators never reach the good listings, they hide on company career pages that nobody scrapes cleanly.",
-      ],
-      approach: [
-        "Scrapes real listings from company sites; one-click apply with saved resumes and cover letters.",
-        "Mandatory video-intro uploads for select roles, proof-of-work before interviews.",
-        "Staged build: hardened Express + EJS monolith first, then Turborepo microservices (gateway, auth, users, jobs, applications) behind OpenAPI contracts.",
-      ],
-      numbers: [
-        { v: "5", k: "microservices · staged" },
-        { v: "LIVE", k: "white-collars.vercel.app" },
-        { v: "1-CLICK", k: "apply flow" },
-        { v: "OPENAPI", k: "contracts throughout" },
-      ],
-      limits: [
-        "Scraping surfaces are fragile by nature, kept rate-limit friendly by design.",
-        "Video pipelines are storage-bound on the free tier.",
-      ],
-    },
-  },
-  {
-    slug: "drqr",
-    num: "06",
-    name: "DRQR",
-    year: "2026",
-    stack: "Flask, PostgreSQL, Redis, Nginx",
-    line: "Self-hosted dynamic QR platform, 25+ types, scan analytics, LLM review summaries, TOTP-protected.",
-    repo: "https://github.com/WHITEJACK5/DYNAMIC-QR",
-    caseStudy: {
-      problem: [
-        "Printed QR codes point wherever they were printed, retargeting after the fact needs a platform, not a pastebin.",
-      ],
-      approach: [
-        "Self-hosted dynamic QR: 25+ types, retarget the destination after the print.",
-        "Per-scan analytics with geo enrichment off the redirect path; review capture with LLM sentiment summaries.",
-        "JWT rotation + TOTP 2FA on nginx/Gunicorn; 74.4% test coverage.",
-      ],
-      numbers: [
-        { v: "25+", k: "QR types" },
-        { v: "74.4%", k: "test coverage" },
-        { v: "TOTP", k: "2FA + JWT rotation" },
-        { v: "GEO", k: "per-scan analytics" },
-      ],
-      limits: [
-        "Analytics are as honest as the redirect path, bot traffic is labeled, not removed.",
-        "Single-node deployment; horizontal scale is future work.",
-      ],
-    },
-  },
 ];
 
 export type Folder = { name: string; core: string[]; explored?: string[] };

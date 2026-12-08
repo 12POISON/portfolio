@@ -22,13 +22,6 @@
   https://github.com/WHITEJACK5/RegRAG
 - ArchVision AI — natural language / OpenAPI / SQL DDL → UML diagrams, 300 ms
   two-way sync, budgeted GPT-4o/Claude copilot. https://github.com/12POISON/ARCHvision-AI-uml
-- WHITE COLLARS — job portal scraping real listings, one-click apply, staged
-  Express→Turborepo architecture. Live https://white-collars.vercel.app
-  https://github.com/WHITEJACK5/white-collars
-- DRQR — self-hosted dynamic QR platform, 25+ types, scan analytics, LLM review
-  summaries, JWT rotation + TOTP 2FA, 74.4% coverage.
-  https://github.com/WHITEJACK5/DYNAMIC-QR
-
 ## Recognition
 - Arohan 2.0 — national-level hackathon (2025): 4th place
 - GitHub Pull Shark ×2 · 9 public repos · GPA 8.8/10.0

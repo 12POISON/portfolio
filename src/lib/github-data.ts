@@ -41,7 +41,7 @@ function mapRepo(r: RawRepo): RepoRow {
 
 // Repos that must never appear as WORK rows (profile-config / scratch repos).
 // Uppercased names; add a line here to hide another repo from the index.
-const HIDDEN_REPOS = new Set(["WHITEJACK5", "RAG-BASICS", "ML_PROJECT"]);
+const HIDDEN_REPOS = new Set(["WHITEJACK5", "RAG-BASICS", "ML_PROJECT", "PROJECT-A", "WHITE-COLLARS", "DYNAMIC-QR"]);
 
 function publicRepos(list: RawRepo[]): RepoRow[] {
   return list
