@@ -12,7 +12,7 @@ export default function Footer() {
 
       <div className="footer-cols">
         <nav className="footer-col" aria-label="chapters">
-          <span className="mono footer-col-h">CHAPTERS</span>
+          <span className="mono footer-col-h">Chapters</span>
           {CHAPTERS.filter((c) => c.id !== "hero" && c.id !== "footer").map((c) => (
             <a key={c.id} className="mono footer-link" data-hover href={`#${c.id}`}>
               {c.num} / {c.title}
@@ -20,7 +20,7 @@ export default function Footer() {
           ))}
         </nav>
         <nav className="footer-col" aria-label="case pages">
-          <span className="mono footer-col-h">CASES</span>
+          <span className="mono footer-col-h">Cases</span>
           {PROJECTS.map((p) => (
             <a key={p.slug} className="mono footer-link" data-hover href={`/work/${p.slug}`}>
               {p.num} / {p.name}
@@ -28,16 +28,16 @@ export default function Footer() {
           ))}
         </nav>
         <div className="footer-col">
-          <span className="mono footer-col-h">STATUS</span>
+          <span className="mono footer-col-h">Status</span>
           <span className="mono footer-link">{OWNER.role}</span>
           <span className="mono footer-link">{OWNER.hud.coords}</span>
-          <span className="mono footer-link">B.TECH '28 · GPA {OWNER.education.gpa}</span>
+          <span className="mono footer-link">B.Tech &rsquo;28 · GPA {OWNER.education.gpa}</span>
         </div>
       </div>
 
       <div className="footer-bar">
-        <span className="mono">© {new Date().getFullYear()} · ALL SYSTEMS NOMINAL</span>
-        <span className="mono footer-quote serif">I DON&rsquo;T WALK THE STRIDE. <em>I AM</em> THE STRIDE.</span>
+        <span className="mono">© {new Date().getFullYear()}. All systems nominal</span>
+        <span className="mono footer-quote serif">I don&rsquo;t walk the stride. <em>I am</em> the stride.</span>
         <BackToTop />
       </div>
     </footer>

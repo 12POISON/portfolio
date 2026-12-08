@@ -12,8 +12,8 @@ type EggId = "whitejack5" | "konami" | "333" | "poison" | "clock";
 const KONAMI = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
 
 const WINDOWS: Record<EggId, { title: string; body: React.ReactNode }> = {
-  whitejack5: { title: "ego.egg", body: <p>HANDLE RECOGNIZED — the orb burns brighter. THE ONLY NAME ON THIS SITE IS THE ONE YOU TYPED.</p> },
-  konami: { title: "achievement.log", body: <p>ACHIEVEMENT UNLOCKED — pull-shark ×2 · audit chain verified.</p> },
+  whitejack5: { title: "ego.egg", body: <p>Handle recognized. The orb burns brighter. The only name on this site is the one you typed.</p> },
+  konami: { title: "achievement.log", body: <p>Achievement unlocked: pull-shark ×2, audit chain verified.</p> },
   "333": {
     title: "trident.txt",
     body: (
@@ -34,7 +34,7 @@ const WINDOWS: Record<EggId, { title: string; body: React.ReactNode }> = {
 > the other account exists.`}</pre>
     ),
   },
-  clock: { title: "clock.err", body: <p>ERROR 0x333 — time is a construct. Try measuring something better.</p> },
+  clock: { title: "clock.err", body: <p>Error 0x333: time is a construct. Try measuring something better.</p> },
 };
 
 export default function EasterEggs() {
@@ -97,13 +97,8 @@ export default function EasterEggs() {
           aria-live="assertive"
         >
           <div className="win-bar">
-            <span className="win-dots" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
             <span className="mono win-title">{win.title}</span>
-            <button type="button" className="mono hud-btn" data-hover onClick={() => setEgg(null)}>
+            <button type="button" className="mono hud-btn" data-hover aria-label="Close" onClick={() => setEgg(null)}>
               ×
             </button>
           </div>

@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, JetBrains_Mono, Space_Grotesk } from "next/font/google";
-import Cursor from "@/components/cursor";
 import EasterEggs from "@/components/easter-eggs";
 import Frame from "@/components/frame";
 import LenisProvider from "@/components/lenis-provider";
@@ -35,8 +34,8 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://whitejack5.vercel.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${OWNER.handle} — ${OWNER.role}`,
-    template: `%s — ${OWNER.handle}`,
+    default: `${OWNER.handle}: ${OWNER.role}`,
+    template: `%s: ${OWNER.handle}`,
   },
   description:
     "1-bit monochrome portfolio of an applied AI engineer & full-stack builder: fraud risk engines scored in 53 ms, calibrated credit PD on 1.35M loans, citation-grounded RAG over RBI regulation. B.Tech CE (AI & ML) '28. Visible site shows a handle, not a name — by design.",
@@ -58,7 +57,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: OWNER.handle,
-    title: `${OWNER.handle} — ${OWNER.role}`,
+    title: `${OWNER.handle}: ${OWNER.role}`,
     description:
       "Fraud graphs, calibrated credit risk, citation-grounded retrieval — built while tackling the stride. 1-bit renaissance edition.",
   },
@@ -85,7 +84,7 @@ const jsonLd = {
     "@type": "CollegeOrUniversity",
     name: "Ramrao Adik Institute of Technology (D Y Patil University)",
   },
-  award: ["Arohan 2.0 National-Level Hackathon (2025) — 4th Place"],
+  award: ["Arohan 2.0 National-Level Hackathon (2025): 4th place"],
   knowsAbout: [
     "applied machine learning",
     "fraud risk systems",
@@ -104,10 +103,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           before React hydrates — that mismatch is theirs, not ours. */}
       <body suppressHydrationWarning>
         <a className="skip-link mono" href="#main">
-          SKIP TO CONTENT
+          Skip to content
         </a>
         <Preloader />
-        <Cursor />
         <MenuOverlay />
         <EasterEggs />
         <Frame />
@@ -116,7 +114,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <main id="main">{children}</main>
           </ScrollDirector>
         </LenisProvider>
-        <div className="grain" aria-hidden="true" />
         {/* Shared real-time 1-bit filter — video/elements opt in via CSS
             `filter: grayscale(1) url(#wj-onebit)`. Zero JS. */}
         <svg aria-hidden="true" focusable="false" style={{ position: "absolute", width: 0, height: 0, overflow: "hidden" }}>

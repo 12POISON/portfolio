@@ -1,5 +1,9 @@
-// Infinite marquee — pure CSS animation, pauses + inverts on hover.
-// Touch-safe: content is also just scrollable row (overflow-x: auto fallback).
+"use client";
+
+import { useState } from "react";
+
+// Infinite marquee — pure CSS animation, pauses on hover, on focus and
+// from its own visible pause control (gate 18: loops past 5s carry one).
 
 const ROW: React.CSSProperties = {
   ["--dur" as string]: "s",
@@ -16,6 +20,7 @@ export default function Marquee({
   reverse?: boolean;
   className?: string;
 }) {
+  const [paused, setPaused] = useState(false);
   // doubled content for a seamless -50% loop (aria-hidden on the twin)
   const strip = (hidden: boolean) => (
     <span className="marquee-strip" aria-hidden={hidden || undefined}>
@@ -29,11 +34,21 @@ export default function Marquee({
   );
   return (
     <div
-      className={`marquee ${className}`}
+      className={`marquee ${paused ? "is-paused" : ""} ${className}`}
       style={{ ...ROW, ["--dur" as string]: `${duration}s`, ["--dir" as string]: reverse ? "reverse" : "normal" }}
     >
       {strip(false)}
       {strip(true)}
+      <button
+        type="button"
+        className="marquee-pause mono"
+        data-hover
+        aria-pressed={paused}
+        aria-label={paused ? "Play marquee" : "Pause marquee"}
+        onClick={() => setPaused((p) => !p)}
+      >
+        {paused ? "Play" : "Pause"}
+      </button>
     </div>
   );
 }

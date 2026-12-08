@@ -247,25 +247,20 @@ export default function ReadmeDrop({
         aria-expanded={drop.open}
         onClick={toggleTouch}
       >
-        {drop.open ? "README × CLOSE" : "README ▾ OPEN"}
+        {drop.open ? "Close the README" : "Open the README"}
       </button>
 
       {drop.open && (
-        <div className="readme-drop" role="note" aria-label={`${name} — README from GitHub`}>
+        <div className="readme-drop" role="note" aria-label={`${name}: README from GitHub`}>
           <div className="readme-bar mono">
-            <span className="win-dots" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-            </span>
             <span className="readme-title">README.md</span>
-            <span className="readme-meta">{path.toUpperCase()}</span>
+            <span className="readme-meta">{path}</span>
           </div>
           <div className="readme-scroll">
             {drop.status === "loading" ? (
-              <pre className="readme-pre mono">FETCHING README FROM GITHUB…</pre>
+              <pre className="readme-pre mono">Fetching the README from GitHub…</pre>
             ) : drop.status === "error" ? (
-              <pre className="readme-pre mono">NO README EXPOSED — THE CODE SPEAKS FOR ITSELF.</pre>
+              <pre className="readme-pre mono">No README exposed. The code speaks for itself.</pre>
             ) : drop.kind === "html" ? (
               <div className="readme-body mono" dangerouslySetInnerHTML={{ __html: drop.text }} />
             ) : (

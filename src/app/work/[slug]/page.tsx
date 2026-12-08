@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = PROJECTS.find((x) => x.slug === slug);
   if (!p) return {};
   return {
-    title: `${p.name} — case`,
+    title: `${p.name}: case`,
     description: p.line,
     alternates: { canonical: `/work/${p.slug}` },
   };
@@ -33,9 +33,9 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
   return (
     <article className="case" data-chapter="work">
-      <p className="mono" style={{ marginBottom: 18 }}>
+      <p className="mono" style={{ marginBottom: 16 }}>
         <Link href="/" data-hover className="footer-link">
-          ← BACK TO INDEX
+          Back to index
         </Link>
       </p>
 
@@ -45,7 +45,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
         </span>
         <h1 className="case-name serif">{p.name}</h1>
         <span className="mono" style={{ color: "var(--ink-dim)" }}>
-          {p.year} · {p.status ?? "SHIPPED"}
+          {p.year}, {p.status ?? "Shipped"}
         </span>
       </header>
 
@@ -56,7 +56,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </div>
 
       <section className="case-block">
-        <h2 className="mono case-h">PROBLEM</h2>
+        <h2 className="case-h">Problem</h2>
         {cs.problem.map((t, i) => (
           <p className="case-p" key={i} data-reveal>
             {t}
@@ -65,7 +65,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </section>
 
       <section className="case-block">
-        <h2 className="mono case-h">APPROACH</h2>
+        <h2 className="case-h">Approach</h2>
         {cs.approach.map((t, i) => (
           <p className="case-p" key={i} data-reveal>
             {t}
@@ -74,7 +74,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </section>
 
       <section className="case-block" data-reveal>
-        <h2 className="mono case-h">NUMBERS</h2>
+        <h2 className="case-h">Numbers</h2>
         <div className="case-numbers">
           {cs.numbers.map((n) => (
             <div key={n.k}>
@@ -86,8 +86,8 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </section>
 
       <section className="case-block">
-        <h2 className="mono case-h">LIMITS — HONESTLY</h2>
-        <ul className="case-limits" style={{ paddingLeft: 18 }}>
+        <h2 className="case-h">Limits, honestly</h2>
+        <ul className="case-limits" style={{ paddingLeft: 16 }}>
           {cs.limits.map((t, i) => (
             <li key={i} data-reveal>
               {t}
@@ -97,33 +97,33 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       </section>
 
       <section className="case-block">
-        <h2 className="mono case-h">LINKS</h2>
+        <h2 className="case-h">Links</h2>
         <div className="case-links">
           <a className="case-link mono" data-hover href={p.repo} target="_blank" rel="noreferrer">
-            REPOSITORY ↗
+            Repository
           </a>
           {p.demo ? (
             <a className="case-link mono" data-hover href={p.demo} target="_blank" rel="noreferrer">
-              LIVE DEMO ↗
+              Live demo
             </a>
           ) : null}
           {p.site ? (
             <a className="case-link mono" data-hover href={p.site} target="_blank" rel="noreferrer">
-              SITE ↗
+              Site
             </a>
           ) : null}
           <a className="case-link mono" data-hover href="/resume.pdf" target="_blank" rel="noreferrer">
-            RESUME.PDF ↗
+            Résumé
           </a>
         </div>
       </section>
 
       <nav className="case-nav mono" aria-label="project navigation">
         <Link href={`/work/${prev.slug}`} data-hover>
-          ← {prev.name}
+          {prev.name}
         </Link>
         <Link href={`/work/${next.slug}`} data-hover>
-          {next.name} →
+          {next.name}
         </Link>
       </nav>
     </article>

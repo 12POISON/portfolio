@@ -199,7 +199,7 @@ export default function Preloader() {
         </div>
         <div className="boot-foot mono">
           <span>{String(pct).padStart(3, "0")}%</span>
-          <span className="boot-skip">CLICK OR ANY KEY TO SKIP</span>
+          <span className="boot-skip">Click or press any key to skip</span>
         </div>
       </div>
       <noscript>

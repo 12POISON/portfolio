@@ -7,10 +7,10 @@ import { LOG } from "@/lib/content";
 export default function Log() {
   return (
     <section data-chapter="log" id="log" className="chapter log" aria-label="log">
-      <ChapHead num="05" title="LOG" note="EDUCATION · BUILDS · RECOGNITION" />
+      <ChapHead num="05" title="Log" note="Education, builds, recognition" />
 
       <h2 className="chapter-title serif" data-reveal>
-        Append-only <em>history</em>.
+        Append-only history.
       </h2>
 
       <ol className="log-list">

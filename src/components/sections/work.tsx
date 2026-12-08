@@ -20,12 +20,12 @@ export default async function Work() {
     <section data-chapter="work" id="work" className="chapter work" aria-label="work">
       <ChapHead
         num="02"
-        title="WORK"
-        note={`${String(total).padStart(2, "0")} PUBLIC ARTIFACTS · ${live ? "LIVE FEED" : "CACHED"}`}
+        title="Work"
+        note={`${String(total).padStart(2, "0")} public artifacts, ${live ? "live feed" : "cached"}`}
       />
 
       <h2 className="chapter-title serif" data-reveal>
-        Systems that survive <em>review</em>.
+        Systems that survive review.
       </h2>
 
       <div className="rows">
@@ -36,7 +36,7 @@ export default async function Work() {
               href={p.repo}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${p.name} — open repository`}
+              aria-label={`${p.name}: open repository`}
             />
             <span className="row-num mono" data-row-num>
               #{p.num}
@@ -47,13 +47,10 @@ export default async function Work() {
             <span className="row-line">{p.line}</span>
             <span className="row-stack mono">{p.stack}</span>
             <span className="row-year mono">{p.year}</span>
-            <span className="row-status mono">{p.status ?? "SHIPPED"}</span>
+            <span className="row-status mono">{p.status ?? "Shipped"}</span>
             <a className="row-case mono" href={`/work/${p.slug}`} data-hover>
-              CASE ↗
+              Case
             </a>
-            <span className="row-glyph mono" aria-hidden="true">
-              ↗
-            </span>
           </ReadmeDrop>
         ))}
 
@@ -64,7 +61,7 @@ export default async function Work() {
               href={r.url}
               target="_blank"
               rel="noreferrer"
-              aria-label={`${r.name} — open repository`}
+              aria-label={`${r.name}: open repository`}
             />
             <span className="row-num mono" data-row-num>
               #{String(PROJECTS.length + i + 1).padStart(2, "0")}
@@ -72,10 +69,10 @@ export default async function Work() {
             <a className="row-name serif" href={r.url} target="_blank" rel="noreferrer" data-hover>
               {r.name}
             </a>
-            <span className="row-line">{r.description || "— no README theatrics, just code."}</span>
+            <span className="row-line">{r.description || "No README theatrics, just code."}</span>
             <span className="row-stack mono">{r.stack}</span>
             <span className="row-year mono">{r.updated}</span>
-            <span className="row-status mono">{r.homepage ? "LIVE" : "OPEN-SOURCE"}</span>
+            <span className="row-status mono">{r.homepage ? "Live" : "Open source"}</span>
             <a
               className="row-case mono"
               href={r.homepage ?? r.url}
@@ -83,22 +80,19 @@ export default async function Work() {
               rel="noreferrer"
               data-hover
             >
-              {r.homepage ? "OPEN ↗" : "GITHUB ↗"}
+              {r.homepage ? "Open" : "GitHub"}
             </a>
-            <span className="row-glyph mono" aria-hidden="true">
-              ↗
-            </span>
           </ReadmeDrop>
         ))}
       </div>
 
       <p className="mono who-foot" data-reveal>
-        * INDEX SYNCED TO github.com/WHITEJACK5 · CACHE 5M · CASE PAGES FOR THE SIX FLAGSHIPS
+        * Index synced to github.com/WHITEJACK5. Cache 5 min. Case pages for the six flagships.
       </p>
 
       <Marquee
         className="work-marquee"
-        items={["TRACER 53 MS", "AUPRC 83% CEILING", "PR-AUC 0.35", "+$7.4M POLICY", "D2/20", "74.4% COVERAGE", "WHITEJACK5"]}
+        items={["Tracer, 53 ms", "AUPRC 83% of ceiling", "PR-AUC 0.35", "+$7.4M policy", "D2/20", "74.4% coverage", "WHITEJACK5"]}
       />
     </section>
   );

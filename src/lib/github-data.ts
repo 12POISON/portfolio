@@ -9,7 +9,7 @@ export type RepoRow = {
   name: string; // uppercased repo name
   url: string;
   description: string;
-  stack: string; // primary language, uppercased
+  stack: string; // primary language, as GitHub names it
   updated: string; // last push, YYYY.MM.DD
   homepage: string | null;
   stars: number;
@@ -32,7 +32,7 @@ function mapRepo(r: RawRepo): RepoRow {
     name: (r.name ?? "").toUpperCase(),
     url: r.html_url ?? "https://github.com/WHITEJACK5",
     description: (r.description ?? "").trim(),
-    stack: (r.language ?? "CODE").toUpperCase(),
+    stack: r.language ?? "Code", // primary language as GitHub names it
     updated: (r.pushed_at ?? "").slice(0, 10).replaceAll("-", "."),
     homepage: r.homepage || null,
     stars: r.stargazers_count ?? 0,

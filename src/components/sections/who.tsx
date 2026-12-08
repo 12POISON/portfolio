@@ -12,7 +12,7 @@ import { AMBITIONS, OWNER } from "@/lib/content";
 export default function Who() {
   return (
     <section data-chapter="who" id="who" className="chapter who" aria-label="who">
-      <ChapHead num="01" title="WHO" note={OWNER.handle} />
+      <ChapHead num="01" title="Who" note={OWNER.handle} />
 
       <div className="who-statements">
         {OWNER.positioning.map((s, i) => (
@@ -24,7 +24,7 @@ export default function Who() {
 
       <div className="who-grid">
         <div className="who-portrait" data-reveal>
-          <Win title="portrait.pcx" meta="1-BIT · BAYER-8">
+          <Win title="portrait.pcx" meta="1-bit, Bayer-8">
             <DitherImg
               name="portrait-id"
               alt="dithered 1-bit ID-style portrait"
@@ -34,30 +34,30 @@ export default function Who() {
         </div>
 
         <div className="who-right">
-          <Win title="who.dat" meta="EGO + RECORD · UNEDITED">
-            <p className="mono win-sec">AMBITION</p>
+          <Win title="who.dat" meta="Ego and record, unedited">
+            <p className="mono win-sec">Ambition</p>
             <ol className="principles principles-sm">
               <li className="principle">
                 <span className="mono principle-id">{AMBITIONS[0].id}</span>
                 <span className="principle-t serif">{AMBITIONS[0].t}</span>
-                <span className="mono principle-d">— {AMBITIONS[0].d}</span>
+                <span className="mono principle-d">{AMBITIONS[0].d}</span>
               </li>
             </ol>
 
             <div className="edu-div" aria-hidden="true" />
 
-            <p className="mono win-sec">EDUCATION</p>
+            <p className="mono win-sec">Education</p>
             <dl className="edu">
               <div className="edu-row">
-                <dt className="mono">INSTITUTE</dt>
+                <dt className="mono">Institute</dt>
                 <dd className="edu-v serif">{OWNER.education.school}</dd>
               </div>
               <div className="edu-row">
-                <dt className="mono">PROGRAM</dt>
+                <dt className="mono">Program</dt>
                 <dd className="edu-v serif">B.Tech · Artificial Intelligence &amp; ML</dd>
               </div>
               <div className="edu-row">
-                <dt className="mono">SPAN</dt>
+                <dt className="mono">Span</dt>
                 <dd className="edu-v mono edu-strong">{OWNER.education.span}</dd>
               </div>
               <div className="edu-row">
@@ -65,12 +65,12 @@ export default function Who() {
                 <dd className="edu-v mono edu-strong">{OWNER.education.gpa}</dd>
               </div>
               <div className="edu-row">
-                <dt className="mono">CAMPUS</dt>
+                <dt className="mono">Campus</dt>
                 <dd className="edu-v serif">{OWNER.education.place}, IN</dd>
               </div>
             </dl>
 
-            <p className="mono who-count">NO PAUSE · THE DEGREE IS THE FLOOR</p>
+            <p className="mono who-count">No pause. The degree is the floor</p>
           </Win>
         </div>
       </div>
@@ -87,17 +87,17 @@ export default function Who() {
         ))}
       </div>
       <p className="mono who-foot" data-reveal>
-        * FROM RESUME & PUBLIC REPOS · AS_OF {OWNER.as_of}
+        * From résumé and public repos, as of {OWNER.as_of}
       </p>
 
       <div className="who-principles" data-reveal>
-        <Win title="principles.txt" meta="READ-ONLY">
+        <Win title="principles.txt" meta="Read-only">
           <ol className="principles">
             {OWNER.principles.map((p) => (
               <li key={p.id} className="principle">
                 <span className="mono principle-id">{p.id}</span>
                 <span className="principle-t serif">{p.t}</span>
-                <span className="mono principle-d">— {p.d}</span>
+                <span className="mono principle-d">{p.d}</span>
               </li>
             ))}
           </ol>

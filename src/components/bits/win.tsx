@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 
-// OS window chrome — the framing device of the whole site.
-// Server-safe (no JS). Close buttons are decorative unless onClose is wired
-// separately by the popup variant in easter eggs.
+// Panel — hairline-edged block. The filename is the panel heading,
+// set in the body face; no title-bar chrome, no traffic-light dots.
+// Server-safe (no JS). Close buttons are wired separately by callers
+// that place them in the panel head row (menu, easter eggs).
 
 export default function Win({
   title,
@@ -20,11 +21,6 @@ export default function Win({
   return (
     <div className={`win ${className}`}>
       <div className="win-bar">
-        <span className="win-dots" aria-hidden="true">
-          <i />
-          <i />
-          <i />
-        </span>
         <span className="mono win-title">{title}</span>
         <span className="mono win-meta">{meta ?? ""}</span>
       </div>

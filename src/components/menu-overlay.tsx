@@ -26,7 +26,7 @@ export default function MenuOverlay() {
     const el = document.querySelector(`[data-chapter="${id}"]`);
     if (!el) return;
     const lenis = (window as unknown as { __wjLenis?: { scrollTo: (t: Element, o?: object) => void } }).__wjLenis;
-    lenis?.scrollTo(el, { offset: -10, duration: 1.2 }) ?? el.scrollIntoView();
+    lenis?.scrollTo(el, { offset: -72, duration: 1.2 }) ?? el.scrollIntoView();
   };
 
   return (
@@ -50,14 +50,9 @@ export default function MenuOverlay() {
             transition={{ duration: 0.34, ease: [0.16, 1, 0.3, 1] }}
           >
             <div className="win-bar">
-              <span className="win-dots" aria-hidden="true">
-                <i />
-                <i />
-                <i />
-              </span>
-              <span className="mono win-title">index.exe — chapter map</span>
+              <span className="mono win-title">index.exe: chapter map</span>
               <button type="button" className="mono hud-btn" data-hover onClick={() => store.setMenu(false)}>
-                CLOSE ×
+                Close
               </button>
             </div>
             <nav className="menu-body" aria-label="chapters">
@@ -74,9 +69,6 @@ export default function MenuOverlay() {
                 >
                   <span className="mono menu-num">{c.num}</span>
                   <span className="serif menu-title">{c.title}</span>
-                  <span className="mono menu-arrow" aria-hidden="true">
-                    ↘
-                  </span>
                 </motion.button>
               ))}
             </nav>

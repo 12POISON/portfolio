@@ -4,8 +4,9 @@ import { useEffect, useRef, useState } from "react";
 import { store, useMotionOn, useScrolled } from "@/lib/animation/motion-store";
 import { OWNER } from "@/lib/content";
 
-// Fixed viewport frame — 1px inset border with corner HUD.
-// THE TOP-LEFT CORNER IS EMPTY BY DESIGN: no logo, no name, ever.
+// Edge-aligned top bar — meta on the left, actions on the right.
+// THE TOP-LEFT CARRIES NO LOGO BY DESIGN: no name, ever (handle wordmark
+// stays as plain text at the right edge group, as before).
 // Triple-click the clock → error easter egg.
 
 const IST = "Asia/Kolkata";
@@ -42,12 +43,26 @@ export default function Frame() {
   const pct = String(Math.min(100, Math.round(scrolled * 100))).padStart(2, "0");
 
   return (
-    <div className="hud-frame">
-      {/* corner labels sit ON the border line; top-left stays empty on purpose */}
+    <header className="hud-frame">
+      <span className="hud-slot hud-bl mono">
+        <span className="nav-coords">{OWNER.hud.coords}</span>
+        <button type="button" className="hud-btn mono" data-hover onClick={onClock} aria-label="local time">
+          IST {clock}
+        </button>
+        <span className="nav-pct" aria-hidden="true">{pct}%</span>
+      </span>
+
+      <span className="hud-slot hud-br mono">
+        <span>{OWNER.hud.version}</span>
+        <span>{OWNER.handle}</span>
+      </span>
 
       <span className="hud-slot hud-tr">
+        <a className="hud-btn mono" data-hover href={`mailto:${OWNER.email}`}>
+          Email
+        </a>
         <button type="button" className="hud-btn mono" data-hover onClick={() => store.setMenu(true)}>
-          INDEX +
+          Index
         </button>
         <button
           type="button"
@@ -56,22 +71,9 @@ export default function Frame() {
           aria-pressed={motionOn}
           onClick={() => store.toggleMotion()}
         >
-          MOTION {motionOn ? "ON" : "OFF"}
+          Motion {motionOn ? "on" : "off"}
         </button>
       </span>
-
-      <span className="hud-slot hud-bl mono">
-        <span>{OWNER.hud.coords}</span>
-        <button type="button" className="hud-btn mono" data-hover onClick={onClock} aria-label="local time">
-          IST {clock}
-        </button>
-        <span aria-hidden="true">{pct}%</span>
-      </span>
-
-      <span className="hud-slot hud-br mono">
-        <span>{OWNER.hud.version}</span>
-        <span>{OWNER.handle}</span>
-      </span>
-    </div>
+    </header>
   );
 }

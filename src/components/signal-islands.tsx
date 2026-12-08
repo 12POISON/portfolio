@@ -33,7 +33,7 @@ export function EmailCopy() {
         whileTap={{ scale: 0.96 }}
         aria-live="polite"
       >
-        {copied ? "COPIED ▓" : "COPY □"}
+        {copied ? "Copied" : "Copy email"}
       </motion.button>
       <AnimatePresence>
         {copied && (
@@ -44,7 +44,7 @@ export function EmailCopy() {
             exit={{ opacity: 0, y: -4 }}
             transition={{ duration: 0.2 }}
           >
-            COPIED TO CLIPBOARD — VERIFY BEFORE SEND.
+            Copied to clipboard. Verify before you send.
           </motion.span>
         )}
       </AnimatePresence>
@@ -60,7 +60,7 @@ export function MailTo() {
   return (
     <form className="mailto" onSubmit={(e) => e.preventDefault()}>
       <label className="mono mailto-label" htmlFor="mailto-subject">
-        SUBJECT
+        Subject
       </label>
       <input
         id="mailto-subject"
@@ -71,7 +71,7 @@ export function MailTo() {
         maxLength={120}
       />
       <label className="mono mailto-label" htmlFor="mailto-body">
-        MESSAGE
+        Message
       </label>
       <textarea
         id="mailto-body"
@@ -79,7 +79,7 @@ export function MailTo() {
         rows={4}
         value={body}
         onChange={(e) => setBody(e.target.value)}
-        placeholder="no backend here — this composes your mail client, honestly."
+        placeholder="No backend here. This composes your mail client, honestly."
         maxLength={2000}
       />
       <motion.a
@@ -89,7 +89,7 @@ export function MailTo() {
         whileTap={{ scale: 0.97 }}
         aria-label="open email composer"
       >
-        COMPOSE ↗
+        Compose email
       </motion.a>
     </form>
   );

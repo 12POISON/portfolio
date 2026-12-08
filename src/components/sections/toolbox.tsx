@@ -9,15 +9,15 @@ import { TOOLBOX } from "@/lib/content";
 export default function Toolbox() {
   return (
     <section data-chapter="toolbox" id="toolbox" className="chapter toolbox" aria-label="toolbox">
-      <ChapHead num="04" title="TOOLBOX" note="CORE FIRST · EXPLORED SECOND" />
+      <ChapHead num="04" title="Toolbox" note="Core first, explored second" />
 
       <h2 className="chapter-title serif" data-reveal>
-        The machine <em>room</em>.
+        The machine room.
       </h2>
 
       <div className="tb-grid">
         <div data-reveal>
-          <Win title="certs" meta="VERIFIED ×3">
+          <Win title="certs" meta="Verified ×3">
             <ul className="cert-list">
               {TOOLBOX.certs.map((c) => (
                 <li key={c.name} className="cert">
@@ -31,7 +31,7 @@ export default function Toolbox() {
                     rel="noreferrer"
                     data-hover
                   >
-                    VIEW CREDENTIAL ↗
+                    View credential
                   </a>
                 </li>
               ))}
@@ -40,7 +40,7 @@ export default function Toolbox() {
         </div>
 
         <div data-reveal>
-          <Win title="skills" meta="6 FOLDERS">
+          <Win title="skills" meta="6 folders">
             <div className="zip">
               {TOOLBOX.folders.map((f) => (
                 <div className="zip-folder" key={f.name}>
