@@ -77,7 +77,9 @@ everywhere.
 
 ## Deploy notes
 
-- Set `NEXT_PUBLIC_SITE_URL` to the real domain for correct canonical/sitemap/OG URLs.
+- Canonical/sitemap/OG URLs default to the Vercel production alias
+  (`https://portfolio-12poisons-projects.vercel.app`); set `NEXT_PUBLIC_SITE_URL`
+  to override it when a custom domain is bound.
 - Any static host works (Vercel recommended). `npm run assets` must run before the
   first build (it generates `public/d/`); outputs are committed-friendly (tiny).
 - Performance targets: LCP ≤ 2.0 s (hero `stride-portrait` is an eager pre-dithered PNG),
