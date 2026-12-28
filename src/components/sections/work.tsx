@@ -4,9 +4,10 @@ import ReadmeDrop from "@/components/bits/readme-drop";
 import { PROJECTS } from "@/lib/content";
 import { getRepos } from "@/lib/github-data";
 
-// 02 — WORK index. Driven by GitHub: the three curated flagships first (with
-// /work case pages), then every other public non-fork repo pulled live from
-// the GitHub API (ISR 5 min), so new repos appear here automatically.
+// 02 — WORK index. Driven by GitHub: the three curated flagships first (case
+// pages live at /work/[slug] and in the footer), then every other public
+// non-fork repo pulled live from the GitHub API (ISR 5 min), so new repos
+// appear here automatically. Every row's pill is the same GitHub link.
 
 export default async function Work() {
   const { live, repos } = await getRepos();
@@ -48,8 +49,15 @@ export default async function Work() {
               <span className="row-stack mono">{p.stack}</span>
               <span className="row-year mono">{p.year}</span>
               <span className="row-status">{p.status ?? "Shipped"}</span>
-              <a className="row-case" href={`/work/${p.slug}`} data-hover>
-                Case
+              <a
+                className="row-case"
+                href={p.repo}
+                target="_blank"
+                rel="noreferrer"
+                data-hover
+                aria-label={`${p.name}: open GitHub repository`}
+              >
+                GitHub
               </a>
             </ReadmeDrop>
           ))}
@@ -75,19 +83,20 @@ export default async function Work() {
               <span className="row-status">{r.homepage ? "Live" : "Open source"}</span>
               <a
                 className="row-case"
-                href={r.homepage ?? r.url}
+                href={r.url}
                 target="_blank"
                 rel="noreferrer"
                 data-hover
+                aria-label={`${r.name}: open GitHub repository`}
               >
-                {r.homepage ? "Open" : "GitHub"}
+                GitHub
               </a>
             </ReadmeDrop>
           ))}
         </div>
 
         <p className="foot-note" data-reveal>
-          * Index synced to github.com/WHITEJACK5. Cache 5 min. Case pages for the three flagships.
+          * Index synced to github.com/WHITEJACK5. Cache 5 min. Every GitHub pill opens the repo; case pages for the three flagships live in the footer.
         </p>
 
         <Marquee

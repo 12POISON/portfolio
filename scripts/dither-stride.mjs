@@ -1,5 +1,7 @@
 // Late Edition photo pipeline: raw/stride/* photos -> Bayer 8x8 ordered 1-bit
 // PNGs in public/d + manifest entries (merged into src/data/asset-manifest.json).
+// Exception: portrait-id (hackathon floor) stays a real continuous-tone B/W
+// photo — grayscale PNG + AVIF, no Bayer dither, no pixelated rendering.
 // Run: node scripts/dither-stride.mjs
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import sharp from "sharp";
@@ -19,8 +21,9 @@ const BAYER = [
 const JOBS = [
   { in: "raw/stride/portrait.png", name: "stride-portrait", w: 840, crop: { left: 0, top: 418, width: 941, height: 1254 }, gain: 1.05, bias: -6 },
   { in: "raw/stride/award.jpg", name: "stride-award", w: 1600, gain: 1.5, bias: -62 },
-  // the WHO portrait slot keeps its legacy manifest key "portrait-id" (field kept)
-  { in: "raw/stride/hackathon.jpg", name: "portrait-id", w: 1600, gain: 1.25, bias: -30, drop: ["avif"] },
+  // the WHO portrait slot keeps its legacy manifest key "portrait-id" (field kept);
+  // real: true = continuous-tone grayscale, not dithered (owner's call)
+  { in: "raw/stride/hackathon.jpg", name: "portrait-id", w: 1600, real: true },
   { in: "raw/stride/classroom.jpeg", name: "stride-classroom", w: 1280, gain: 1.2, bias: -24 },
 ];
 
@@ -39,6 +42,18 @@ for (const job of JOBS) {
     .resize({ width: job.w, withoutEnlargement: true })
     .greyscale()
     .normalise();
+
+  if (job.real) {
+    const tone = pipe.toColourspace("b-w");
+    const png = await tone.clone().png({ compressionLevel: 9, effort: 10 }).toFile(`public/d/${job.name}.png`);
+    const avif = await tone.clone().avif({ quality: 60, effort: 6 }).toFile(`public/d/${job.name}.avif`);
+    manifest[job.name] = { width: png.width, height: png.height, png: png.size, avif: avif.size };
+    console.log(
+      `${job.name} (real B/W) ${png.width}x${png.height} - ${(png.size / 1024).toFixed(0)} KB png, ${(avif.size / 1024).toFixed(0)} KB avif`
+    );
+    continue;
+  }
+
   if (job.gain || job.bias) pipe = pipe.linear(job.gain ?? 1, job.bias ?? 0);
   const { data, info } = await pipe
     .toColourspace("b-w")
@@ -65,5 +80,5 @@ for (const job of JOBS) {
   console.log(`${job.name}.png ${width}x${height} - ${(png.size / 1024).toFixed(0)} KB`);
 }
 
-writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n");
 console.log("manifest -> src/data/asset-manifest.json");

@@ -3,8 +3,8 @@ import Marquee from "@/components/bits/marquee";
 import Plate from "@/components/bits/plate";
 import { TOOLBOX } from "@/lib/content";
 
-// 04 — TOOLBOX: certs plate + skills folders (core first, explored second,
-// honest depth), then two marquee rows (focus / current).
+// 04 — TOOLBOX: certs plate + skills folders (every chip the same bold,
+// capital style; core listed first, explored second), then two marquee rows.
 
 export default function Toolbox() {
   return (
@@ -18,7 +18,7 @@ export default function Toolbox() {
 
         <div className="tb-grid">
           <div className="tb-col" data-reveal>
-            <Plate title="certs" meta="Verified ×3">
+            <Plate title="certs" meta="Verified ×5">
               <ul className="cert-list">
                 {TOOLBOX.certs.map((c) => (
                   <li key={c.name} className="cert">
@@ -47,13 +47,8 @@ export default function Toolbox() {
                   <div className="zip-folder" key={f.name}>
                     <span className="zip-name mono">{f.name}/</span>
                     <span className="zip-files">
-                      {f.core.map((t) => (
+                      {[...f.core, ...(f.explored ?? [])].map((t) => (
                         <span className="file mono" data-hover key={t}>
-                          {t}
-                        </span>
-                      ))}
-                      {f.explored?.map((t) => (
-                        <span className="file file-explored mono" data-hover key={t}>
                           {t}
                         </span>
                       ))}

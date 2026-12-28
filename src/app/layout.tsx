@@ -24,7 +24,7 @@ const serif = Instrument_Serif({
   display: "swap",
 });
 const mono = JetBrains_Mono({
-  weight: ["400", "600"],
+  weight: ["400", "600", "700"],
   subsets: ["latin"],
   variable: "--font-jetbrains",
   display: "swap",
@@ -117,7 +117,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </LenisProvider>
         {/* Shared real-time 1-bit filter: photos opt in via CSS
             `filter: grayscale(1) url(#wj-onebit)`. Zero JS. README images inside
-            the work dropdown stay full colour by design. */}
+            the work dropdown stay full colour by design, and portrait-id is a
+            continuous-tone B/W photo that skips the dither. */}
         <svg aria-hidden="true" focusable="false" style={{ position: "absolute", width: 0, height: 0, overflow: "hidden" }}>
           <filter id="wj-onebit" colorInterpolationFilters="sRGB">
             <feComponentTransfer>

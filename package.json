@@ -2,7 +2,7 @@
   "name": "whitejack5-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Late Edition — personal portfolio of WHITEJACK5. Newspaper editorial world: warm paper, midnight ink, cobalt accent, acid highlighter, 1-bit dithered photos.",
+  "description": "Late Edition — personal portfolio of WHITEJACK5. Newspaper editorial world: warm paper, midnight ink, cobalt accent, acid highlighter, 1-bit dithered photos with one real B/W print.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

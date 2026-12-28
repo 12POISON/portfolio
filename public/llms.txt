@@ -7,7 +7,7 @@
 
 ## Identity
 - Handle: WHITEJACK5 (public identity; visible site intentionally shows no name)
-- This site: "Late Edition", newspaper/print editorial on warm paper, midnight ink, cobalt accent, acid highlighter; 1-bit dithered photos in paper plates
+- This site: "Late Edition", newspaper/print editorial on warm paper, midnight ink, cobalt accent, acid highlighter; 1-bit dithered photos in paper plates (the hackathon-floor photo is a real B/W photograph)
 - Tags: applied-ai, ml-systems, fraud-detection, full-stack, nextjs, fastapi
 
 ## Key work (verified numbers)
@@ -25,9 +25,11 @@
 - GitHub Pull Shark ×2 · 9 public repos · GPA 8.8/10.0
 
 ## Credentials
-- Machine Learning Specialization — Stanford Online & DeepLearning.AI (2026)
-- Generative AI with LLMs — DeepLearning.AI & AWS (2026)
-- Retrieval-Augmented Generation — DeepLearning.AI (2026)
+- Machine Learning Specialization — Stanford Online & DeepLearning.AI (2026.07)
+- Generative AI with LLMs — DeepLearning.AI & AWS (2026.08)
+- Retrieval-Augmented Generation — DeepLearning.AI (2026.08)
+- Goldman Sachs Operations Job Simulation — Forage (2026.12)
+- Financial Markets — Yale University via Coursera (2026.12)
 
 ## Contact
 - Email: bharadwajareddydevireddy@gmail.com
@@ -35,7 +37,7 @@
 - LinkedIn: https://www.linkedin.com/in/devireddybharadwaja
 - LeetCode: https://leetcode.com/u/devireddy5
 - Instagram: https://www.instagram.com/futurebug5
-- Resume: /resume.pdf
+- Resume (2026.12 edition): /resume.pdf
 
 ## Principles
 1. Reproducible evaluation before optimization — a number you cannot re-derive is not a result.

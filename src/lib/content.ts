@@ -1,13 +1,13 @@
 // SINGLE SOURCE OF CONTENT, WHITEJACK5 portfolio ("Late Edition").
 // Real name lives ONLY in invisible metadata (layout.tsx JSON-LD). Never render it.
-// All figures verified against the owner's résumé (2026.11) + live repo READMEs.
+// All figures verified against the owner's résumé (2026.12) + live repo READMEs.
 
 export const OWNER = {
   handle: "WHITEJACK5",
   tagline: "Tackling the stride",
   email: "bharadwajareddydevireddy@gmail.com",
   role: "Applied AI engineer & full-stack builder",
-  as_of: "2026.11",
+  as_of: "2026.12",
   // *italic* = the ONE emphasized serif-italic word per statement
   positioning: [
     "I turn messy data into systems that are truly *measurable*, fraud risk engines scored in milliseconds, calibrated on numbers you can re-derive.",
@@ -208,6 +208,18 @@ export const TOOLBOX: {
       when: "2026.08",
       url: "https://www.coursera.org/account/accomplishments/certificate/QJZSNQS6ARBG",
     },
+    {
+      name: "Goldman Sachs Operations Job Simulation",
+      by: "Forage",
+      when: "2026.12",
+      url: "https://www.theforage.com/completion-certificates/MBA4MnZTNFEoJZGnk/wNge9cjzNTXD2acrv_MBA4MnZTNFEoJZGnk_6a659702e22952070f48ae81_1798133566659_completion_certificate.pdf",
+    },
+    {
+      name: "Financial Markets",
+      by: "Yale University, Coursera",
+      when: "2026.12",
+      url: "https://coursera.org/verify/KBOFGS6TQ0GV",
+    },
   ],
   marquee: [
     ["Applied AI", "ML systems", "Fraud graphs", "Citation-grounded RAG", "Calibration", "SHAP", "Reproducible evals"],
@@ -224,6 +236,8 @@ export const LOG: LogEntry[] = [
   { d: "2026", t: "TRACER ships, Razorpay Buildathon", m: "53 ms p50, 18 rps, hash-chained ledger" },
   { d: "2026.07", t: "Machine Learning Specialization", m: "Stanford Online, DeepLearning.AI" },
   { d: "2026.08", t: "GenAI with LLMs and RAG certificates", m: "DeepLearning.AI, AWS" },
+  { d: "2026.12", t: "Financial Markets certificate", m: "Yale University, Coursera" },
+  { d: "2026.12", t: "Goldman Sachs Operations Job Simulation", m: "Forage" },
   { d: "2026", t: "Pull Shark ×2", m: "github.com/WHITEJACK5" },
   { d: "Now", t: "RegRAG, build window running", m: "D2/20, build window ends 06.12.2026." },
 ];

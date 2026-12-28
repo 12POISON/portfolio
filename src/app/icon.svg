@@ -1,28 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#000000"/>
-  <!-- abstract dithered orb — deliberately not a logo mark -->
-  <g fill="#EDECE8">
-    <rect x="14" y="2" width="4" height="2"/>
-    <rect x="10" y="4" width="2" height="2"/>
-    <rect x="14" y="4" width="4" height="2"/>
-    <rect x="20" y="4" width="2" height="2"/>
-    <rect x="8" y="6" width="2" height="2"/>
-    <rect x="12" y="6" width="8" height="2"/>
-    <rect x="22" y="6" width="2" height="2"/>
-    <rect x="6" y="8" width="2" height="2"/>
-    <rect x="10" y="8" width="2" height="2"/>
-    <rect x="14" y="8" width="4" height="2"/>
-    <rect x="20" y="8" width="2" height="2"/>
-    <rect x="24" y="8" width="2" height="2"/>
-    <rect x="4" y="10" width="2" height="2"/>
-    <rect x="8" y="10" width="4" height="2"/>
-    <rect x="14" y="10" width="4" height="2"/>
-    <rect x="20" y="10" width="4" height="2"/>
-    <rect x="26" y="10" width="2" height="2"/>
-    <rect x="4" y="14" width="24" height="2"/>
-    <rect x="4" y="18" width="24" height="2"/>
-    <rect x="6" y="22" width="20" height="2"/>
-    <rect x="8" y="26" width="16" height="2"/>
-    <rect x="12" y="28" width="8" height="2"/>
-  </g>
+  <!-- Late Edition mark: ink tile, paper W, acid full stop. -->
+  <rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="#10121c"/>
+  <path d="M6.8 9.6 L11.4 21.8 L16 12.4 L20.6 21.8 L25.2 9.6" fill="none" stroke="#f3efe4" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="23.6" y="23.2" width="4.6" height="4.6" fill="#efe64c"/>
 </svg>

@@ -1,5 +1,4 @@
 import DitherImg from "@/components/bits/dither-img";
-import LiveClock from "@/components/bits/live-clock";
 import { OWNER } from "@/lib/content";
 
 // 00 — HERO (Poster): the front page. Headline, one sentence and the two real
@@ -11,14 +10,6 @@ export default function Hero() {
     <section data-chapter="hero" className="hero" id="top" aria-label="intro">
       <div className="wrap poster-grid">
         <div className="poster-copy">
-          <div className="hero-dateline" data-hero-bit>
-            <span>Navi Mumbai</span>
-            <span className="hero-slash" aria-hidden="true">/</span>
-            <span>Late Edition, 2026</span>
-            <span className="hero-slash" aria-hidden="true">/</span>
-            <span className="hero-clock"><LiveClock /></span>
-          </div>
-
           <h1 className="poster-title" data-hero-bit>
             Tackling the <span className="poster-em">stride</span>.
           </h1>
@@ -31,7 +22,7 @@ export default function Hero() {
             <a className="btn btn-primary" href="#work" data-hover>
               See the work
             </a>
-            <a className="btn btn-ghost" href="/resume.pdf" data-hover>
+            <a className="btn btn-ghost" href="/resume.pdf" target="_blank" rel="noreferrer" data-hover>
               Résumé
             </a>
           </div>

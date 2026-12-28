@@ -3,11 +3,11 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 
-// EASTER EGGS: typed buffers + Konami + triple-click clock (frame.tsx).
-// whitejack5 fires the scramble pulse; konami, 333, poison and clock each open
+// EASTER EGGS: typed buffers + Konami.
+// whitejack5 fires the scramble pulse; konami, 333 and poison each open
 // a small night clipping. Framer Motion owns these cards.
 
-type EggId = "whitejack5" | "konami" | "333" | "poison" | "clock";
+type EggId = "whitejack5" | "konami" | "333" | "poison";
 
 const KONAMI = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
 
@@ -33,7 +33,6 @@ const CLIPPINGS: Record<EggId, { title: string; body: React.ReactNode }> = {
 > the other account exists.`}</pre>
     ),
   },
-  clock: { title: "Clock error", body: <p>Error 0x333: time is a construct. Try measuring something better.</p> },
 };
 
 export default function EasterEggs() {

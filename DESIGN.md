@@ -1,6 +1,6 @@
 ---
 name: "WHITEJACK5 Late Edition"
-description: "Newspaper/print editorial world: warm paper ground, midnight ink, broadcast cobalt accent, acid highlighter, night grounds at the close, 1-bit dithered photography in paper plates."
+description: "Newspaper/print editorial world: warm paper ground, midnight ink, broadcast cobalt accent, acid highlighter, night grounds at the close, 1-bit dithered photography in paper plates (one real B/W exception: the hackathon-floor print)."
 colors:
   paper: "#F3EFE4"
   paper-2: "#E9E2D2"
@@ -90,9 +90,9 @@ components:
 
 **Creative North Star: "The Late Edition"**
 
-The portfolio is set like the front page and inside pages of a newspaper printed on warm stock: a masthead strip with the handle and live dateline facts, a poster hero with one italic serif word in cobalt, chapter running heads set between heavy rules, and proof laid out in bordered plates with filename-style headers. The main run of the page is paper with midnight ink; the close (Signal and the footer) switches to the night edition with acid highlights.
+The portfolio is set like the front page and inside pages of a newspaper printed on warm stock: a masthead strip with the handle, a poster hero with one italic serif word in cobalt, chapter running heads set between heavy rules, and proof laid out in bordered plates with filename-style headers. The main run of the page is paper with midnight ink; the close (Signal and the footer) switches to the night edition with acid highlights.
 
-Imagery stays 1-bit: every photo in `public/d/` is a pre-dithered Bayer 8×8 PNG rendered crisp with `image-rendering: pixelated`, framed inside paper or night plates. The live GitHub README drop in the Work index is the one place colour is allowed in, so repository screenshots read as themselves on a night panel.
+Imagery stays 1-bit with one deliberate exception: `portrait-id` (the hackathon-floor photo, used in Who and Life) is a real continuous-tone grayscale photograph (`public/d/portrait-id.png` + `.avif`, rendered with `image-rendering: auto`). Every other photo in `public/d/` is a pre-dithered Bayer 8×8 PNG rendered crisp with `image-rendering: pixelated`, framed inside paper or night plates. The live GitHub README drop in the Work index is the one place colour is allowed in, so repository screenshots read as themselves on a night panel.
 
 **Key Characteristics:**
 
@@ -112,13 +112,13 @@ All colour and face tokens live in `src/app/tokens.css` under `@theme static`; `
 - **Paper** (`#F3EFE4`): the page ground and primary text colour on night.
 - **Paper 2 / Paper 3** (`#E9E2D2`, `#DDD4C0`): plates, commit graph empty cells, fill and hover tint on paper.
 - **Ink / Ink 2 / Ink dim** (`#10121C`, `#2B2E3D`, `#5B5D6B`): display and strong body, reading text, secondary meta.
-- **Line / Line strong** (`#CFC6B4`, `#8D8778`): hairlines, dashed dividers, ghost-button borders.
+- **Line / Line strong** (`#CFC6B4`, `#8D8778`): hairlines, dashed dividers, outline control borders (row GitHub pill).
 
 ### Signal
 
 - **Cobalt** (`#2545E8`): the single accent — italic hero word, chapter numerals, links, focus ring, commit graph levels, hover fill of the primary button.
 - **Cobalt deep / bright** (`#17279A`, `#7C96FF`): error ink and light-on-night accent, defined in the palette.
-- **Acid** (`#EFE64C`): highlighter — selection, row hover numerals, the hovered Case pill, the hero seal ring, night-panel links and status line.
+- **Acid** (`#EFE64C`): highlighter — selection, row hover numerals, the hovered GitHub pill, the hero seal ring, the favicon full stop, night-panel links and status line.
 
 ### Night
 
@@ -150,13 +150,13 @@ All colour and face tokens live in `src/app/tokens.css` under `@theme static`; `
 
 Single long page of semantic sections capped at `--content-max` (1240px) with a `--pad-x` gutter (`clamp(20px, 4vw, 64px)`), stepping to 28px / 20px gutter and 32px / 14px column gap at 60rem / 40rem. Case pages cap at `--case-max` (1100px) and the 404 page shares that width. Section rhythm uses `--section-gap-s` (112px), `--section-gap` (144px), `--section-gap-l` (176px).
 
-The hero is a two-column poster: copy on the left (dateline, headline, lede, primary + ghost actions, note) and the `stride-portrait` plate at 3:4 on the right with an acid-bordered circular `hand-orb` seal overlapping and a caption beneath. Below 980px it stacks, and short landscape viewports cap the hero plate height so the headline and actions stay in view.
+The hero is a two-column poster: copy on the left (headline, lede, primary + outline actions, note) and the `stride-portrait` plate at 3:4 on the right with an acid-bordered circular `hand-orb` seal overlapping and a caption beneath. Below 980px it stacks, and short landscape viewports cap the hero plate height so the headline and actions stay in view.
 
 Chapters read in order: 00 Hero, 01 Who, 02 Work, 03 Commits, 04 Toolbox, 05 Log, 06 Life, 07 Signal, footer. `--z-*` tokens stack masthead (300), modal menu (400), toast (500), boot (800).
 
 ## Elevation & Depth
 
-Paper surfaces are flat, separated by 1px ink or line rules. Only two things lift: the README drop (`box-shadow: 0 24px 48px` ink-mix over rows below, so rows never shift) and the menu overlay scrim. Dark plates (`.hero-plate`, `.who-plate`, `.log-plate`, `.life-stage`) are night grounds that frame 1-bit imagery.
+Paper surfaces are flat, separated by 1px ink or line rules. Only two things lift: the README drop (`box-shadow: 0 24px 48px` ink-mix over rows below, so rows never shift) and the menu overlay scrim. Dark plates (`.hero-plate`, `.who-plate`, `.log-plate`, `.life-stage`) are night grounds that frame the photography (1-bit prints, plus the real B/W hackathon photo).
 
 ## Shapes
 
@@ -168,22 +168,30 @@ Paper surfaces are flat, separated by 1px ink or line rules. Only two things lif
 ## Components
 
 ### Masthead
-Sticky paper strip, 1px ink bottom border, 64px min height plus safe-area inset, `.masthead-mark` handle with a cobalt square bullet, coordinates, then live IST clock, scroll percentage, Email link, Index button, and Motion toggle. Coordinates, clock, and percentage hide below 980px.
+Sticky paper strip, 1px ink bottom border, 64px min height plus safe-area inset, `.masthead-mark` handle with a cobalt square bullet, coordinates, scroll percentage, Email link, Index button, and Motion toggle. Coordinates and percentage hide below 980px; below 380px the controls tighten so the handle never collides with them.
+
+**Favicon:** `src/app/icon.svg` — the Late Edition mark: ink tile, paper "W", acid full stop. It replaces the old pixel-orb glyph.
 
 ### Hero
-Poster layout described above. Dateline uses `/` separators in cobalt; primary action "See the work" scrolls to `#work`; ghost action "Résumé" links `/resume.pdf`. An acid offset block sits behind the portrait plate on paper.
+Poster layout described above (no dateline row). Primary action "See the work" scrolls to `#work`; outline action "Résumé" opens `/resume.pdf` in a new tab. An acid offset block sits behind the portrait plate on paper.
 
 ### Plates
 `.plate` (paper-2, 1px ink border, 26px radius) with `.plate-head` (mono filename left, meta right, 1px ink bottom border) and `.plate-body` (24px padding, 20px on small screens). Used by `who.dat`, `principles`, `audit.log`, `events.log`, `certs`, `skills`, `mailto`, and case headers.
 
 ### Work rows and README drop
-Rows preserve the kept grid fields: `#num`, name, one-line, stack, year, status, Case/GitHub pill, plus the touch-only `Readme ▾ open` strip (hidden on hover-capable devices). Hover/focus-within inverts the row to ink with acid numeral and an acid Case pill. The README unfolds as an absolute night panel directly under the row, scroll capped at `min(480px, 62dvh)` with `overscroll-behavior: contain`; rendered README HTML keeps full-colour images and link styling. On touch (`@media (hover: none)`) the panel becomes an in-flow night card under the row instead of a hover overlay.
+Rows preserve the kept grid fields: `#num`, name, one-line, stack, year, status, GitHub pill, plus the touch-only `Readme ▾ open` strip (hidden on hover-capable devices). Every row — flagship and synced repo — uses the same "GitHub" pill (96px min width, right-aligned with the status column) linking to its GitHub repo; the desktop grid uses fixed tracks for year, status and pill so every column lines up across rows. Case pages live at `/work/<slug>` and are linked from the footer. Hover/focus-within inverts the row to ink with acid numeral and an acid GitHub pill. The README unfolds as an absolute night panel directly under the row, scroll capped at `min(480px, 62dvh)` with `overscroll-behavior: contain`; rendered README HTML keeps full-colour images and link styling. On touch (`@media (hover: none)`) the panel becomes an in-flow night card under the row instead of a hover overlay.
+
+### Toolbox plates
+Certs plate lists all five credentials (meta updates with the count). Skills plate renders every chip in one style: solid ink border on paper, JetBrains Mono 700, uppercase — no dimmed or dashed "explored" variant. Core tools are still listed before explored ones.
+
+### Résumé button
+`.btn-ghost` is an ink-outlined paper pill with ink label; hover/focus-visible inverts to ink fill with paper label. It disables text selection and tap highlighting, and opens `/resume.pdf` in a new tab (same for the Signal index row and case-page links).
 
 ### Statistics and case numbers
 Three-column `.stats` grids with top/bottom rules; values in JetBrains Mono clamp scale, unit line bold, label dim. Case pages reuse `.plate` for the lede, `Problem / Approach / Numbers / Limits, honestly / Links` blocks with `case-numbers` cards.
 
 ### Life slideshow
-Four-photo client slideshow (`stride-classroom`, `stride-award`, `portrait-id`, `stride-portrait`) in a 16:9 night stage (4:3 on small phones), with Prev / Pause-Play / Next pill controls, a mono `01 / 04` counter, caption and credit line. Auto-advances every 5s; reduced motion disables auto-advance and the toggle, and the first slide loads eager while the rest are lazy.
+Four-photo client slideshow (`stride-classroom`, `stride-award`, `portrait-id`, `stride-portrait`) in a 16:9 night stage (4:3 on small phones), with Prev / Pause-Play / Next pill controls, a mono `01 / 04` counter, caption and credit line. Three prints are 1-bit dithered; `portrait-id` is the real continuous-tone B/W photo (`real-photo`, no pixelation; AVIF first with PNG fallback). Auto-advances every 5s; reduced motion disables auto-advance and the toggle, and the first slide loads eager while the rest are lazy.
 
 ### Signal, footer, overlays
 Signal and footer share the night ground. Signal holds the closing CTA, large email link with copy button, five-row numbered social index, a paper `mailto` plate (`#mailto-subject`, `#mailto-body`, no backend), and the degree status line. The footer is a colophon: tagline, chapters/cases/status columns, copyright, serif quote with acid italic "I am", and back-to-top. Menu overlay, Easter-egg cards, boot preloader (night canvas wipe, mono log), and the 404 page follow the same tokens.
@@ -192,7 +200,8 @@ Signal and footer share the night ground. Signal holds the closing CTA, large em
 
 ### Do:
 - **Do** keep every colour, font, radius, duration, and layer in `tokens.css` (`@theme static`); reference tokens only.
-- **Do** keep site imagery 1-bit dithered PNGs inside plates, with manifest dimensions on every image.
+- **Do** keep site imagery 1-bit dithered PNGs inside plates, with manifest dimensions on every image — the single exception is `portrait-id`, the real continuous-tone B/W hackathon photo (PNG + AVIF, `.real-photo`).
+- **Do** keep every Toolbox skill chip in the same solid, 700-weight, uppercase style; core first, explored second, no dashed/dim variant.
 - **Do** keep the README drop full-colour on its night panel, capped at `min(480px, 62dvh)`, contained overscroll, and tap-accessible.
 - **Do** show content without JavaScript; reveals never hide content at rest.
 - **Do** keep the visible identity to the handle; the legal name lives only in JSON-LD, and the phone number never appears.
@@ -200,7 +209,7 @@ Signal and footer share the night ground. Signal holds the closing CTA, large em
 - **Do** support coarse pointers (44px targets, 16px inputs), safe-area insets, short landscape, and `prefers-reduced-motion`.
 
 ### Don't:
-- **Don't** add eyebrows or tracked uppercase labels, uppercase text-transform, or positive letter-spacing on small text.
+- **Don't** add eyebrows or tracked uppercase labels, uppercase text-transform (the Toolbox skill chips are the one sanctioned exception), or positive letter-spacing on small text.
 - **Don't** use gradient text, purple-blue gradients, side-stripe borders, or `transition: all`.
 - **Don't** fill more than one button recipe at rest or put accent fills on viewport-scale surfaces.
 - **Don't** add card-in-card nesting, OS-window chrome, or drop shadows on flat paper surfaces.

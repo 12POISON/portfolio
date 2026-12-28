@@ -3,18 +3,21 @@
 import { useEffect, useState } from "react";
 import ChapHead from "@/components/bits/chap-head";
 
-// 06 — LIFE: four prints from the owner's own camera roll, 1-bit dithered.
+// 06 — LIFE: four prints from the owner's own camera roll — three 1-bit
+// dithered, the hackathon floor photo kept as a real B/W photograph.
 // Auto-advances every five seconds with a visible pause control; reduced
 // motion turns auto-advance off and leaves Prev / Next in charge.
 
 type Slide = {
   src: string;
+  avif?: string;
   w: number;
   h: number;
   alt: string;
   caption: string;
   credit?: string;
   portrait?: boolean;
+  real?: boolean;
 };
 
 const SLIDES: Slide[] = [
@@ -35,11 +38,13 @@ const SLIDES: Slide[] = [
   },
   {
     src: "/d/portrait-id.png",
+    avif: "/d/portrait-id.avif",
     w: 1600,
     h: 900,
-    alt: "1-bit dithered photo of students gathered around a laptop on a hackathon floor",
+    alt: "Black-and-white photo of students gathered around a laptop on a hackathon floor",
     caption: "Hackathon floor, everyone leaning into the same screen.",
     credit: "Photo: Photo Circle RAIT",
+    real: true,
   },
   {
     src: "/d/stride-portrait.png",
@@ -94,18 +99,20 @@ export default function Life() {
 
         <figure className="life-frame" data-reveal>
           <div className="life-stage">
-            <img
-              key={i}
-              src={s.src}
-              width={s.w}
-              height={s.h}
-              alt={s.alt}
-              className={`life-img pixelated${s.portrait ? " life-img-portrait" : ""}`}
-              loading={i === 0 ? "eager" : "lazy"}
-              fetchPriority={i === 0 ? "high" : "auto"}
-              decoding="async"
-              draggable={false}
-            />
+            <picture key={i} className="life-picture">
+              {s.avif ? <source srcSet={s.avif} type="image/avif" /> : null}
+              <img
+                src={s.src}
+                width={s.w}
+                height={s.h}
+                alt={s.alt}
+                className={`life-img${s.real ? " real-photo" : " pixelated"}${s.portrait ? " life-img-portrait" : ""}`}
+                loading={i === 0 ? "eager" : "lazy"}
+                fetchPriority={i === 0 ? "high" : "auto"}
+                decoding="async"
+                draggable={false}
+              />
+            </picture>
           </div>
 
           <div className="life-bar">

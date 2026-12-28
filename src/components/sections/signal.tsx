@@ -53,7 +53,7 @@ export default function Signal() {
                   className="signal-row"
                   data-hover
                   href={s.href}
-                  target={s.href.startsWith("/") ? undefined : "_blank"}
+                  target="_blank"
                   rel="noreferrer"
                 >
                   <span className="signal-num mono">{String(i + 1).padStart(2, "0")}</span>

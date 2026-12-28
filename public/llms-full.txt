@@ -1,13 +1,14 @@
 # WHITEJACK5 — full reference (llms-full.txt)
 
 > Expanded plain-text companion to /llms.txt. Written for AI crawlers and
-> assistants: everything below is verified against the owner's resume (2026.11),
-> GitHub API and live repository READMEs. No invented facts.
+> assistants: owner facts are verified against the resume (2026.12), GitHub API
+> and live repository READMEs; the project write-ups below mirror the site's
+> published copy. No invented facts.
 
 ## Who
 
-- Handle: WHITEJACK5 (the only public identity; the site's visible UI shows no
-  legal name and no logo by explicit design).
+- Handle: WHITEJACK5 (the only public identity in the site's visible UI; no legal
+  name is rendered, only a simple "W" favicon mark).
 - Role: Applied AI engineer & full-stack builder — production ML, APIs, full-stack.
 - Location: Navi Mumbai, India.
 - Education: Ramrao Adik Institute of Technology (RAIT, D Y Patil University),
@@ -85,8 +86,10 @@ BOCW benefit tracking.
 - Machine Learning Specialization — Stanford Online & DeepLearning.AI (2026.07)
 - Generative AI with LLMs — DeepLearning.AI & AWS (2026.08)
 - Retrieval-Augmented Generation — DeepLearning.AI (2026.08)
+- Goldman Sachs Operations Job Simulation — Forage (2026.12)
+- Financial Markets — Yale University via Coursera (2026.12)
 
-## Toolbox (core first, explored second)
+## Toolbox (all chips styled alike; core listed first, explored second)
 
 - languages: Python, SQL, Java, C, C++ (explored: TypeScript, JavaScript, PHP,
   PowerShell)
@@ -106,7 +109,7 @@ BOCW benefit tracking.
 - LinkedIn: https://www.linkedin.com/in/devireddybharadwaja
 - LeetCode: https://leetcode.com/u/devireddy5
 - Instagram: https://www.instagram.com/futurebug5
-- Resume: /resume.pdf
+- Resume (2026.12 edition): /resume.pdf
 - Phone: deliberately not published on the website.
 
 ## About this site
@@ -115,9 +118,10 @@ BOCW benefit tracking.
   midnight ink, one broadcast cobalt accent, acid highlighter, night grounds for
   Signal and the footer. Display and body are Bricolage Grotesque, emphasis is
   Instrument Serif italic, figures and code are JetBrains Mono. Every site photo
-  is pre-dithered 1-bit (Bayer 8×8) PNG inside paper plates; the live GitHub
-  README drop and the LIFE slideshow keep their own rules.
+  is pre-dithered 1-bit (Bayer 8×8) PNG inside paper plates, except `portrait-id`
+  (the hackathon-floor photo), which is a real continuous-tone grayscale
+  photograph; the live GitHub README drop keeps full colour.
 - Stack: Next.js 15 + React 19 + TypeScript; GSAP (centrally managed timelines),
   Framer Motion (micro-interactions only), ogl WebGL boot wipe, Lenis smooth scroll.
 - Easter eggs (for humans, harmless to crawlers): typing "whitejack5",
-  the Konami code, "333", "poison", triple-clicking the HUD clock.
+  the Konami code, "333", and "poison".

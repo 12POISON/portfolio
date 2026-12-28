@@ -31,8 +31,9 @@ export default function Who() {
           <figure className="who-figure" data-reveal>
             <div className="who-plate">
               <DitherImg
+                real
                 name="portrait-id"
-                alt="1-bit dithered photo of students gathered around a laptop on a hackathon floor"
+                alt="Black-and-white photo of students gathered around a laptop on a hackathon floor"
                 className="who-img"
                 sizes="(max-width: 900px) 100vw, 560px"
               />
