@@ -1,7 +1,10 @@
 import manifest from "@/data/asset-manifest.json";
 
-// Pre-dithered 1-bit asset. Width/height from the pipeline manifest → CLS stays 0.
-type Name = keyof typeof manifest;
+// Pre-dithered 1-bit asset. Width/height from the pipeline manifest keep CLS at 0.
+// AVIF source is emitted only when the manifest holds an avif size for that key.
+
+type Asset = { width: number; height: number; png?: number; avif?: number };
+const assets = manifest as Record<string, Asset>;
 
 export default function DitherImg({
   name,
@@ -18,11 +21,11 @@ export default function DitherImg({
   sizes?: string;
   hero?: boolean;
 }) {
-  const m = (manifest as Record<string, { width: number; height: number }>)[name];
+  const m = assets[name];
   if (!m) return null;
   return (
     <picture>
-      <source type="image/avif" srcSet={`/d/${name}.avif`} sizes={sizes} />
+      {m.avif ? <source type="image/avif" srcSet={`/d/${name}.avif`} sizes={sizes} /> : null}
       <img
         src={`/d/${name}.png`}
         alt={alt}

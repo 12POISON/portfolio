@@ -243,26 +243,26 @@ export default function ReadmeDrop({
       {/* touch-only toggle — hidden entirely on hover-capable devices via CSS */}
       <button
         type="button"
-        className="row-readme mono"
+        className="row-readme"
         aria-expanded={drop.open}
         onClick={toggleTouch}
       >
-        {drop.open ? "Close the README" : "Open the README"}
+        {drop.open ? "Readme ▴ close" : "Readme ▾ open"}
       </button>
 
       {drop.open && (
         <div className="readme-drop" role="note" aria-label={`${name}: README from GitHub`}>
-          <div className="readme-bar mono">
-            <span className="readme-title">README.md</span>
-            <span className="readme-meta">{path}</span>
+          <div className="readme-bar">
+            <span className="readme-title">Readme</span>
+            <span className="readme-meta mono">{path}</span>
           </div>
           <div className="readme-scroll">
             {drop.status === "loading" ? (
-              <pre className="readme-pre mono">Fetching the README from GitHub…</pre>
+              <pre className="readme-pre mono">Fetching the readme from GitHub…</pre>
             ) : drop.status === "error" ? (
-              <pre className="readme-pre mono">No README exposed. The code speaks for itself.</pre>
+              <pre className="readme-pre mono">No readme exposed. The code speaks for itself.</pre>
             ) : drop.kind === "html" ? (
-              <div className="readme-body mono" dangerouslySetInnerHTML={{ __html: drop.text }} />
+              <div className="readme-body" dangerouslySetInnerHTML={{ __html: drop.text }} />
             ) : (
               <pre className="readme-pre mono">{drop.text}</pre>
             )}

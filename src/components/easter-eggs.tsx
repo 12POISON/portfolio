@@ -3,19 +3,19 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 
-// EASTER EGGS — typewriter buffers + Konami + triple-click clock (frame.tsx).
-// whitejack5 → scramble + hero pulse · Konami → achievement ·
-// 333 → trident · poison → alt-node terminal. Framer Motion owns these windows.
+// EASTER EGGS: typed buffers + Konami + triple-click clock (frame.tsx).
+// whitejack5 fires the scramble pulse; konami, 333, poison and clock each open
+// a small night clipping. Framer Motion owns these cards.
 
 type EggId = "whitejack5" | "konami" | "333" | "poison" | "clock";
 
 const KONAMI = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
 
-const WINDOWS: Record<EggId, { title: string; body: React.ReactNode }> = {
-  whitejack5: { title: "ego.egg", body: <p>Handle recognized. The orb burns brighter. The only name on this site is the one you typed.</p> },
-  konami: { title: "achievement.log", body: <p>Achievement unlocked: pull-shark ×2, audit chain verified.</p> },
+const CLIPPINGS: Record<EggId, { title: string; body: React.ReactNode }> = {
+  whitejack5: { title: "Handle recognized", body: <p>Handle recognized. The stride sharpens. The only name on this site is the one you typed.</p> },
+  konami: { title: "Achievement unlocked", body: <p>Achievement unlocked: Pull Shark ×2, audit chain verified.</p> },
   "333": {
-    title: "trident.txt",
+    title: "Trident",
     body: (
       <pre>{`   |   |   |
    |   |   |
@@ -27,13 +27,13 @@ const WINDOWS: Record<EggId, { title: string; body: React.ReactNode }> = {
     ),
   },
   poison: {
-    title: "alt_node.pid",
+    title: "Alt node",
     body: (
       <pre>{`$ ssh alt_node@12POISON
 > the other account exists.`}</pre>
     ),
   },
-  clock: { title: "clock.err", body: <p>Error 0x333: time is a construct. Try measuring something better.</p> },
+  clock: { title: "Clock error", body: <p>Error 0x333: time is a construct. Try measuring something better.</p> },
 };
 
 export default function EasterEggs() {
@@ -81,13 +81,13 @@ export default function EasterEggs() {
     };
   }, []);
 
-  const win = egg ? WINDOWS[egg] : null;
+  const clipping = egg ? CLIPPINGS[egg] : null;
 
   return (
     <AnimatePresence>
-      {win && (
+      {clipping && (
         <motion.div
-          className="egg-window win"
+          className="egg-card"
           initial={{ opacity: 0, scale: 0.94, y: 10 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.96, y: 6 }}
@@ -95,13 +95,13 @@ export default function EasterEggs() {
           role="alert"
           aria-live="assertive"
         >
-          <div className="win-bar">
-            <span className="mono win-title">{win.title}</span>
-            <button type="button" className="mono hud-btn" data-hover aria-label="Close" onClick={() => setEgg(null)}>
-              ×
+          <div className="egg-head">
+            <span className="egg-title">{clipping.title}</span>
+            <button type="button" className="egg-close" data-hover aria-label="Close" onClick={() => setEgg(null)}>
+              Close
             </button>
           </div>
-          <div className="win-body mono egg-body">{win.body}</div>
+          <div className="egg-body">{clipping.body}</div>
         </motion.div>
       )}
     </AnimatePresence>

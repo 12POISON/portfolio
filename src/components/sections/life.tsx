@@ -1,61 +1,144 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import ChapHead from "@/components/bits/chap-head";
 
-// 06 — LIFE: one artifact — the human-evolution clip, quantized to true 1-bit
-// in real time (grayscale → #wj-onebit SVG filter defined in layout.tsx).
-// No panel chrome, no caption: the video fills its frame edge to edge and
-// loops, with a visible pause control (gate 18) and a poster frame (28b).
-// Deliberate beat: "data is cold, I am not."
+// 06 — LIFE: four prints from the owner's own camera roll, 1-bit dithered.
+// Auto-advances every five seconds with a visible pause control; reduced
+// motion turns auto-advance off and leaves Prev / Next in charge.
+
+type Slide = {
+  src: string;
+  w: number;
+  h: number;
+  alt: string;
+  caption: string;
+  credit?: string;
+  portrait?: boolean;
+};
+
+const SLIDES: Slide[] = [
+  {
+    src: "/d/stride-classroom.png",
+    w: 1280,
+    h: 720,
+    alt: "1-bit dithered photo of four students sitting on classroom desks between lectures",
+    caption: "Classroom desks, friends between lectures.",
+  },
+  {
+    src: "/d/stride-award.png",
+    w: 1600,
+    h: 900,
+    alt: "1-bit dithered photo of an award handshake on stage at the Valedictory Ceremony",
+    caption: "Arohan 2.0, 4th place, national level, 2025.",
+    credit: "Photo: Photo Circle RAIT",
+  },
+  {
+    src: "/d/portrait-id.png",
+    w: 1600,
+    h: 900,
+    alt: "1-bit dithered photo of students gathered around a laptop on a hackathon floor",
+    caption: "Hackathon floor, everyone leaning into the same screen.",
+    credit: "Photo: Photo Circle RAIT",
+  },
+  {
+    src: "/d/stride-portrait.png",
+    w: 840,
+    h: 1119,
+    alt: "1-bit dithered mirror portrait in a gold kurta before the evening",
+    caption: "Gold kurta, mirror check before the evening.",
+    portrait: true,
+  },
+];
+
+const pad = (n: number) => String(n).padStart(2, "0");
 
 export default function Life() {
-  const videoRef = useRef<HTMLVideoElement>(null);
+  const [i, setI] = useState(0);
   const [playing, setPlaying] = useState(true);
+  const [autoOk, setAutoOk] = useState(true);
 
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const apply = () => {
+      setAutoOk(!mq.matches);
+      if (mq.matches) setPlaying(false);
+    };
+    apply();
+    mq.addEventListener("change", apply);
+    return () => mq.removeEventListener("change", apply);
+  }, []);
+
+  useEffect(() => {
+    if (!playing || !autoOk) return;
+    const id = window.setInterval(() => setI((v) => (v + 1) % SLIDES.length), 5000);
+    return () => window.clearInterval(id);
+  }, [playing, autoOk, i]);
+
+  const go = (step: number) => setI((v) => (v + step + SLIDES.length) % SLIDES.length);
   const toggle = () => {
-    const v = videoRef.current;
-    if (!v) return;
-    if (v.paused) {
-      void v.play();
-    } else {
-      v.pause();
-    }
+    if (!autoOk) return;
+    setPlaying((p) => !p);
   };
+
+  const s = SLIDES[i];
 
   return (
     <section data-chapter="life" id="life" className="chapter life" aria-label="life">
-      <h2 className="chapter-title serif" data-reveal>
-        Data is cold. I am not.
-      </h2>
+      <div className="wrap">
+        <ChapHead num="06" title="Life" note="Four frames off the clock" />
 
-      <figure className="life-frame" data-reveal>
-        <video
-          ref={videoRef}
-          className="life-video"
-          src="/d/human-evolution.mp4"
-          poster="/d/human-evolution-poster.jpg"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          aria-label="human evolution montage, quantized live to 1-bit"
-          onPause={() => setPlaying(false)}
-          onPlay={() => setPlaying(true)}
-        />
-        <button
-          type="button"
-          className="life-pause mono"
-          data-hover
-          aria-pressed={!playing}
-          aria-label={playing ? "Pause video" : "Play video"}
-          onClick={toggle}
-        >
-          {playing ? "Pause" : "Play"}
-        </button>
-      </figure>
-      <ChapHead num="06" title="Life" note="One-bit human gallery" />
+        <h2 className="chapter-title" data-reveal>
+          Data is cold. I am not.
+        </h2>
+
+        <figure className="life-frame" data-reveal>
+          <div className="life-stage">
+            <img
+              key={i}
+              src={s.src}
+              width={s.w}
+              height={s.h}
+              alt={s.alt}
+              className={`life-img pixelated${s.portrait ? " life-img-portrait" : ""}`}
+              loading={i === 0 ? "eager" : "lazy"}
+              fetchPriority={i === 0 ? "high" : "auto"}
+              decoding="async"
+              draggable={false}
+            />
+          </div>
+
+          <div className="life-bar">
+            <div className="life-controls">
+              <button type="button" className="life-btn" data-hover onClick={() => go(-1)} aria-label="Previous photo">
+                Prev
+              </button>
+              <button
+                type="button"
+                className="life-btn"
+                data-hover
+                onClick={toggle}
+                disabled={!autoOk}
+                aria-label={playing ? "Pause slideshow" : "Play slideshow"}
+              >
+                {playing ? "Pause" : "Play"}
+              </button>
+              <button type="button" className="life-btn" data-hover onClick={() => go(1)} aria-label="Next photo">
+                Next
+              </button>
+            </div>
+
+            <span className="life-count mono" aria-live="polite">
+              {pad(i + 1)} / {pad(SLIDES.length)}
+            </span>
+          </div>
+
+          <figcaption className="life-caption" aria-live="polite">
+            <span>{s.caption}</span>
+            {s.credit ? <span className="life-credit">{s.credit}</span> : null}
+          </figcaption>
+        </figure>
+      </div>
     </section>
   );
 }

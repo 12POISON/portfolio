@@ -1,14 +1,14 @@
 import ChapHead from "@/components/bits/chap-head";
 import CountUp from "@/components/bits/count-up";
-import Win from "@/components/bits/win";
+import Plate from "@/components/bits/plate";
 import { getRepos } from "@/lib/github-data";
-import { OWNER, type Project } from "@/lib/content";
+import { OWNER } from "@/lib/content";
 import snapshot from "@/data/github-snapshot.json";
 
-// 03 — COMMITS. Contribution graph as 1-bit dot matrix (SSR, crawlable),
-// honest counters, recent public events as a terminal log.
-// Live fetch is ISR-cached (1 h); on rate-limit the build-time snapshot
-// renders with a `-- cached` label.
+// 03 — COMMITS. Contribution graph as a cobalt-on-paper dot matrix (SSR,
+// crawlable), honest counters, recent public events as an audit log.
+// Live fetch is ISR-cached (5 min); on rate-limit the build-time snapshot
+// renders with a cached label.
 
 type Contrib = { date: string; count: number; level: number };
 type Ev = { type: string; repo: string | null; at: string };
@@ -81,86 +81,85 @@ export default async function Commits() {
 
   return (
     <section data-chapter="commits" id="commits" className="chapter commits" aria-label="commits">
-      <h2 className="chapter-title serif" data-reveal>
-        The graph is the ledger.
-      </h2>
+      <div className="wrap">
+        <ChapHead num="03" title="Commits" note={data.live ? "Live data" : `Cached ${snapshot.fetched_at?.slice(0, 10) ?? "2026.11.10"}`} />
 
-      <div className="commit-grid-wrap win" data-reveal>
-        <div className="win-bar">
-          <span className="mono win-title">audit.log, github.com/WHITEJACK5</span>
-          <span className="mono win-meta">{data.contributions.length} days</span>
+        <h2 className="chapter-title" data-reveal>
+          The graph is the ledger.
+        </h2>
+
+        <div className="commit-wrap" data-reveal>
+          <Plate title="audit.log" meta={`${data.contributions.length} days, github.com/WHITEJACK5`} className="commit-plate">
+            <div
+              className="commit-grid"
+              role="img"
+              aria-label={`Contribution graph: ${data.total} contributions in the last year`}
+            >
+              {weeks.map((week, wi) => (
+                <div className="commit-col" key={wi}>
+                  {week.map((d) => (
+                    <span
+                      key={d.date}
+                      className={`cell c${d.level}`}
+                      title={`${d.date}, ${d.count} contribution${d.count === 1 ? "" : "s"}`}
+                    />
+                  ))}
+                </div>
+              ))}
+            </div>
+            <p className="commit-legend" aria-hidden="true">
+              <span>Less</span>
+              <span className="cell c0" />
+              <span className="cell c1" />
+              <span className="cell c2" />
+              <span className="cell c3" />
+              <span className="cell c4" />
+              <span>More</span>
+            </p>
+          </Plate>
         </div>
-        <div className="win-body">
-          <div
-            className="commit-grid"
-            role="img"
-            aria-label={`Contribution graph: ${data.total} contributions in the last year`}
-          >
-            {weeks.map((week, wi) => (
-              <div className="commit-col" key={wi}>
-                {week.map((d) => (
-                  <span
-                    key={d.date}
-                    className={`cell c${d.level}`}
-                    title={`${d.date} · ${d.count} contribution${d.count === 1 ? "" : "s"}`}
-                  />
-                ))}
-              </div>
-            ))}
+
+        <div className="stats commit-counters" data-reveal>
+          <div className="stat">
+            <span className="stat-v mono">
+              <CountUp value={String(data.total)} />
+            </span>
+            <span className="stat-u">Contribs / year</span>
+            <span className="stat-l">graph sum, {data.live ? "live" : "snapshot"}</span>
           </div>
-          <p className="commit-legend mono" aria-hidden="true">
-            Less
-            <span className="cell c0" />
-            <span className="cell c1" />
-            <span className="cell c2" />
-            <span className="cell c3" />
-            <span className="cell c4" />
-            More
-          </p>
+          <div className="stat">
+            <span className="stat-v mono">
+              <CountUp value={String(repoCount)} />
+            </span>
+            <span className="stat-u">Public repos</span>
+            <span className="stat-l">github.com/WHITEJACK5</span>
+          </div>
+          <div className="stat">
+            <span className="stat-v mono">×2</span>
+            <span className="stat-u">Pull shark</span>
+            <span className="stat-l">achievement unlocked, honestly</span>
+          </div>
         </div>
-      </div>
 
-      <div className="commit-counters" data-reveal>
-        <div className="stat">
-          <span className="stat-v mono">
-            <CountUp value={String(data.total)} />
-          </span>
-          <span className="stat-u mono">Contribs / year</span>
-          <span className="stat-l mono">graph sum · {data.live ? "live" : "snapshot"}</span>
+        <div className="commit-events" data-reveal>
+          <Plate title="events.log" meta="Public feed">
+            <ul className="event-log mono">
+              {data.events.map((e, i) => (
+                <li key={i}>
+                  <span className="ev-date">[{e.at.slice(5, 10).replace("-", ".")}]</span>{" "}
+                  <span className="ev-verb">{VERB[e.type] ?? "act"}</span>{" "}
+                  <span className="ev-repo">{e.repo ?? "unknown"}</span>
+                </li>
+              ))}
+              {data.events.length === 0 && <li>Feed quiet. The graph still tells the truth.</li>}
+            </ul>
+          </Plate>
         </div>
-        <div className="stat">
-          <span className="stat-v mono">
-            <CountUp value={String(repoCount)} />
-          </span>
-          <span className="stat-u mono">Public repos</span>
-          <span className="stat-l mono">github.com/WHITEJACK5</span>
-        </div>
-        <div className="stat">
-          <span className="stat-v mono">×2</span>
-          <span className="stat-u mono">Pull shark</span>
-          <span className="stat-l mono">achievement unlocked · honestly</span>
-        </div>
-      </div>
 
-      <div className="who-principles" data-reveal>
-        <Win title="events.log" meta="Public feed">
-          <ul className="event-log mono">
-            {data.events.map((e, i) => (
-              <li key={i}>
-                <span className="ev-date">[{e.at.slice(5, 10).replace("-", ".")}]</span>{" "}
-                <span className="ev-verb">{VERB[e.type] ?? "act"}</span>:{" "}
-                <span className="ev-repo">{e.repo ?? "unknown"}</span>
-              </li>
-            ))}
-            {data.events.length === 0 && <li>Feed quiet. The graph still tells the truth.</li>}
-          </ul>
-        </Win>
+        <p className="foot-note" data-reveal>
+          * Cache 5 min. Rate-limit fallback is the bundled snapshot, as of {OWNER.as_of}.
+        </p>
       </div>
-
-      <p className="mono who-foot" data-reveal>
-        * Cache 5 min. Rate-limit fallback is the bundled snapshot, as of {OWNER.as_of}
-      </p>
-      <ChapHead num="03" title="Commits" note={data.live ? "Live data" : `Cached ${snapshot.fetched_at?.slice(0, 10) ?? "2026.11.10"}`} />
     </section>
   );
 }

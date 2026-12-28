@@ -1,60 +1,102 @@
+/* Late Edition tokens. Every colour and face used on the site is declared
+   here (or aliased from these tokens in globals.css). Three inks on paper:
+   midnight ink, broadcast cobalt, acid highlighter, plus the night grounds. */
 @theme static {
-  --text-xs: 0.8125rem;
-  --text-sm: 0.875rem;
-  --text-md: 1rem;
+  /* type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-md: 1.0625rem;
   --text-lg: 1.25rem;
-  --text-xl: 1.5625rem;
-  --text-2xl: 1.953rem;
-  --text-3xl: 2.441rem;
-  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem);
-  --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
-  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem);
-  --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem);
-  --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.375rem;
+  --text-display-s: clamp(2.5rem, 5vw + 0.5rem, 4.75rem);
+  --text-display: clamp(3.5rem, 7vw + 0.25rem, 7rem);
+  --text-section: clamp(2.6rem, 5.5vw + 0.5rem, 5.75rem);
+  --text-title: clamp(1.5rem, 1.4vw + 1rem, 2.25rem);
+  --text-lead: clamp(1.2rem, 0.55vw + 1.05rem, 1.55rem);
+
+  /* motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
-  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --color-error: oklch(72% 0.17 27);
-  --color-success: oklch(78% 0.12 150);
-  /* Brand palette mapped onto the project's existing token names
-     (--bg, --ink, --line in globals.css :root): blue-tinted neutrals
-     toward the trace hue, never a pure absolute. */
-  --color-paper: var(--bg);
-  --color-paper-2: var(--bg-raised);
-  --color-paper-3: var(--d1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-roll: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* palette: paper */
+  --paper: #f3efe4;
+  --paper-2: #e9e2d2;
+  --paper-3: #ddd4c0;
+  --ink: #10121c;
+  --ink-2: #2b2e3d;
+  --ink-dim: #5b5d6b;
+  --line: #cfc6b4;
+  --line-strong: #8d8778;
+
+  /* palette: ink and signal */
+  --cobalt: #2545e8;
+  --cobalt-deep: #17279a;
+  --cobalt-bright: #7c96ff;
+  --acid: #efe64c;
+  --signal: #2545e8;
+
+  /* palette: night */
+  --night: #0f111b;
+  --night-2: #181b29;
+  --night-line: #2e3245;
+  --night-ink: #f3efe4;
+  --night-dim: #a8aab6;
+
+  /* semantic aliases used by the base theme */
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
   --color-ink: var(--ink);
-  --color-ink-2: var(--d5);
+  --color-ink-2: var(--ink-2);
   --color-muted: var(--ink-dim);
   --color-rule: var(--line);
   --color-rule-2: var(--line-strong);
-  --color-accent: oklch(76% 0.15 78);
-  --color-accent-ink: var(--color-paper);
-  --color-focus: oklch(74% 0.17 78);
-  --color-scrim: oklch(12% 0.02 250 / 0.88);
-  --color-rule-faint: oklch(95% 0.01 240 / 0.07);
-  --color-trace: oklch(79% 0.13 195);
-  --color-day: oklch(90% 0.012 240);
-  --color-day-ink: oklch(16% 0.02 250);
-  --color-day-dim: oklch(42% 0.02 250);
-  --color-day-amber: oklch(44% 0.16 75);
-  /* --font-body is the project's existing next/font variable, mapped as-is. */
-  --font-display: var(--font-serif), ui-sans-serif, sans-serif;
-  --font-outlier: var(--font-mono), monospace;
-  --radius-card: 0px;
+  --color-accent: var(--cobalt);
+  --color-accent-ink: var(--paper);
+  --color-focus: var(--cobalt);
+  --color-focus-dark: var(--acid);
+  --color-scrim: color-mix(in oklab, var(--cobalt) 94%, var(--ink));
+  --color-rule-faint: color-mix(in oklab, var(--ink) 8%, transparent);
+  --color-error: var(--cobalt-deep);
+  --color-success: var(--cobalt);
+
+  /* type families (next/font sets --font-bricolage / --font-instrument / --font-jetbrains on <html>) */
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, "Times New Roman", serif;
+  --font-outlier: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* shape */
+  --radius-plate: 26px;
   --radius-pill: 999px;
+  --radius-card: 26px;
   --shadow-card: none;
-  --tracking-display: -0.02em;
-}
-:root {
-  --dur-micro: 120ms;
-  --dur-short: 220ms;
-  --dur-long: 420ms;
+  --tracking-display: -0.04em;
+
+  /* layout */
   --container: 1440px;
-  --gutter: 64px;
+  --content-max: 1240px;
+  --case-max: 1100px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --pad-x: var(--gutter);
+  --nav-h: 64px;
   --gap-columns: 32px;
-  --section-gap-s: 120px;
+  --section-gap-s: 112px;
   --section-gap: 144px;
   --section-gap-l: 176px;
+
+  /* motion durations */
+  --dur-micro: 140ms;
+  --dur-short: 260ms;
+  --dur-long: 520ms;
+  --dur-curtain: 860ms;
+
+  /* layers */
   --z-base: 1;
   --z-raised: 10;
   --z-dropdown: 100;
@@ -63,7 +105,26 @@
   --z-modal: 400;
   --z-toast: 500;
   --z-tooltip: 600;
+  --z-boot: 800;
   --rule-hair: 1px;
 }
-@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
-@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+
+@media (max-width: 60rem) {
+  :root {
+    --gutter: 28px;
+    --gap-columns: 20px;
+    --section-gap-s: 80px;
+    --section-gap: 96px;
+    --section-gap-l: 120px;
+  }
+}
+
+@media (max-width: 40rem) {
+  :root {
+    --gutter: 20px;
+    --gap-columns: 14px;
+    --section-gap-s: 56px;
+    --section-gap: 72px;
+    --section-gap-l: 96px;
+  }
+}

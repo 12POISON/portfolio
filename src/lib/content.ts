@@ -1,6 +1,6 @@
-// SINGLE SOURCE OF CONTENT, WHITEJACK5 portfolio ("1-BIT RENAISSANCE").
+// SINGLE SOURCE OF CONTENT, WHITEJACK5 portfolio ("Late Edition").
 // Real name lives ONLY in invisible metadata (layout.tsx JSON-LD). Never render it.
-// All figures verified against the owner's resume (2026.11) + live repo READMEs.
+// All figures verified against the owner's résumé (2026.11) + live repo READMEs.
 
 export const OWNER = {
   handle: "WHITEJACK5",
@@ -23,7 +23,7 @@ export const OWNER = {
   stats: [
     { v: "53", decimals: 0, unit: "ms at 18 rps", label: "flagship p50, fraud scoring" },
     { v: "4", decimals: 0, unit: "th place", label: "Arohan 2.0, national level, 2025" },
-    { v: "8.8", decimals: 1, unit: "GPA / 10", label: "B.Tech CE, AI & ML, RAIT" },
+    { v: "8.8", decimals: 1, unit: "GPA / 10", label: "RAIT, Navi Mumbai" },
   ],
   education: {
     school: "Ramrao Adik Institute of Technology (RAIT)",
@@ -59,8 +59,8 @@ export const AMBITIONS: { id: string; t: string; d: string }[] = [
   { id: "A1", t: "Be unignorable", d: "Not “a good candidate”, the name that ends the search." },
   { id: "A2", t: "Own the niche end to end", d: "Build the fraud engines, prove the numbers, ship the interfaces. The whole stack, no handoffs, no permission." },
   { id: "A3", t: "Graduate ahead of the industry", d: "By 2028 this portfolio outruns most working résumés. Current status: ahead of schedule." },
-  { id: "A4", t: "Think in weapons", d: "Every skill must compound. Everything that doesn't gets deleted. Sentiment is not a roadmap input." },
-  { id: "A5", t: "Don't compete for seats", d: "Seats are for people who wait. I build rooms." },
+  { id: "A4", t: "Think in weapons", d: "Every skill must compound. Everything that doesn’t get deleted. Sentiment is not a roadmap input." },
+  { id: "A5", t: "Don’t compete for seats", d: "Seats are for people who wait. I build rooms." },
 ];
 
 export type Project = {
@@ -98,7 +98,7 @@ export const PROJECTS: Project[] = [
         "Act third, a bounded agent can only approve, challenge or hold, and every action lands in a hash-chained audit ledger.",
       ],
       numbers: [
-        { v: "53", k: "ms · p50 scoring" },
+        { v: "53", k: "ms, p50 scoring" },
         { v: "18", k: "rps sustained" },
         { v: "83%", k: "of Bayes-ceiling AUPRC" },
         { v: "156+6", k: "pytest + Playwright e2e" },
@@ -130,10 +130,10 @@ export const PROJECTS: Project[] = [
         "SHAP reasons, PSI drift checks, MLflow tracking; FastAPI + Docker serving at p50 29 ms under 85 tests.",
       ],
       numbers: [
-        { v: "1.35M", k: "loans · temporal splits" },
-        { v: "0.69", k: "ROC-AUC · 2017+ hold-out" },
+        { v: "1.35M", k: "loans, temporal splits" },
+        { v: "0.69", k: "ROC-AUC, 2017+ hold-out" },
         { v: "+$7.4M", k: "simulated profit policy" },
-        { v: "29", k: "ms · p50 serving" },
+        { v: "29", k: "ms, p50 serving" },
       ],
       limits: [
         "PD is estimated on one marketplace's vintage mix; naive transfer to other portfolios will misfire.",
@@ -161,7 +161,7 @@ export const PROJECTS: Project[] = [
         "Public RBI documents only; a checksummed corpus manifest plus a synthetic internal lending policy for the sandbox.",
       ],
       numbers: [
-        { v: "D2/20", k: "days · build window" },
+        { v: "D2/20", k: "days, build window" },
         { v: "4", k: "RBI docs verified" },
         { v: "100%", k: "quotes code-checked" },
         { v: "0", k: "uncited answers tolerated" },
@@ -192,13 +192,13 @@ export const TOOLBOX: {
   certs: [
     {
       name: "Machine Learning Specialization",
-      by: "Stanford Online · DeepLearning.AI",
+      by: "Stanford Online, DeepLearning.AI",
       when: "2026.07",
       url: "https://www.coursera.org/account/accomplishments/specialization/certificate/RGRXEIYVHS9F",
     },
     {
       name: "Generative AI with LLMs",
-      by: "DeepLearning.AI · AWS",
+      by: "DeepLearning.AI, AWS",
       when: "2026.08",
       url: "https://www.coursera.org/account/accomplishments/certificate/UUN6M8M8UC5E",
     },
@@ -211,7 +211,7 @@ export const TOOLBOX: {
   ],
   marquee: [
     ["Applied AI", "ML systems", "Fraud graphs", "Citation-grounded RAG", "Calibration", "SHAP", "Reproducible evals"],
-    ["Currently: RegRAG D2/20", "B.Tech ’28 in progress", "Open to internships", "Tackling the stride"],
+    ["Currently: RegRAG D2/20", "Navi Mumbai, 19.03N 73.01E", "Open to internships", "Tackling the stride"],
   ],
 };
 
@@ -220,12 +220,12 @@ export type LogEntry = { d: string; t: string; m: string };
 export const LOG: LogEntry[] = [
   { d: "2024.08", t: "Enrollment, B.Tech in Artificial Intelligence & ML", m: `${OWNER.education.school}, Navi Mumbai` },
   { d: "2025", t: "Arohan 2.0, 4th place", m: "National-level hackathon" },
-  { d: "2026", t: "LabourLink built", m: "Workers' welfare platform, five role portals" },
+  { d: "2026", t: "LabourLink built", m: "Workers’ welfare platform, five role portals" },
   { d: "2026", t: "TRACER ships, Razorpay Buildathon", m: "53 ms p50, 18 rps, hash-chained ledger" },
   { d: "2026.07", t: "Machine Learning Specialization", m: "Stanford Online, DeepLearning.AI" },
   { d: "2026.08", t: "GenAI with LLMs and RAG certificates", m: "DeepLearning.AI, AWS" },
   { d: "2026", t: "Pull Shark ×2", m: "github.com/WHITEJACK5" },
-  { d: "Now", t: "RegRAG, build window running", m: "D2/20, ends 06.12.2026, B.Tech '28 in progress" },
+  { d: "Now", t: "RegRAG, build window running", m: "D2/20, build window ends 06.12.2026." },
 ];
 
 export const CHAPTERS: { id: string; num: string; title: string }[] = [

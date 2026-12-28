@@ -1,55 +1,365 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T18:09:00.6569270+05:30",
-  "title": "Design System: WHITEJACK5 Telemetry Strip",
+  "generatedAt": "2026-12-27T15:45:02.007Z",
+  "title": "Design System: WHITEJACK5 Late Edition",
   "extensions": {
     "colorMeta": {
-      "night-ground": { "role": "neutral", "displayName": "Night Ground", "canonical": "oklch(12% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "night-raised": { "role": "neutral", "displayName": "Night Raised", "canonical": "oklch(17% 0.022 250)", "tonalRamp": ["oklch(15% 0.02 250)", "oklch(27% 0.022 250)", "oklch(39% 0.021 250)", "oklch(51% 0.018 250)", "oklch(63% 0.013 250)", "oklch(75% 0.009 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "lane-1": { "role": "neutral", "displayName": "Lane 1", "canonical": "oklch(21% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "lane-2": { "role": "neutral", "displayName": "Lane 2", "canonical": "oklch(33% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "lane-3": { "role": "neutral", "displayName": "Lane 3", "canonical": "oklch(50% 0.018 250)", "tonalRamp": ["oklch(15% 0.016 250)", "oklch(27% 0.018 250)", "oklch(39% 0.017 250)", "oklch(51% 0.015 250)", "oklch(63% 0.011 250)", "oklch(75% 0.007 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
-      "lane-4": { "role": "neutral", "displayName": "Lane 4", "canonical": "oklch(68% 0.014 250)", "tonalRamp": ["oklch(15% 0.013 250)", "oklch(27% 0.014 250)", "oklch(39% 0.013 250)", "oklch(51% 0.011 250)", "oklch(63% 0.009 250)", "oklch(75% 0.006 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
-      "lane-5": { "role": "neutral", "displayName": "Lane 5", "canonical": "oklch(86% 0.01 240)", "tonalRamp": ["oklch(15% 0.009 240)", "oklch(27% 0.01 240)", "oklch(39% 0.009 240)", "oklch(51% 0.008 240)", "oklch(63% 0.006 240)", "oklch(75% 0.004 240)", "oklch(87% 0.002 240)", "oklch(95% 0.001 240)"] },
-      "signal-ink": { "role": "neutral", "displayName": "Signal Ink", "canonical": "oklch(95% 0.01 240)", "tonalRamp": ["oklch(15% 0.008 240)", "oklch(27% 0.009 240)", "oklch(39% 0.01 240)", "oklch(51% 0.009 240)", "oklch(63% 0.007 240)", "oklch(75% 0.005 240)", "oklch(87% 0.003 240)", "oklch(95% 0.001 240)"] },
-      "muted-ink": { "role": "neutral", "displayName": "Muted Ink", "canonical": "oklch(78% 0.015 250)", "tonalRamp": ["oklch(15% 0.013 250)", "oklch(27% 0.015 250)", "oklch(39% 0.014 250)", "oklch(51% 0.012 250)", "oklch(63% 0.009 250)", "oklch(75% 0.006 250)", "oklch(87% 0.004 250)", "oklch(95% 0.002 250)"] },
-      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "oklch(31% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "rule-strong": { "role": "neutral", "displayName": "Rule Strong", "canonical": "oklch(48% 0.025 250)", "tonalRamp": ["oklch(15% 0.022 250)", "oklch(27% 0.025 250)", "oklch(39% 0.024 250)", "oklch(51% 0.02 250)", "oklch(63% 0.015 250)", "oklch(75% 0.01 250)", "oklch(87% 0.006 250)", "oklch(95% 0.003 250)"] },
-      "amber-signal": { "role": "primary", "displayName": "Amber Signal", "canonical": "oklch(76% 0.15 78)", "tonalRamp": ["oklch(15% 0.09 78)", "oklch(27% 0.12 78)", "oklch(39% 0.145 78)", "oklch(51% 0.15 78)", "oklch(63% 0.13 78)", "oklch(75% 0.09 78)", "oklch(87% 0.05 78)", "oklch(95% 0.02 78)"] },
-      "amber-focus": { "role": "primary", "displayName": "Amber Focus", "canonical": "oklch(74% 0.17 78)", "tonalRamp": ["oklch(15% 0.1 78)", "oklch(27% 0.14 78)", "oklch(39% 0.16 78)", "oklch(51% 0.165 78)", "oklch(63% 0.14 78)", "oklch(75% 0.1 78)", "oklch(87% 0.055 78)", "oklch(95% 0.02 78)"] },
-      "cyan-trace": { "role": "secondary", "displayName": "Cyan Trace", "canonical": "oklch(79% 0.13 195)", "tonalRamp": ["oklch(15% 0.08 195)", "oklch(27% 0.11 195)", "oklch(39% 0.125 195)", "oklch(51% 0.13 195)", "oklch(63% 0.11 195)", "oklch(75% 0.08 195)", "oklch(87% 0.045 195)", "oklch(95% 0.018 195)"] },
-      "day-surface": { "role": "neutral", "displayName": "Day Surface", "canonical": "oklch(90% 0.012 240)", "tonalRamp": ["oklch(15% 0.006 240)", "oklch(27% 0.008 240)", "oklch(39% 0.01 240)", "oklch(51% 0.011 240)", "oklch(63% 0.01 240)", "oklch(75% 0.008 240)", "oklch(87% 0.005 240)", "oklch(95% 0.002 240)"] },
-      "day-ink": { "role": "neutral", "displayName": "Day Ink", "canonical": "oklch(16% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "day-dim": { "role": "neutral", "displayName": "Day Dim", "canonical": "oklch(42% 0.02 250)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "day-amber": { "role": "primary", "displayName": "Day Amber", "canonical": "oklch(44% 0.16 75)", "tonalRamp": ["oklch(15% 0.09 75)", "oklch(27% 0.13 75)", "oklch(39% 0.155 75)", "oklch(51% 0.16 75)", "oklch(63% 0.14 75)", "oklch(75% 0.1 75)", "oklch(87% 0.055 75)", "oklch(95% 0.02 75)"] },
-      "night-scrim": { "role": "neutral", "displayName": "Night Scrim", "canonical": "oklch(12% 0.02 250 / 0.88)", "tonalRamp": ["oklch(15% 0.018 250)", "oklch(27% 0.02 250)", "oklch(39% 0.019 250)", "oklch(51% 0.016 250)", "oklch(63% 0.012 250)", "oklch(75% 0.008 250)", "oklch(87% 0.005 250)", "oklch(95% 0.002 250)"] },
-      "rule-faint": { "role": "neutral", "displayName": "Rule Faint", "canonical": "oklch(95% 0.01 240 / 0.07)", "tonalRamp": ["oklch(15% 0.008 240)", "oklch(27% 0.009 240)", "oklch(39% 0.01 240)", "oklch(51% 0.009 240)", "oklch(63% 0.007 240)", "oklch(75% 0.005 240)", "oklch(87% 0.003 240)", "oklch(95% 0.001 240)"] }
+      "paper": {
+        "role": "neutral",
+        "displayName": "Newsprint Paper",
+        "canonical": "oklch(95% 0.015 90)",
+        "tonalRamp": [
+          "oklch(36% 0.009 90)",
+          "oklch(45% 0.013 90)",
+          "oklch(54% 0.013 90)",
+          "oklch(63% 0.013 90)",
+          "oklch(72% 0.013 90)",
+          "oklch(81% 0.013 90)",
+          "oklch(90% 0.005 90)",
+          "oklch(95% 0.005 90)"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Paper Plate",
+        "canonical": "oklch(91% 0.023 87)",
+        "tonalRamp": [
+          "oklch(35% 0.014 87)",
+          "oklch(44% 0.019 87)",
+          "oklch(53% 0.019 87)",
+          "oklch(62% 0.019 87)",
+          "oklch(71% 0.019 87)",
+          "oklch(80% 0.019 87)",
+          "oklch(89% 0.008 87)",
+          "oklch(94% 0.008 87)"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "oklch(87% 0.029 87)",
+        "tonalRamp": [
+          "oklch(34% 0.017 87)",
+          "oklch(43% 0.024 87)",
+          "oklch(52% 0.024 87)",
+          "oklch(61% 0.024 87)",
+          "oklch(70% 0.024 87)",
+          "oklch(79% 0.024 87)",
+          "oklch(88% 0.01 87)",
+          "oklch(93% 0.01 87)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Midnight Ink",
+        "canonical": "oklch(19% 0.021 275)",
+        "tonalRamp": [
+          "oklch(17% 0.012 275)",
+          "oklch(26% 0.018 275)",
+          "oklch(35% 0.018 275)",
+          "oklch(44% 0.018 275)",
+          "oklch(53% 0.018 275)",
+          "oklch(62% 0.018 275)",
+          "oklch(71% 0.007 275)",
+          "oklch(76% 0.007 275)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "oklch(30% 0.027 276)",
+        "tonalRamp": [
+          "oklch(20% 0.016 276)",
+          "oklch(29% 0.023 276)",
+          "oklch(38% 0.023 276)",
+          "oklch(47% 0.023 276)",
+          "oklch(56% 0.023 276)",
+          "oklch(65% 0.023 276)",
+          "oklch(74% 0.01 276)",
+          "oklch(79% 0.01 276)"
+        ]
+      },
+      "ink-dim": {
+        "role": "neutral",
+        "displayName": "Ink Dim",
+        "canonical": "oklch(48% 0.023 279)",
+        "tonalRamp": [
+          "oklch(24% 0.014 279)",
+          "oklch(33% 0.019 279)",
+          "oklch(42% 0.019 279)",
+          "oklch(51% 0.019 279)",
+          "oklch(60% 0.019 279)",
+          "oklch(69% 0.019 279)",
+          "oklch(78% 0.008 279)",
+          "oklch(83% 0.008 279)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(83% 0.027 85)",
+        "tonalRamp": [
+          "oklch(33% 0.016 85)",
+          "oklch(42% 0.023 85)",
+          "oklch(51% 0.023 85)",
+          "oklch(60% 0.023 85)",
+          "oklch(69% 0.023 85)",
+          "oklch(78% 0.023 85)",
+          "oklch(87% 0.009 85)",
+          "oklch(92% 0.009 85)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "oklch(62% 0.023 89)",
+        "tonalRamp": [
+          "oklch(28% 0.014 89)",
+          "oklch(37% 0.02 89)",
+          "oklch(46% 0.02 89)",
+          "oklch(55% 0.02 89)",
+          "oklch(64% 0.02 89)",
+          "oklch(73% 0.02 89)",
+          "oklch(82% 0.008 89)",
+          "oklch(87% 0.008 89)"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Broadcast Cobalt",
+        "canonical": "oklch(49% 0.245 267)",
+        "tonalRamp": [
+          "oklch(24% 0.147 267)",
+          "oklch(33% 0.208 267)",
+          "oklch(42% 0.208 267)",
+          "oklch(51% 0.208 267)",
+          "oklch(60% 0.208 267)",
+          "oklch(69% 0.208 267)",
+          "oklch(78% 0.086 267)",
+          "oklch(84% 0.086 267)"
+        ]
+      },
+      "cobalt-deep": {
+        "role": "primary",
+        "displayName": "Cobalt Deep",
+        "canonical": "oklch(36% 0.184 268)",
+        "tonalRamp": [
+          "oklch(21% 0.11 268)",
+          "oklch(30% 0.156 268)",
+          "oklch(39% 0.156 268)",
+          "oklch(48% 0.156 268)",
+          "oklch(57% 0.156 268)",
+          "oklch(66% 0.156 268)",
+          "oklch(75% 0.064 268)",
+          "oklch(80% 0.064 268)"
+        ]
+      },
+      "cobalt-bright": {
+        "role": "primary",
+        "displayName": "Cobalt Bright",
+        "canonical": "oklch(70% 0.156 271)",
+        "tonalRamp": [
+          "oklch(30% 0.094 271)",
+          "oklch(39% 0.133 271)",
+          "oklch(48% 0.133 271)",
+          "oklch(56% 0.133 271)",
+          "oklch(66% 0.133 271)",
+          "oklch(75% 0.133 271)",
+          "oklch(84% 0.055 271)",
+          "oklch(89% 0.055 271)"
+        ]
+      },
+      "acid": {
+        "role": "accent",
+        "displayName": "Acid Highlighter",
+        "canonical": "oklch(91% 0.168 106)",
+        "tonalRamp": [
+          "oklch(35% 0.101 106)",
+          "oklch(44% 0.143 106)",
+          "oklch(53% 0.143 106)",
+          "oklch(62% 0.143 106)",
+          "oklch(71% 0.143 106)",
+          "oklch(80% 0.143 106)",
+          "oklch(89% 0.059 106)",
+          "oklch(94% 0.059 106)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "oklch(18% 0.021 275)",
+        "tonalRamp": [
+          "oklch(17% 0.013 275)",
+          "oklch(26% 0.018 275)",
+          "oklch(35% 0.018 275)",
+          "oklch(44% 0.018 275)",
+          "oklch(53% 0.018 275)",
+          "oklch(62% 0.018 275)",
+          "oklch(71% 0.007 275)",
+          "oklch(76% 0.007 275)"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "oklch(23% 0.028 275)",
+        "tonalRamp": [
+          "oklch(18% 0.017 275)",
+          "oklch(27% 0.024 275)",
+          "oklch(36% 0.024 275)",
+          "oklch(45% 0.024 275)",
+          "oklch(54% 0.024 275)",
+          "oklch(63% 0.024 275)",
+          "oklch(72% 0.01 275)",
+          "oklch(77% 0.01 275)"
+        ]
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Night Rule",
+        "canonical": "oklch(32% 0.034 275)",
+        "tonalRamp": [
+          "oklch(20% 0.021 275)",
+          "oklch(29% 0.029 275)",
+          "oklch(38% 0.029 275)",
+          "oklch(47% 0.029 275)",
+          "oklch(56% 0.029 275)",
+          "oklch(65% 0.029 275)",
+          "oklch(74% 0.012 275)",
+          "oklch(79% 0.012 275)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "oklch(95% 0.015 90)",
+        "tonalRamp": [
+          "oklch(36% 0.009 90)",
+          "oklch(45% 0.013 90)",
+          "oklch(54% 0.013 90)",
+          "oklch(63% 0.013 90)",
+          "oklch(72% 0.013 90)",
+          "oklch(81% 0.013 90)",
+          "oklch(90% 0.005 90)",
+          "oklch(95% 0.005 90)"
+        ]
+      },
+      "night-dim": {
+        "role": "neutral",
+        "displayName": "Night Dim",
+        "canonical": "oklch(74% 0.017 278)",
+        "tonalRamp": [
+          "oklch(31% 0.01 278)",
+          "oklch(40% 0.015 278)",
+          "oklch(49% 0.015 278)",
+          "oklch(57% 0.015 278)",
+          "oklch(67% 0.015 278)",
+          "oklch(76% 0.015 278)",
+          "oklch(85% 0.006 278)",
+          "oklch(90% 0.006 278)"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Stage-scale headings only: hero head, chapter titles, case names, footer tagline. Archivo 700-900, tracking -0.02em." },
-      "headline": { "displayName": "Headline", "purpose": "Section headings at the text-section step." },
-      "title": { "displayName": "Title", "purpose": "Subsection and case block heads above their hairline rule." },
-      "body": { "displayName": "Body", "purpose": "Reading text and ledes in Archivo regular." },
-      "label": { "displayName": "Label", "purpose": "Small UI labels, meta lanes, and section foot folios. Body face, sentence case, untracked; never mono." },
-      "figure": { "displayName": "Figure", "purpose": "JetBrains Mono for figures, code, and logs only, tabular numbers where values are read as proof." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Poster hero head and chapter titles: Bricolage Grotesque 800, tracking -0.04em, line-height 0.92-0.95."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and plate heads at the text-section and text-title steps, same display face; Instrument Serif italic only for the one editorial emphasis word."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Subsection, row names and card heads in Bricolage Grotesque 600-800."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text and ledes in Bricolage Grotesque 400; labels, captions and nav stay in the body face, sentence case, untracked."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Small UI labels, meta lines and chapter folios. Body face, sentence or lower case, untracked; never a tracked-caps eyebrow."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "JetBrains Mono 400-600 for figures, code, datelines and logs only, tabular numbers where values are read as proof."
+      }
     },
     "shadows": [
-      { "name": "card-none", "value": "none", "purpose": "The card shadow token is none. Depth is tonal layering, 1px hairlines, and inversion on state, never drop shadow." }
+      {
+        "name": "card-none",
+        "value": "none",
+        "purpose": "Flat newsprint: depth comes from 1px-2px ink rules, plate borders and inversion on state, never a drop shadow."
+      }
     ],
     "motion": [
-      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Default easing for state transitions and the work-row trace sweep." },
-      { "name": "ease-in", "value": "cubic-bezier(0.7, 0, 0.84, 0)", "purpose": "Exit easing in the theme motion tokens." },
-      { "name": "ease-in-out", "value": "cubic-bezier(0.65, 0, 0.35, 1)", "purpose": "Two-way easing in the theme motion tokens." },
-      { "name": "dur-micro", "value": "120ms", "purpose": "Micro state changes." },
-      { "name": "dur-short", "value": "220ms", "purpose": "The work-row amber trace sweep duration, paired with ease-out." },
-      { "name": "dur-long", "value": "420ms", "purpose": "Longer reveals; all motion stills under prefers-reduced-motion and the motion-off control." }
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for state transitions and row inversion."
+      },
+      {
+        "name": "ease-in",
+        "value": "cubic-bezier(0.7, 0, 0.84, 0)",
+        "purpose": "Exit easing in the motion tokens."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.76, 0, 0.24, 1)",
+        "purpose": "Curtain and two-way moves."
+      },
+      {
+        "name": "ease-roll",
+        "value": "cubic-bezier(0.76, 0, 0.24, 1)",
+        "purpose": "Menu curtain roll."
+      },
+      {
+        "name": "dur-micro",
+        "value": "140ms",
+        "purpose": "Micro state changes such as button and link hovers."
+      },
+      {
+        "name": "dur-short",
+        "value": "260ms",
+        "purpose": "Row background inversion and README drop fade."
+      },
+      {
+        "name": "dur-long",
+        "value": "520ms",
+        "purpose": "Plate and slide transitions."
+      },
+      {
+        "name": "dur-curtain",
+        "value": "860ms",
+        "purpose": "Boot and menu curtain."
+      }
     ],
     "breakpoints": [
-      { "name": "tokens-md", "value": "60rem" },
-      { "name": "tokens-sm", "value": "40rem" },
-      { "name": "stack", "value": "900px" },
-      { "name": "phone", "value": "640px" },
-      { "name": "tiny", "value": "400px" }
+      {
+        "name": "tokens-md",
+        "value": "60rem"
+      },
+      {
+        "name": "tokens-sm",
+        "value": "40rem"
+      },
+      {
+        "name": "stack",
+        "value": "980px"
+      },
+      {
+        "name": "phone",
+        "value": "720px"
+      },
+      {
+        "name": "tiny",
+        "value": "520px"
+      },
+      {
+        "name": "short-landscape",
+        "value": "max-height: 520px and orientation: landscape"
+      }
     ]
   },
   "components": [
@@ -57,105 +367,126 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Hero primary action: ink block on night ground, square, inverts with an inset amber ring on hover or focus.",
-      "html": "<a class='ds-btn-primary' href='#work'>SEE THE WORK</a>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); font-family: Archivo, sans-serif; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 0; transition: background 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover, .ds-btn-primary:focus-visible { background: var(--d1, oklch(21% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); box-shadow: inset 0 0 0 2px var(--color-accent, oklch(76% 0.15 78)); outline: none; } .ds-btn-primary:active { transform: translateY(1px); }"
+      "description": "Hero primary action: ink pill on paper that turns cobalt on hover or focus.",
+      "html": "<a class='ds-btn-primary' href='#work'>See the work</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 28px; border-radius: 999px; border: 1px solid #10121c; background: #10121c; color: #f3efe4; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; transition: background-color 140ms cubic-bezier(0.16,1,0.3,1), border-color 140ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-primary:hover, .ds-btn-primary:focus-visible { background: #2545e8; border-color: #2545e8; color: #f3efe4; } .ds-btn-primary:active { transform: translateY(1px); }"
     },
     {
       "name": "Ghost Button",
       "kind": "button",
       "refersTo": "button-ghost",
-      "description": "Secondary bordered action beside the primary; transparent at rest, inverts on hover or focus.",
-      "html": "<a class='ds-btn-ghost' href='/resume.pdf'>RESUME</a>",
-      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: transparent; color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--line-strong, oklch(48% 0.025 250)); font-family: Archivo, sans-serif; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 0; transition: background 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:hover, .ds-btn-ghost:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; } .ds-btn-ghost:active { transform: translateY(1px); }"
+      "description": "Secondary action: transparent pill with a strong hairline that fills with paper-2 on hover.",
+      "html": "<a class='ds-btn-ghost' href='/resume'>Résumé</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 28px; border-radius: 999px; border: 1px solid #8d8778; background: transparent; color: #10121c; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 15px; line-height: 1.2; text-decoration: none; transition: background-color 140ms cubic-bezier(0.16,1,0.3,1), border-color 140ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-ghost:hover, .ds-btn-ghost:focus-visible { background: #e9e2d2; border-color: #10121c; }"
     },
     {
-      "name": "Top Navigation Bar",
+      "name": "Masthead Nav Bar",
       "kind": "nav",
-      "refersTo": "nav-topbar",
-      "description": "Edge-aligned fixed top bar with muted controls that invert on hover, focus, or pressed, plus the meta lane.",
-      "html": "<header class='ds-nav'><span class='ds-nav-meta'>NAVI MUMBAI 19.03N 73.02E</span><nav class='ds-nav-links'><a class='ds-nav-btn' href='#who'>WHO</a><a class='ds-nav-btn' href='#work'>WORK</a><a class='ds-nav-btn' href='#signal'>CONTACT</a></nav></header>",
-      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 0 clamp(20px, 4vw, 64px); background: var(--color-paper, oklch(12% 0.02 250)); border-bottom: 1px solid var(--color-rule, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; } .ds-nav-meta { color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; white-space: nowrap; overflow: hidden; } .ds-nav-links { display: flex; gap: 8px; align-items: center; } .ds-nav-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 2px 8px; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-decoration: none; } .ds-nav-btn:hover, .ds-nav-btn:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; }"
+      "refersTo": "top-navigation",
+      "description": "Sticky newsprint strip with a 2px ink bottom rule: cobalt square mark and handle left; live IST clock, scroll percentage, Email, Index and Motion controls right. Collapses to Email, Index, Motion on phones.",
+      "html": "<header class='ds-mast'><span class='ds-mark'></span><strong>WHITEJACK5</strong><nav><a href='#signal'>Email</a><button>Index</button><button>Motion on</button></nav></header>",
+      "css": ".ds-mast { position: sticky; top: 0; z-index: 300; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 0 clamp(20px, 4vw, 64px); background: #f3efe4; border-bottom: 2px solid #10121c; color: #10121c; font-family: 'Bricolage Grotesque', sans-serif; } .ds-mast a { color: #2545e8; font-weight: 600; text-decoration: none; } .ds-mast button { min-height: 44px; padding: 8px 12px; border: 0; border-radius: 999px; background: transparent; color: #2b2e3d; font-weight: 600; font-size: 14px; } .ds-mast button:hover, .ds-mast button:focus-visible { background: #e9e2d2; color: #10121c; }"
     },
     {
-      "name": "Bordered Panel",
-      "kind": "card",
-      "refersTo": "panel",
-      "description": "Raised square panel with filename heading row and hairline rules; the container for case and proof blocks.",
-      "html": "<section class='ds-panel'><div class='ds-panel-bar'><span class='ds-panel-title'>tracer.case</span><span class='ds-panel-meta'>FastAPI · XGBoost</span></div><div class='ds-panel-body'><p>Fraud risk scored in milliseconds, with limits stated beside the numbers.</p></div></section>",
-      "css": ".ds-panel { background: var(--color-paper-2, oklch(17% 0.022 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); border-radius: 0; font-family: Archivo, sans-serif; } .ds-panel-bar { display: flex; align-items: baseline; gap: 16px; padding: 12px 16px; border-bottom: 1px solid var(--color-rule, oklch(31% 0.02 250)); } .ds-panel-title { font-size: 15px; font-weight: 600; } .ds-panel-meta { margin-left: auto; color: var(--color-muted, oklch(78% 0.015 250)); font-size: 14px; text-align: right; } .ds-panel-body { padding: 16px; font-size: 16px; line-height: 1.65; }"
+      "name": "Paper Plate",
+      "kind": "container",
+      "refersTo": "plate",
+      "description": "Record panel for certs, skills and the mailto form: paper-2 fill, 1px ink border, 26px radius, mono plate title on the left and a plain meta note on the right above a 1px ink rule.",
+      "html": "<section class='ds-plate'><header><span>skills</span><span>6 folders</span></header><div class='ds-plate-body'>…</div></section>",
+      "css": ".ds-plate { background: #e9e2d2; color: #10121c; border: 1px solid #10121c; border-radius: 26px; overflow: hidden; } .ds-plate header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 12px 24px; border-bottom: 1px solid #10121c; } .ds-plate header span:first-child { font-family: 'JetBrains Mono', monospace; font-size: 13px; } .ds-plate header span:last-child { font-size: 13px; color: #5b5d6b; } .ds-plate-body { padding: 24px; }"
     },
     {
-      "name": "Mailto Input",
-      "kind": "input",
-      "refersTo": "input-mailto",
-      "description": "Signature night input inside the day close: mono text, square corners, amber focus ring.",
-      "html": "<div class='ds-mailto'><label class='ds-mailto-label' for='ds-mail-subject'>Subject</label><textarea class='ds-mailto-input' id='ds-mail-subject' rows='2'>Interview: shipped systems review</textarea></div>",
-      "css": ".ds-mailto { display: grid; gap: 8px; font-family: Archivo, sans-serif; } .ds-mailto-label { color: var(--ink-dim, oklch(78% 0.015 250)); font-size: 14px; } .ds-mailto-input { background: var(--color-paper, oklch(12% 0.02 250)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); font-family: JetBrains Mono, monospace; font-size: 14px; min-height: 48px; padding: 10px; border-radius: 0; resize: vertical; } .ds-mailto-input:focus-visible { outline: 2px solid var(--color-focus, oklch(74% 0.17 78)); outline-offset: 0; }"
-    },
-    {
-      "name": "Hero Visual Panel",
-      "kind": "custom",
-      "description": "Hero visual: the Creation of Adam clip quantized live to 1-bit inside a hairline frame, poster frame and pause control included.",
-      "html": "<figure class='ds-herovis'><video muted loop playsinline poster='creation-adam-poster.jpg' src='creation-adam.mp4'></video><button type='button'>Pause</button></figure>",
-      "css": ".ds-herovis { position: relative; margin: 0; border: 1px solid var(--color-rule, oklch(31% 0.02 250)); background: var(--color-paper-2, oklch(17% 0.022 250)); padding: 10px; } .ds-herovis video { width: 100%; height: auto; display: block; filter: grayscale(1) url(#wj-onebit) contrast(1.06); } .ds-herovis button { position: absolute; right: 12px; bottom: 12px; min-height: 40px; padding: 0 14px; background: var(--color-paper, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule-2, oklch(48% 0.025 250)); font-family: Archivo, sans-serif; }"
+      "name": "Poster Hero Plate",
+      "kind": "media",
+      "refersTo": "poster-hero",
+      "description": "The signature front page: poster title 'Tackling the stride.' with Instrument Serif italic cobalt 'stride', one lede sentence, primary and ghost actions, and the 1-bit dithered stride portrait in a 26px plate with a cobalt offset backing and the round acid-ringed hand-orb seal.",
+      "html": "<div class='ds-poster'><h1>Tackling the <em>stride</em>.</h1><figure><img src='/d/stride-portrait.png' alt='Bharadwaja Reddy portrait' /><span class='ds-seal'><img src='/d/hand-orb.png' alt='' /></span></figure></div>",
+      "css": ".ds-poster { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 32px; align-items: center; } .ds-poster h1 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(3.5rem, 7vw + 0.25rem, 7rem); line-height: 0.92; letter-spacing: -0.045em; overflow-wrap: break-word; min-width: 0; } .ds-poster h1 em { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-weight: 400; color: #2545e8; } .ds-poster figure { position: relative; border: 1px solid #10121c; border-radius: 26px; background: #10121c; } .ds-poster img { display: block; width: 100%; image-rendering: pixelated; } .ds-seal { position: absolute; left: -40px; bottom: 52px; width: 96px; height: 96px; border-radius: 999px; border: 2px solid #efe64c; background: #10121c; overflow: hidden; }"
     },
     {
       "name": "Stat Figure",
-      "kind": "custom",
-      "description": "Proof figure at stage scale: tabular mono value carrying its full-width amber rule directly beneath the glyphs.",
-      "html": "<div class='ds-stat'><span class='ds-stat-v'>0.35</span><span class='ds-stat-u'>PR-AUC</span><span class='ds-stat-l'>calibrated credit PD, 1.35M loans</span></div>",
-      "css": ".ds-stat { display: grid; gap: 4px; font-family: Archivo, sans-serif; } .ds-stat-v { font-family: JetBrains Mono, monospace; font-variant-numeric: tabular-nums; font-size: clamp(48px, 9vw, 140px); line-height: 0.9; letter-spacing: -0.02em; color: var(--color-ink, oklch(95% 0.01 240)); } .ds-stat-v::after { content: ''; display: block; height: 3px; width: 100%; margin-top: 10px; background: var(--color-accent, oklch(76% 0.15 78)); } .ds-stat-u { color: var(--color-ink, oklch(95% 0.01 240)); } .ds-stat-l { color: var(--ink-dim, oklch(78% 0.015 250)); }"
+      "kind": "display",
+      "refersTo": "stat",
+      "description": "Proof figures in Bricolage 800 display size with a small mono unit and a plain label, divided by 1px ink rules on paper.",
+      "html": "<div class='ds-stat'><span class='v'>53<small>ms</small></span><span class='l'>Scoring latency</span></div>",
+      "css": ".ds-stat { padding: 20px 0 18px; border-top: 1px solid #10121c; } .ds-stat .v { display: block; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2.5rem, 4vw, 4rem); line-height: 0.95; letter-spacing: -0.04em; color: #10121c; font-variant-numeric: tabular-nums; } .ds-stat .v small { font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 600; color: #2545e8; margin-left: 4px; } .ds-stat .l { display: block; margin-top: 8px; font-size: 13px; color: #5b5d6b; }"
     },
     {
-      "name": "Work Row with README Dropdown",
-      "kind": "custom",
-      "description": "Signature index row: hover inverts the row, sweeps the amber trace, and unfolds the black README panel beneath without shifting rows.",
-      "html": "<article class='ds-work-row'><span class='ds-work-num'>01</span><h3 class='ds-work-name'>Tracer</h3><p class='ds-work-line'>Fraud-risk engine scored in 53 ms.</p><a class='ds-work-case' href='#case'>CASE</a><div class='ds-readme-drop'><div class='ds-readme-bar'><span class='ds-readme-title'>WHITEJACK5/Tracer README</span></div><div class='ds-readme-scroll'><p class='ds-readme-body'>Live rendered README beside its claim.</p></div></div></article>",
-      "css": ".ds-work-row { position: relative; display: grid; grid-template-columns: 64px minmax(180px, 1fr) 2fr auto; gap: 2px 18px; align-items: baseline; padding: 18px 10px; border-bottom: 1px solid var(--line, oklch(31% 0.02 250)); font-family: Archivo, sans-serif; color: var(--color-ink, oklch(95% 0.01 240)); } .ds-work-row::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--color-accent, oklch(76% 0.15 78)); transform: scaleX(0); transform-origin: left center; transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-work-row:hover, .ds-work-row:focus-within { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); z-index: 20; } .ds-work-row:hover::after, .ds-work-row:focus-within::after { transform: scaleX(1); } .ds-work-name { margin: 0; font-size: clamp(26px, 4vw, 46px); line-height: 1; } .ds-work-line { margin: 0; font-size: 15px; } .ds-work-case { border: 1px solid var(--line-strong, oklch(48% 0.025 250)); padding: 3px 8px; background: var(--bg, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); text-decoration: none; justify-self: end; } .ds-readme-drop { display: none; position: absolute; top: 100%; left: 0; right: 0; z-index: 30; background: var(--bg, oklch(12% 0.02 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-ink, oklch(95% 0.01 240)); } .ds-work-row:hover .ds-readme-drop, .ds-work-row:focus-within .ds-readme-drop { display: block; } .ds-readme-bar { padding: 6px 10px; border-bottom: 1px solid var(--color-ink, oklch(95% 0.01 240)); font-weight: 700; } .ds-readme-scroll { max-height: min(480px, 62dvh); overflow: auto; overscroll-behavior: contain; } .ds-readme-body { margin: 0; padding: 12px 14px; font-size: 12px; line-height: 1.6; }"
+      "name": "Work Index Row with README Drop",
+      "kind": "row",
+      "refersTo": "work-row",
+      "description": "Index row with number, repository-name link, one-line summary, stack, year and status plus a Case pill. Hover or focus-within inverts the whole row to ink with an acid number and acid Case pill, and unfolds the live GitHub README in a night panel of full-colour HTML. On touch, a Readme open strip toggles the same card in flow.",
+      "html": "<article class='ds-row'><span>01</span><a class='ds-row-name' href='/work/tracer'>TRACER</a><p>Real-time mule-ring defense scored in 53 ms.</p><a class='ds-case' href='/work/tracer'>Case</a><div class='ds-readme'>README</div></article>",
+      "css": ".ds-row { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1.05fr) minmax(0, 1.05fr) max-content; gap: 8px 24px; padding: 24px 12px; border-bottom: 1px solid #cfc6b4; transition: background-color 260ms cubic-bezier(0.16,1,0.3,1); } .ds-row:hover, .ds-row:focus-within { z-index: 20; background: #10121c; color: #f3efe4; } .ds-row:hover .ds-row-name, .ds-row:focus-within .ds-row-name { color: #f3efe4; } .ds-row-name { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(1.6rem, 2.6vw + 0.6rem, 2.75rem); line-height: 1; letter-spacing: -0.035em; text-decoration: none; overflow-wrap: anywhere; } .ds-case { display: inline-flex; align-items: center; min-height: 40px; padding: 8px 20px; border-radius: 26px; border: 1px solid #8d8778; font-size: 14px; font-weight: 600; text-decoration: none; } .ds-row:hover .ds-case, .ds-row:focus-within .ds-case { background: #efe64c; border-color: #efe64c; color: #10121c; } .ds-readme { position: absolute; left: 0; right: 0; top: 100%; z-index: 30; height: min(480px, 62dvh); overflow: auto; overscroll-behavior: contain; background: #0f111b; color: #f3efe4; border-radius: 0 0 26px 26px; opacity: 0; visibility: hidden; transition: opacity 260ms cubic-bezier(0.16,1,0.3,1); } .ds-row:hover .ds-readme, .ds-row:focus-within .ds-readme { opacity: 1; visibility: visible; }"
     },
     {
-      "name": "Signal Day Close",
-      "kind": "custom",
-      "description": "White-day close band: day surface and ink with day-amber status, while the mail panel inside stays night.",
-      "html": "<section class='ds-signal'><p class='ds-signal-status'>Open to AI/ML and full-stack roles</p><div class='ds-signal-panel'><span class='ds-signal-panel-title'>Write to WHITEJACK5</span><a class='ds-signal-mail' href='mailto:hello@example.com'>hello@example.com</a></div></section>",
-      "css": ".ds-signal { background: var(--color-day, oklch(90% 0.012 240)); color: var(--color-day-ink, oklch(16% 0.02 250)); padding: clamp(20px, 4vw, 64px); font-family: Archivo, sans-serif; } .ds-signal-status { margin: 0 0 16px; color: var(--color-day-amber, oklch(44% 0.16 75)); font-size: clamp(17px, 2.4vw, 26px); font-weight: 700; font-variant-numeric: tabular-nums; } .ds-signal-panel { display: grid; gap: 8px; background: var(--color-paper-2, oklch(17% 0.022 250)); color: var(--color-ink, oklch(95% 0.01 240)); border: 1px solid var(--color-rule, oklch(31% 0.02 250)); padding: 16px; } .ds-signal-mail { color: var(--color-ink, oklch(95% 0.01 240)); font-size: clamp(15px, 2.6vw, 34px); text-transform: lowercase; text-decoration: none; } .ds-signal-mail:hover, .ds-signal-mail:focus-visible { background: var(--color-ink, oklch(95% 0.01 240)); color: var(--color-paper, oklch(12% 0.02 250)); outline: none; }"
+      "name": "Signal Close",
+      "kind": "section",
+      "refersTo": "signal",
+      "description": "Night-ground contact band: acid chapter number, paper headline 'Let's build something measurable and explainable.', an oversized single-line email link with Copy email pill, social rows on the left and the paper mailto plate on the right.",
+      "html": "<section class='ds-signal'><p class='num'>07 Signal</p><h2>Let's build something measurable and explainable.</h2><a class='mail' href='mailto:bharadwajareddydevireddy@gmail.com'>bharadwajareddydevireddy@gmail.com</a></section>",
+      "css": ".ds-signal { background: #0f111b; color: #f3efe4; padding: clamp(56px, 8vw, 144px) clamp(20px, 4vw, 64px); border-radius: 26px; } .ds-signal .num { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 20px; color: #efe64c; } .ds-signal h2 { font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(2.6rem, 5.5vw + 0.5rem, 5.75rem); line-height: 0.95; letter-spacing: -0.04em; max-width: 15ch; } .ds-signal .mail { display: inline-block; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(0.95rem, 4.55vw, 2.5rem); color: #f3efe4; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; } .ds-signal a:focus-visible { outline: 2px solid #efe64c; outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "The Telemetry Strip",
-    "overview": "Claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters. The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.",
+    "northStar": "The Late Edition",
+    "overview": "A print front page for shipped AI systems. The page is newsprint paper in midnight ink: a poster hero pairs a heavy Bricolage Grotesque headline (with one Instrument Serif italic cobalt word) against the 1-bit dithered stride portrait and its acid-ringed hand-orb seal. Chapters read like filed sections numbered 01 to 07, separated by 2px ink rules and quiet folios. Cobalt carries links, rules and italic emphasis; acid highlighter is reserved for the moment a work row inverts to ink and unfolds its live GitHub README. At the close, Signal and the footer switch to night ground, the one change of light in the scroll.",
     "keyCharacteristics": [
-      "Deep blue-black ground with a blue-tinted neutral lane scale, never a pure absolute surface",
-      "One amber accent, painted as rules and sweeps under figures rather than fills",
-      "Archivo in both slots: heavy (700-900) for display, regular (400-600) for body",
-      "JetBrains Mono reserved for figures, code, and logs, always tabular where it counts",
-      "Square corners, 1px hairlines, flat tonal layering, and no drop shadows",
-      "Every device supported: touch targets, safe-area insets, and reduced-motion fallbacks"
+      "Warm newsprint paper (#F3EFE4) with midnight ink (#10121C), broadcast cobalt (#2545E8) and acid highlighter (#EFE64C), plus a night ground (#0F111B) for Signal and the footer",
+      "Bricolage Grotesque carries display and body; Instrument Serif italic carries the one editorial emphasis word; JetBrains Mono carries figures, code, datelines and logs",
+      "Every photograph is a true 1-bit dithered plate in a 26px rounded frame with pixelated rendering; the hand-orb seal wears an acid ring",
+      "Pills for actions (999px) and 26px plates for records; 1px-2px ink rules, flat surfaces and no drop shadows",
+      "Six numbered chapters plus hero and footer; sticky masthead with live IST clock and scroll percentage",
+      "Every device supported: safe-area insets, 44px coarse targets, touch README strip, short-landscape hero cap, reduced-motion fallbacks"
     ],
     "rules": [
-      { "name": "The Blue-Tinted Neutral Rule", "body": "Neutrals are tinted toward the trace hue (240-250); no surface is a pure absolute black or white.", "section": "colors" },
-      { "name": "The Accent-Is-A-Rule Rule", "body": "Amber paints lines (2-3px rules, sweeps, small status text), not large surfaces. If amber fills an area, it is wrong.", "section": "colors" },
-      { "name": "The Mono-Is-Figures-Only Rule", "body": "JetBrains Mono carries figures, code, and logs. Words, labels, and navigation are set in Archivo; mono text that reads as prose is a defect.", "section": "typography" },
-      { "name": "The Heavy Display Rule", "body": "The display slot is Archivo at 700-900 with -0.02em tracking. There is no lighter display voice.", "section": "typography" },
-      { "name": "The Flat-By-Default Rule", "body": "Surfaces are flat at rest. State change is shown by inversion and by the amber trace sweep, never by shadow.", "section": "elevation" }
+      {
+        "name": "The Paper-And-Night Rule",
+        "body": "The page runs on warm paper with midnight ink from the masthead to Life; Signal and the footer are the only night grounds, so contact arrives as a change of light.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cobalt-Writes-Acid-Highlights Rule",
+        "body": "Cobalt draws links, chapter numbers, rules and the italic emphasis word. Acid is a highlighter: the hero seal ring, the inverted row number and the Case pill, never a large resting surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three-Voice Type Rule",
+        "body": "Bricolage Grotesque (400/600/800) sets display and body. Instrument Serif italic appears only on emphasis words and chapter numerals. JetBrains Mono is reserved for figures, code, datelines and logs, never prose or tracked-caps eyebrows.",
+        "section": "typography"
+      },
+      {
+        "name": "The Invert-And-Drop Rule",
+        "body": "A work row at rest is paper; on hover or focus-within it inverts to ink and unfolds its live README in a night panel directly beneath it. On touch, a Readme strip toggles the card in flow so rows never fight.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Focus-Per-Band Rule",
+        "body": "Focus rings are instant: cobalt on paper and acid wherever the ground turns ink or night (rows, README drop, Signal, footer, menu eggs). Ring offset is tightened inside inverted rows.",
+        "section": "accessibility"
+      },
+      {
+        "name": "The Handle-Only Identity Rule",
+        "body": "The visible identity is the handle WHITEJACK5. The legal name appears only in invisible JSON-LD, and the phone number never appears on the site.",
+        "section": "content"
+      }
     ],
     "dos": [
-      "Do build on the blue-tinted night tokens (night-ground, lane scale, signal-ink) and keep amber as rules and sweeps under figures.",
-      "Do set every proof figure in JetBrains Mono with tabular numbers, with its 2-3px amber rule attached.",
-      "Do set labels, navigation, and prose in Archivo; reserve mono for figures, code, and logs.",
-      "Do keep surfaces square, flat, and hairline-divided; show state by inversion, not shadow.",
-      "Do support every width by touch and mouse, with 44px coarse-pointer targets, safe-area insets, instant amber focus rings, and reduced-motion fallbacks that still the marquee, blink, and reveals.",
-      "Do open the README in an absolute panel that never shifts the rows beneath it, by hover on capable devices and by tap strip on touch.",
+      "Do build on the Late Edition tokens in src/app/tokens.css: paper, paper-2, ink, cobalt, acid, night; every colour and font comes from a token.",
+      "Do keep the hero to the poster headline, one lede sentence, two actions and a caption note beside the 1-bit stride plate.",
+      "Do set proof figures in Bricolage 800 with JetBrains Mono units and keep mono for figures, code, datelines and logs only.",
+      "Do use 26px plates with a 1px ink border and mono plate title for records such as certs, skills, README and mailto.",
+      "Do keep the README drop at min(480px, 62dvh), fully reachable at every width, with overscroll containment and white text on night.",
+      "Do support every width and input: 44px coarse targets, 16px inputs, safe-area insets, short-landscape caps, instant focus rings and a reduced-motion settle for the preloader and reveals.",
       "Do keep the visible identity to the handle; the legal name lives only in invisible JSON-LD metadata and no phone number ever appears on the site."
     ],
     "donts": [
-      "Don't paint large surfaces amber, cyan, or any second chromatic fill; cyan-trace is a defined token, not an applied accent on the built surfaces.",
-      "Don't set words in JetBrains Mono, and don't track small labels into uppercase eyebrows; labels are body-face, sentence case, untracked.",
-      "Don't add drop shadows, rounded cards, or pill shapes; the radius token is 0px and the shadow token is none.",
-      "Don't detach the amber rule from its figure, or publish a figure with no source line beneath its section.",
-      "Don't put the legal name or a phone number in any visible surface.",
-      "Don't let the README panel, marquee, or reveal motion survive a reduced-motion setting."
+      "Don't reintroduce the old telemetry chrome, dark dashboard panels, tracked-caps eyebrows or middle-dot meta strings.",
+      "Don't set words in JetBrains Mono, add decorative status dots, glue arrows to link text, or wrap labels in uppercase tracking.",
+      "Don't add drop shadows, glass blur, purple-blue gradients, card-inside-card or OS-window chrome.",
+      "Don't use large acid fills at rest or apply cobalt link colour on night ground without the acid focus ring.",
+      "Don't put the legal name or a phone number in any visible surface, and don't invent metrics or logos.",
+      "Don't let the README drop, marquee or boot curtain survive a reduced-motion setting; everything must be visible with scripting off."
     ]
   }
 }

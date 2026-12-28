@@ -2,13 +2,13 @@
   "name": "whitejack5-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "1-BIT RENAISSANCE — personal portfolio of WHITEJACK5 (Devireddy Bharadwaja Reddy). Monochrome brutalist-editorial, dithered imagery, OS-window chrome.",
+  "description": "Late Edition — personal portfolio of WHITEJACK5. Newspaper editorial world: warm paper, midnight ink, cobalt accent, acid highlighter, 1-bit dithered photos.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "assets": "node scripts/dither-assets.mjs"
+    "assets": "node scripts/dither-assets.mjs && node scripts/dither-stride.mjs"
   },
   "engines": { "node": ">=20" },
   "dependencies": {

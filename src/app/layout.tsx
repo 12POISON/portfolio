@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, JetBrains_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import EasterEggs from "@/components/easter-eggs";
 import Frame from "@/components/frame";
 import LenisProvider from "@/components/lenis-provider";
@@ -9,25 +9,24 @@ import ScrollDirector from "@/components/scroll-director";
 import { OWNER } from "@/lib/content";
 import "./globals.css";
 
-// Fonts: self-hosted woff2 via next/font, latin subset, swap — LCP-safe.
-// Telemetry world: Archivo carries display (heavy) and body (regular) in two
-// loads by weight; JetBrains Mono is the outlier for figures, code and logs.
-const serif = Archivo({
-  weight: ["700", "800", "900"],
+// Late Edition type: Bricolage Grotesque carries display and body, Instrument
+// Serif italic carries editorial emphasis, JetBrains Mono is the figures/code outlier.
+const display = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-serif",
+  variable: "--font-bricolage",
   display: "swap",
 });
-const body = Archivo({
-  weight: ["400", "500", "600"],
+const serif = Instrument_Serif({
+  weight: "400",
+  style: ["normal", "italic"],
   subsets: ["latin"],
-  variable: "--font-body",
+  variable: "--font-instrument",
   display: "swap",
 });
 const mono = JetBrains_Mono({
-  weight: ["400", "500"],
+  weight: ["400", "600"],
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-jetbrains",
   display: "swap",
 });
 
@@ -40,7 +39,7 @@ export const metadata: Metadata = {
     template: `%s: ${OWNER.handle}`,
   },
   description:
-    "1-bit monochrome portfolio of an applied AI engineer & full-stack builder: fraud risk engines scored in 53 ms, calibrated credit PD on 1.35M loans, citation-grounded RAG over RBI regulation. B.Tech CE (AI & ML) '28. Visible site shows a handle, not a name — by design.",
+    "Late Edition portfolio of an applied AI engineer and full-stack builder: fraud risk engines scored in 53 ms, calibrated credit PD on 1.35M loans, citation-grounded RAG over RBI regulation. B.Tech in Artificial Intelligence & ML, 2028. Visible site shows a handle, not a name.",
   keywords: [
     "applied AI",
     "machine learning",
@@ -61,15 +60,15 @@ export const metadata: Metadata = {
     siteName: OWNER.handle,
     title: `${OWNER.handle}: ${OWNER.role}`,
     description:
-      "Fraud graphs, calibrated credit risk, citation-grounded retrieval — built while tackling the stride. 1-bit renaissance edition.",
+      "Fraud graphs, calibrated credit risk, citation-grounded retrieval. The Late Edition of the stride.",
   },
   twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#000000",
-  colorScheme: "dark",
-  viewportFit: "cover", // full-bleed on notched devices — safe-area insets handle the cutouts
+  themeColor: "#f3efe4",
+  colorScheme: "light",
+  viewportFit: "cover", // full-bleed on notched devices; safe-area insets handle the cutouts
 };
 
 // JSON-LD — the ONLY place the legal name appears, invisible to the UI.
@@ -99,12 +98,12 @@ const jsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${body.variable} ${mono.variable}`}>
+    <html lang="en" className={`${display.variable} ${serif.variable} ${mono.variable}`}>
       {/* suppressHydrationWarning: browser extensions (Grammarly etc.) inject
           data-new-gr-c-s-check-loaded / data-gr-ext-installed onto <body>
-          before React hydrates — that mismatch is theirs, not ours. */}
+          before React hydrates; that mismatch is theirs, not ours. */}
       <body suppressHydrationWarning>
-        <a className="skip-link mono" href="#main">
+        <a className="skip-link" href="#main">
           Skip to content
         </a>
         <Preloader />
@@ -116,8 +115,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <main id="main">{children}</main>
           </ScrollDirector>
         </LenisProvider>
-        {/* Shared real-time 1-bit filter — video/elements opt in via CSS
-            `filter: grayscale(1) url(#wj-onebit)`. Zero JS. */}
+        {/* Shared real-time 1-bit filter: photos opt in via CSS
+            `filter: grayscale(1) url(#wj-onebit)`. Zero JS. README images inside
+            the work dropdown stay full colour by design. */}
         <svg aria-hidden="true" focusable="false" style={{ position: "absolute", width: 0, height: 0, overflow: "hidden" }}>
           <filter id="wj-onebit" colorInterpolationFilters="sRGB">
             <feComponentTransfer>

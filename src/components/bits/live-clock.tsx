@@ -1,19 +1,19 @@
 "use client";
 
-// Live hero timestamp: /TS YYYY.MM.DD · HH:MM:SS, ticking every second.
-// Hydration-safe: the server prints a neutral placeholder (it can never know
-// the visitor's clock); the client fills it and keeps it perfectly in sync.
+// Live dateline: 26 Dec 2026, 10:00:00 (visitor's clock), ticking every second.
+// Hydration-safe: the server prints a neutral placeholder; the client fills it.
 
 import { useEffect, useState } from "react";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
 function stamp(d: Date) {
-  return `/TS ${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())} · ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+  const date = new Intl.DateTimeFormat("en-GB", { day: "2-digit", month: "short", year: "numeric" }).format(d);
+  return `${date}, ${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
 }
 
 export default function LiveClock() {
-  const [ts, setTs] = useState("/TS ----.--.-- · --:--:--");
+  const [ts, setTs] = useState("-- --- ----, --:--:--");
 
   useEffect(() => {
     const tick = () => setTs(stamp(new Date()));
@@ -22,5 +22,9 @@ export default function LiveClock() {
     return () => window.clearInterval(id);
   }, []);
 
-  return <span suppressHydrationWarning>{ts}</span>;
+  return (
+    <span className="mono" suppressHydrationWarning>
+      {ts}
+    </span>
+  );
 }

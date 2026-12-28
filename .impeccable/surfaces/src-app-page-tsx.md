@@ -10,13 +10,13 @@ related_targets: ["src/app/work/[slug]/page.tsx"]
 Mode: Experience (the work leads; a portfolio you are inside), Persuade secondary (the hire/contact action).
 Audience and job: recruiters and hiring engineers verifying shipped ML systems to decide on interview or contact.
 Action: See the work, open a case page, open the résumé, email.
-Proof and content: existing copy, metrics, repositories, images and video only. Legal name and phone stay off the visible site. Live GitHub feed and README previews preserved. Every-device support preserved.
+Proof and content: existing copy, metrics, repositories and the four supplied photos only, each dithered to a 1-bit plate. Legal name and phone stay off the visible site. Live GitHub feed and README previews preserved. Every-device support preserved.
 
 ## Direction contract
 
-THESIS: Every claim is a live channel — one huge figure conducting each strip, traces carrying proof instead of decoration; refuses the dark terminal-template portfolio and the generic hero-plus-cards grid.
-OWN-WORLD: Deep blue-black ground, amber signal and cyan trace accents, tabular mono figures, heavy grotesk display type, channel strips and hairline lanes everywhere.
-STORY: A recruiter reads the name and one sentence, watches four flagship figures prove themselves strip by strip, opens a case or README for the trace to its source, and reaches a light contact close.
-FIRST VIEWPORT: Tagline at stage scale on the left over a Creation of Adam visual panel and the See the work / Résumé actions; dithered artwork framed inside its right-hand track; live clock as the meta lane.
-FORM: Telemetry Strip, assigned direction, candidate 6 of 7 grounded directions; seed:8f62a83bdaa1d798; raised by Title Sequence (one figure per act), Punched Brocade (source-thread traceability), Cyclorama Dawn (dark-to-light close), Algorave Floor (visible pending states), Phosphor Terminal (history afterimage); owner answered "everything", taken as the assigned world with every challenger discipline raised in.
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+THESIS: A print Late Edition front page for shipped AI systems — newsprint paper, midnight ink, broadcast cobalt and acid highlighter — where every claim reads like a filed report and each work row drops its live README open.
+OWN-WORLD: Warm paper ground (#F3EFE4) with midnight ink (#10121C), cobalt rules and italic serif emphasis, acid highlighter on the inverted row and seal ring, night grounds at Signal and footer, and 1-bit dithered photography set in rounded plates.
+STORY: A recruiter reads the poster headline and one sentence beside the stride portrait, meets the person and the numbers, scans three flagship rows and pulls the live README open, checks the toolbox, log and life frames, then reaches the night Signal close and writes.
+FIRST VIEWPORT: "Tackling the stride." in Bricolage Grotesque with Instrument Serif italic cobalt "stride", one lede sentence, See the work / Résumé actions and a caption note on the left; the dithered stride portrait plate with its round acid-ringed hand-orb seal on the right; dateline and live IST clock as the meta lane.
+FORM: Late Edition, custom world built on concept-seed key cf3306c20f5b1ae6eaf19ee9e52e7b6e, seed ref seed:68659e4dabe76a89, mode experience; six challengers dealt and logged in .impeccable/questions/roll.json.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the hero review and the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

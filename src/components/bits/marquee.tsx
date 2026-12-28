@@ -37,8 +37,10 @@ export default function Marquee({
       className={`marquee ${paused ? "is-paused" : ""} ${className}`}
       style={{ ...ROW, ["--dur" as string]: `${duration}s`, ["--dir" as string]: reverse ? "reverse" : "normal" }}
     >
-      {strip(false)}
-      {strip(true)}
+      <div className="marquee-track">
+        {strip(false)}
+        {strip(true)}
+      </div>
       <button
         type="button"
         className="marquee-pause mono"

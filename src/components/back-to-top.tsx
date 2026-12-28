@@ -2,7 +2,7 @@
 
 import { motion } from "motion/react";
 
-// Footer back-to-top styled as a window control; rides Lenis when present.
+// Footer back-to-top; rides Lenis when present.
 
 type LenisLike = { scrollTo: (target: number, options?: { duration?: number }) => void };
 
@@ -14,13 +14,13 @@ export default function BackToTop() {
   return (
     <motion.button
       type="button"
-      className="top-btn mono"
+      className="top-btn"
       data-hover
       onClick={up}
       whileTap={{ scale: 0.96 }}
       aria-label="back to top"
     >
-      ▲ TOP
+      Back to top
     </motion.button>
   );
 }

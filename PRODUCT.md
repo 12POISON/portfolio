@@ -20,12 +20,12 @@ Measured-systems proof a neighboring portfolio could not truthfully copy: hard f
 
 ## Operating Context
 
-Evaluators arrive from LinkedIn, GitHub, and referrals, mostly on desktop and phone browsers, often in short screening sessions. Evidence lives in public GitHub repositories (WHITEJACK5, plus 12POISON for ArchVision), a résumé PDF, and emailed contact. The owner ships new public repos continuously; several sections sync from GitHub automatically so the record stays current without manual edits.
+Evaluators arrive from LinkedIn, GitHub, and referrals, mostly on desktop and phone browsers, often in short screening sessions. Evidence lives in public GitHub repositories (WHITEJACK5), a résumé PDF, and emailed contact. The owner ships new public repos continuously; several sections sync from GitHub automatically so the record stays current without manual edits.
 
 ## Capabilities and Constraints
 
 - Work index syncs live from the GitHub API (ISR) with a bundled snapshot fallback; hovering (or tapping, on touch devices) a project row unfolds that repository's rendered README. (Preserve, confirmed.)
-- Routes: home page and `/work/[slug]` case pages for four flagship projects; résumé at `/resume.pdf`. (Current state after the owner's 2026-12-08 trim.)
+- Routes: home page and `/work/[slug]` case pages for three flagship projects (TRACER, loan-default-risk, RegRAG); résumé at `/resume.pdf`. (Current state after the owner's 2026-12-08 trim.)
 - Privacy commitments: the legal name appears only in invisible JSON-LD metadata, never in the visible UI; the phone number never appears on the site. (Preserve, confirmed.)
 - Every-device support: the site must work correctly from small phones to ultrawide displays, touch included. (Preserve, confirmed.)
 - Copy and metrics stay intact across redesigns; presentation changes, facts do not. (Preserve, confirmed.)
@@ -33,13 +33,13 @@ Evaluators arrive from LinkedIn, GitHub, and referrals, mostly on desktop and ph
 ## Brand Commitments
 
 - Public identity is the handle WHITEJACK5; no logo or name lockup in the hero by the owner's standing design decision.
-- On 2026-12-08 the owner judged the incumbent monochrome look "too boring" and commissioned a full replacement visual world, researched from current web design. The previous 1-bit system is superseded as visual authority; product truth above is unchanged. No specific replacement world was pinned by the owner.
+- On 2026-12-08 the owner judged the incumbent monochrome look "too boring" and commissioned a full replacement visual world, researched from current web design. The previous 1-bit system is superseded as visual authority; product truth above is unchanged. No specific replacement world was pinned by the owner. The rebuilt direction is **Late Edition**: a newspaper/print editorial world on warm paper with midnight ink, one broadcast cobalt accent, an acid highlighter, and night grounds for the closing contact and colophon. All site photography stays 1-bit dithered inside paper plates, and the degree wording is "B.Tech in Artificial Intelligence & ML" everywhere.
 
 ## Evidence on Hand
 
 - Verified copy and metrics in `src/lib/content.ts` (sourced from the résumé and repo READMEs); résumé PDF at `public/resume.pdf`.
-- Public repositories on GitHub (WHITEJACK5 account; ArchVision under 12POISON), including Coursera credential links recorded in `src/lib/content.ts`.
-- Owner imagery in `public/d/`: dithered hand-orb and portrait artwork, the human-evolution video clip and its poster frame.
+- Public repositories on GitHub (WHITEJACK5 account), including Coursera credential links recorded in `src/lib/content.ts`.
+- Owner imagery in `public/d/` (all pre-dithered 1-bit PNGs): `stride-portrait` (hero poster), `portrait-id` (hackathon-floor photo, WHO plate and LIFE slide 3), `stride-award` (award handshake, LOG feature and LIFE slide 2), `stride-classroom` (LIFE slide 1), and `hand-orb` (hero seal).
 - Absent, and must not be fabricated: project UI screenshots (case pages are text-led until supplied or captured), testimonials, and any metric not in the sources above.
 
 ## Product Principles

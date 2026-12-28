@@ -5,8 +5,9 @@ import { useEffect } from "react";
 import { store, useMenuOpen } from "@/lib/animation/motion-store";
 import { CHAPTERS, OWNER } from "@/lib/content";
 
-// MENU OVERLAY — FRAMER MOTION TERRITORY (component micro-interaction; GSAP is
-// never given these nodes). Escape / backdrop close; anchor-jump via Lenis.
+// MENU OVERLAY, Framer Motion territory (component micro-interaction; GSAP is
+// never given these nodes). Escape or Close dismisses; a row jumps via Lenis.
+// The panel scrolls on short viewports.
 
 export default function MenuOverlay() {
   const open = useMenuOpen();
@@ -43,15 +44,15 @@ export default function MenuOverlay() {
           aria-label="chapter index"
         >
           <motion.div
-            className="menu-panel win"
+            className="menu-panel"
             initial={{ y: 18, opacity: 0, clipPath: "inset(0 0 100% 0)" }}
             animate={{ y: 0, opacity: 1, clipPath: "inset(0 0 0% 0)" }}
             exit={{ y: 12, opacity: 0, clipPath: "inset(0 0 100% 0)" }}
             transition={{ duration: 0.34, ease: [0.16, 1, 0.3, 1] }}
           >
-            <div className="win-bar">
-              <span className="mono win-title">index.exe: chapter map</span>
-              <button type="button" className="mono hud-btn" data-hover onClick={() => store.setMenu(false)}>
+            <div className="menu-head">
+              <span className="menu-title">Index</span>
+              <button type="button" className="menu-close" data-hover onClick={() => store.setMenu(false)}>
                 Close
               </button>
             </div>
@@ -67,13 +68,13 @@ export default function MenuOverlay() {
                   animate={{ y: 0, opacity: 1 }}
                   transition={{ delay: 0.06 + i * 0.035, duration: 0.3 }}
                 >
-                  <span className="mono menu-num">{c.num}</span>
-                  <span className="serif menu-title">{c.title}</span>
+                  <span className="menu-num">{c.num}</span>
+                  <span className="menu-name">{c.title}</span>
                 </motion.button>
               ))}
             </nav>
-            <div className="menu-foot mono">
-              <span>{OWNER.handle}</span>
+            <div className="menu-foot">
+              <span className="wordmark">{OWNER.handle}</span>
               <span>{OWNER.hud.coords}</span>
               <span>{OWNER.hud.version}</span>
             </div>

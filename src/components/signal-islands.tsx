@@ -1,10 +1,10 @@
 "use client";
 
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "motion/react";
 import { useState } from "react";
 import { OWNER } from "@/lib/content";
 
-// SIGNAL islands — Framer Motion territory (copy toast, composer).
+// SIGNAL islands: Framer Motion territory (copy state, composer).
 // GSAP never touches these nodes (ownership rule).
 
 export function EmailCopy() {
@@ -14,20 +14,20 @@ export function EmailCopy() {
     try {
       await navigator.clipboard.writeText(OWNER.email);
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 1400);
+      window.setTimeout(() => setCopied(false), 1600);
     } catch {
-      /* clipboard blocked — the mailto link still works */
+      /* clipboard blocked, the mailto link still works */
     }
   };
 
   return (
     <div className="email-copy">
-      <a className="email-link mono" data-hover href={`mailto:${OWNER.email}`}>
+      <a className="email-link" data-hover href={`mailto:${OWNER.email}`}>
         {OWNER.email}
       </a>
       <motion.button
         type="button"
-        className="email-btn mono"
+        className="email-btn"
         data-hover
         onClick={copy}
         whileTap={{ scale: 0.96 }}
@@ -35,19 +35,6 @@ export function EmailCopy() {
       >
         {copied ? "Copied" : "Copy email"}
       </motion.button>
-      <AnimatePresence>
-        {copied && (
-          <motion.span
-            className="email-toast mono"
-            initial={{ opacity: 0, y: 6 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -4 }}
-            transition={{ duration: 0.2 }}
-          >
-            Copied to clipboard. Verify before you send.
-          </motion.span>
-        )}
-      </AnimatePresence>
     </div>
   );
 }
@@ -55,11 +42,11 @@ export function EmailCopy() {
 export function MailTo() {
   const [subject, setSubject] = useState("");
   const [body, setBody] = useState("");
-  const href = `mailto:${OWNER.email}?subject=${encodeURIComponent(subject || "Signal from the 1-bit site")}&body=${encodeURIComponent(body)}`;
+  const href = `mailto:${OWNER.email}?subject=${encodeURIComponent(subject || "Signal from the Late Edition")}&body=${encodeURIComponent(body)}`;
 
   return (
     <form className="mailto" onSubmit={(e) => e.preventDefault()}>
-      <label className="mono mailto-label" htmlFor="mailto-subject">
+      <label className="mailto-label" htmlFor="mailto-subject">
         Subject
       </label>
       <input
@@ -67,10 +54,10 @@ export function MailTo() {
         className="mailto-input"
         value={subject}
         onChange={(e) => setSubject(e.target.value)}
-        placeholder="internship / build / question"
+        placeholder="Internship, build or question"
         maxLength={120}
       />
-      <label className="mono mailto-label" htmlFor="mailto-body">
+      <label className="mailto-label" htmlFor="mailto-body">
         Message
       </label>
       <textarea
@@ -79,11 +66,11 @@ export function MailTo() {
         rows={4}
         value={body}
         onChange={(e) => setBody(e.target.value)}
-        placeholder="No backend here. This composes your mail client, honestly."
+        placeholder="No backend here. This opens your mail client with the message filled in."
         maxLength={2000}
       />
       <motion.a
-        className="mailto-send mono"
+        className="mailto-send"
         data-hover
         href={href}
         whileTap={{ scale: 0.97 }}

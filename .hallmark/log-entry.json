@@ -1,0 +1,29 @@
+{
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Poster front page",
+  "theme": "Late Edition (custom world, concept-seed 68659e4dabe76a89, hallmark floor)",
+  "axes": "warm-paper/roman-grotesque/cobalt-and-acid",
+  "hero": "Poster: headline left, 1-bit stride portrait plate right",
+  "nav": "sticky masthead strip with handle mark and compact controls",
+  "footer": "night colophon with chapter index, cases and quote",
+  "imagery": "owner photos dithered to 1-bit plates: stride portrait, hackathon lab, award, classroom, plus the hand-orb seal",
+  "photos": ["stride-portrait", "portrait-id", "stride-award", "stride-classroom", "hand-orb"],
+  "entry": "full rebuild into Late Edition: newsprint paper, midnight ink, cobalt and acid, Bricolage Grotesque with Instrument Serif italic and JetBrains Mono figures; render sloplint 0 FAIL 0 REFLEX",
+  "fingerprint": "poster/index/mast/paper-night-close",
+  "sections": [
+    "Hero poster front page",
+    "Who: the person behind the numbers, stats, principles",
+    "Work index rows with live README drop and marquee",
+    "Toolbox: certs and skills plates",
+    "Log: award feature and commit chart",
+    "Life: four-frame slide",
+    "Signal: night contact close",
+    "Footer night colophon"
+  ],
+  "signature": "each work row folds out its live GitHub README under an acid-inverted row",
+  "waived": ["49b", "72"],
+  "prompt": "rebuild the whole portfolio into a new world with impeccable and hallmark, wire the four supplied photos, then deploy live",
+  "date": "2026-12-27"
+}

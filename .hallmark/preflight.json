@@ -1,0 +1,21 @@
+{
+  "scanned": "2026-12-27",
+  "findings": {
+    "fonts": "Bricolage Grotesque (display + body) + Instrument Serif (italic emphasis) + JetBrains Mono (figures/code) (next/font, src/app/layout.tsx:14-31)",
+    "palette": "Late Edition tokens: paper #F3EFE4, ink #10121C, cobalt #2545E8, acid #EFE64C, night #0F111B (src/app/tokens.css:25-47); all colours and faces aliased from tokens",
+    "motion": "GSAP 3.13, Motion 12, Lenis, Anime.js (package.json:15-22); reduced-motion settle in src/lib/animation",
+    "spacing": "--pad-x / --gutter / --gap-columns in src/app/tokens.css; container 1440 / content 1240 / case 1100; section gaps 112/144/176",
+    "framework": "Next.js 15.5 App Router + Tailwind CSS 4 (src/app/globals.css:13 @import tailwindcss)"
+  },
+  "preserve": ["all content, links, handlers, fields, ids, routes (redesign rule)", "three flagships: tracer, loan-default-risk, regrag (ArchVision AI removed)", "live GitHub feed and README hover drop", "legal name only in JSON-LD, phone never on the site"],
+  "introduce": ["Late Edition world: paper/ink/cobalt/acid tokens, poster hero, 1-bit photo plates", "photo pipeline scripts/dither-stride.mjs wired to the four supplied photos and the hand-orb seal", "toolbox llm/ folder and certs plate", "touch README strip for hover-none devices", "render sloplint sweep until 0 FAIL / 0 REFLEX"],
+  "pages": [
+    { "route": "/", "file": "src/app/page.tsx", "type": "page" },
+    { "route": "/work/[slug] x3", "file": "src/app/work/[slug]/page.tsx", "type": "page" },
+    { "route": "404", "file": "src/app/not-found.tsx", "type": "page" }
+  ],
+  "genre": "editorial",
+  "signals": { "designMd": true, "brandSpec": false, "inspoMcp": false, "togetherKey": false, "conceptSeed": "cf3306c20f5b1ae6eaf19ee9e52e7b6e", "seedRef": "seed:68659e4dabe76a89", "mode": "experience" },
+  "before": { "fails": 79, "reflex": 88, "warns": 8, "renderTier": "ran" },
+  "after": { "fails": 0, "reflex": 0, "warns": 0, "waived": 4, "notes": 1, "kept": "links 16/16, fields 2/2, handlers 17/17" }
+}

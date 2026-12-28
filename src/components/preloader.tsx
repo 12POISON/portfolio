@@ -10,13 +10,13 @@ import { store } from "@/lib/animation/motion-store";
 // fallback when WebGL is unavailable).
 
 const LOG = [
-  "/sys [WHITEJACK5].init",
-  "/load dither.pitch ............. OK",
-  "/load hand.orb ............... OK",
-  "/load ledger.chain ............. OK",
-  "/check motion .................. OK",
-  "/gate llms.txt ................. OPEN",
-  "ALL SYSTEMS NOMINAL",
+  "WHITEJACK5, Late Edition",
+  "set type ................ OK",
+  "print plates ............ OK",
+  "open ledger ............. OK",
+  "check motion ............ OK",
+  "index ready ............. OPEN",
+  "Ready to read",
 ];
 
 const WIPE_VERT = `
@@ -53,8 +53,8 @@ void main() {
   float alpha = step(b, 1.0 - reveal) * step(0.0, reveal);
   // ink-white dissolve edge: pixels at the reveal line flash white for one frame-ish band
   float edge = smoothstep(0.0, 0.08, abs(b - (1.0 - reveal)));
-  vec3 ink = vec3(0.929, 0.925, 0.910);    // #EDECE8
-  vec3 col = mix(vec3(0.0), ink, edge < 0.02 ? 1.0 : 0.0);
+  vec3 ink = vec3(0.953, 0.937, 0.894);    // paper #F3EFE4
+  vec3 col = mix(vec3(0.059, 0.067, 0.106), ink, edge < 0.02 ? 1.0 : 0.0);
   gl_FragColor = vec4(col, alpha);
 }`;
 

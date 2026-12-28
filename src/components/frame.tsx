@@ -1,13 +1,13 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { store, useMotionOn, useScrolled } from "@/lib/animation/motion-store";
 import { OWNER } from "@/lib/content";
 
-// Edge-aligned top bar — meta on the left, actions on the right.
-// THE TOP-LEFT CARRIES NO LOGO BY DESIGN: no name, ever (handle wordmark
-// stays as plain text at the right edge group, as before).
-// Triple-click the clock → error easter egg.
+// Masthead strip: handle at the left, dateline facts and controls at the right.
+// The handle is the only public identity; the legal name never renders.
+// Triple-click the clock fires the clock easter egg.
 
 const IST = "Asia/Kolkata";
 
@@ -45,37 +45,39 @@ export default function Frame() {
   const pct = String(Math.min(100, Math.round(scrolled * 100))).padStart(2, "0");
 
   return (
-    <header className="hud-frame">
-      <span className="hud-slot hud-bl mono">
-        <span className="nav-coords">{OWNER.hud.coords}</span>
-        <button type="button" className="hud-btn mono" data-hover onClick={onClock} aria-label="local time">
-          IST {clock}
-        </button>
-        <span className="nav-pct" aria-hidden="true">{pct}%</span>
-      </span>
+    <header className="mast-bar">
+      <div className="mast-inner">
+        <div className="mast-left">
+          <Link className="masthead-mark" href="/" data-hover>
+            {OWNER.handle}
+          </Link>
+          <span className="mast-coords">{OWNER.hud.coords}</span>
+        </div>
 
-      <span className="hud-slot hud-br mono">
-        <span>{OWNER.hud.version}</span>
-        <span>{OWNER.handle}</span>
-      </span>
-
-      <span className="hud-slot hud-tr">
-        <a className="hud-btn mono" data-hover href={`mailto:${OWNER.email}`}>
-          Email
-        </a>
-        <button type="button" className="hud-btn mono" data-hover onClick={() => store.setMenu(true)}>
-          Index
-        </button>
-        <button
-          type="button"
-          className="hud-btn mono"
-          data-hover
-          aria-pressed={motionOn}
-          onClick={() => store.toggleMotion()}
-        >
-          Motion {motionOn ? "on" : "off"}
-        </button>
-      </span>
+        <div className="mast-right">
+          <button type="button" className="mast-btn mast-clock" data-hover onClick={onClock} aria-label="local time">
+            IST {clock}
+          </button>
+          <span className="mast-pct" aria-hidden="true">
+            {pct}%
+          </span>
+          <a className="mast-btn mast-email" data-hover href={`mailto:${OWNER.email}`}>
+            Email
+          </a>
+          <button type="button" className="mast-btn mast-index" data-hover onClick={() => store.setMenu(true)}>
+            Index
+          </button>
+          <button
+            type="button"
+            className="mast-btn mast-motion"
+            data-hover
+            aria-pressed={motionOn}
+            onClick={() => store.toggleMotion()}
+          >
+            Motion {motionOn ? "on" : "off"}
+          </button>
+        </div>
+      </div>
     </header>
   );
 }

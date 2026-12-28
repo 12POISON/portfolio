@@ -1,246 +1,207 @@
 ---
-name: "WHITEJACK5 Telemetry Strip"
-description: "Deep blue-black telemetry ground, amber signal rules, heavy grotesk display, tabular mono figures."
+name: "WHITEJACK5 Late Edition"
+description: "Newspaper/print editorial world: warm paper ground, midnight ink, broadcast cobalt accent, acid highlighter, night grounds at the close, 1-bit dithered photography in paper plates."
 colors:
-  night-ground: "oklch(12% 0.02 250)"
-  night-raised: "oklch(17% 0.022 250)"
-  lane-1: "oklch(21% 0.02 250)"
-  lane-2: "oklch(33% 0.02 250)"
-  lane-3: "oklch(50% 0.018 250)"
-  lane-4: "oklch(68% 0.014 250)"
-  lane-5: "oklch(86% 0.01 240)"
-  signal-ink: "oklch(95% 0.01 240)"
-  muted-ink: "oklch(78% 0.015 250)"
-  rule: "oklch(31% 0.02 250)"
-  rule-strong: "oklch(48% 0.025 250)"
-  amber-signal: "oklch(76% 0.15 78)"
-  amber-focus: "oklch(74% 0.17 78)"
-  cyan-trace: "oklch(79% 0.13 195)"
-  day-surface: "oklch(90% 0.012 240)"
-  day-ink: "oklch(16% 0.02 250)"
-  day-dim: "oklch(42% 0.02 250)"
-  day-amber: "oklch(44% 0.16 75)"
-  night-scrim: "oklch(12% 0.02 250 / 0.88)"
-  rule-faint: "oklch(95% 0.01 240 / 0.07)"
+  paper: "#F3EFE4"
+  paper-2: "#E9E2D2"
+  paper-3: "#DDD4C0"
+  ink: "#10121C"
+  ink-2: "#2B2E3D"
+  ink-dim: "#5B5D6B"
+  line: "#CFC6B4"
+  line-strong: "#8D8778"
+  cobalt: "#2545E8"
+  cobalt-deep: "#17279A"
+  cobalt-bright: "#7C96FF"
+  acid: "#EFE64C"
+  night: "#0F111B"
+  night-2: "#181B29"
+  night-line: "#2E3245"
+  night-ink: "#F3EFE4"
+  night-dim: "#A8AAB6"
 typography:
   display:
-    fontFamily: "Archivo, ui-sans-serif, sans-serif"
-    fontSize: "clamp(2.75rem, 5vw + 1rem, 5.25rem)"
-    fontWeight: 900
-    lineHeight: 1
-    letterSpacing: "-0.02em"
-  headline:
-    fontFamily: "Archivo, ui-sans-serif, sans-serif"
-    fontSize: "clamp(2rem, 2.5vw + 1rem, 3.5rem)"
-    fontWeight: 700
-    lineHeight: 1.05
-    letterSpacing: "-0.02em"
-  title:
-    fontFamily: "Archivo, ui-sans-serif, sans-serif"
-    fontSize: "clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem)"
-    fontWeight: 700
-    lineHeight: 1.2
-    letterSpacing: "-0.02em"
+    fontFamily: "Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "-0.045em"
+  serif:
+    fontFamily: "Instrument Serif, Georgia, serif"
+    fontStyle: "italic"
+    fontWeight: 400
   body:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "1rem"
+    fontFamily: "Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.0625rem"
     fontWeight: 400
-    lineHeight: 1.65
-  label:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "0.875rem"
+    lineHeight: 1.62
+  mono:
+    fontFamily: "JetBrains Mono, ui-monospace, Menlo, monospace"
+    fontSize: "0.8125rem"
     fontWeight: 400
-    lineHeight: 1.45
-  figure:
-    fontFamily: "JetBrains Mono, monospace"
-    fontWeight: 400
+    lineHeight: 1.5
 rounded:
-  card: "0px"
+  plate: "26px"
   pill: "999px"
 spacing:
   pad-x: "clamp(20px, 4vw, 64px)"
-  gutter: "64px"
+  content-max: "1240px"
+  case-max: "1100px"
   nav-height: "64px"
-  section-gap-s: "120px"
+  section-gap-s: "112px"
   section-gap: "144px"
   section-gap-l: "176px"
   gap-columns: "32px"
 components:
   button-primary:
-    backgroundColor: "{colors.signal-ink}"
-    textColor: "{colors.night-ground}"
-    rounded: "{rounded.card}"
-    padding: "0 20px"
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.pill}"
     height: "48px"
   button-primary-hover:
-    backgroundColor: "{colors.lane-1}"
-    textColor: "{colors.signal-ink}"
-    rounded: "{rounded.card}"
-    padding: "0 20px"
+    backgroundColor: "{colors.cobalt}"
+    textColor: "{colors.paper}"
+    rounded: "{rounded.pill}"
     height: "48px"
   button-ghost:
     backgroundColor: "transparent"
-    textColor: "{colors.signal-ink}"
-    rounded: "{rounded.card}"
-    padding: "0 20px"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
     height: "48px"
-  nav-topbar:
-    backgroundColor: "{colors.night-ground}"
-    textColor: "{colors.muted-ink}"
+  masthead:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     height: "64px"
-    padding: "0 clamp(20px, 4vw, 64px)"
-  panel:
-    backgroundColor: "{colors.night-raised}"
-    textColor: "{colors.signal-ink}"
-    rounded: "{rounded.card}"
-    padding: "16px"
+    borderBottom: "1px solid {colors.ink}"
+  plate:
+    backgroundColor: "{colors.paper-2}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.plate}"
+    border: "1px solid {colors.ink}"
   input-mailto:
-    backgroundColor: "{colors.night-ground}"
-    textColor: "{colors.signal-ink}"
-    rounded: "{rounded.card}"
-    padding: "10px"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "12px"
     height: "48px"
 ---
 
-# Design System: WHITEJACK5 Telemetry Strip
+# Design System: WHITEJACK5 Late Edition
 
 ## Overview
 
-**Creative North Star: "The Telemetry Strip"**
+**Creative North Star: "The Late Edition"**
 
-Claims are channels on a measuring ground, and hairline lanes carry proof from a number to its source instead of decoration. The page is a deep blue-black instrument field in which heavy grotesk display type states the claim, tabular mono figures prove it, and a single amber trace rule sits under every figure that matters.
+The portfolio is set like the front page and inside pages of a newspaper printed on warm stock: a masthead strip with the handle and live dateline facts, a poster hero with one italic serif word in cobalt, chapter running heads set between heavy rules, and proof laid out in bordered plates with filename-style headers. The main run of the page is paper with midnight ink; the close (Signal and the footer) switches to the night edition with acid highlights.
 
-The world is dark first and light once. Almost every surface lives on the night ground, worked with bordered panels, inverted rows, and faint channel lanes. At the close, the Signal band lightens to a white day surface while the mail panel inside it stays night, so contact arrives as the one change of light in the scroll.
+Imagery stays 1-bit: every photo in `public/d/` is a pre-dithered Bayer 8×8 PNG rendered crisp with `image-rendering: pixelated`, framed inside paper or night plates. The live GitHub README drop in the Work index is the one place colour is allowed in, so repository screenshots read as themselves on a night panel.
 
 **Key Characteristics:**
 
-- Deep blue-black ground with a blue-tinted neutral lane scale, never a pure absolute surface
-- One amber accent, painted as rules and sweeps under figures rather than fills
-- Archivo in both slots: heavy (700-900) for display, regular (400-600) for body
-- JetBrains Mono reserved for figures, code, and logs, always tabular where it counts
-- Square corners, 1px hairlines, flat tonal layering, and no drop shadows
-- Every device supported: touch targets, safe-area insets, and reduced-motion fallbacks
+- Warm paper ground (`#F3EFE4`), midnight ink (`#10121C`), one broadcast cobalt accent (`#2545E8`), one acid highlighter (`#EFE64C`)
+- Night grounds (`#0F111B`) only for inverse panels: README drop, Signal chapter, footer, boot preloader, menu scrim, Easter-egg cards
+- Bricolage Grotesque carries display and body; Instrument Serif italic carries editorial emphasis; JetBrains Mono carries figures, code, logs, and plate headers
+- Paper plates: 26px radius, 1px ink border, flat fill, 1px rules inside; pills only for controls
+- No eyebrows, no tracked-caps labels, no gradient text, no drop shadows on flat paper surfaces
+- Every device supported: safe-area insets, 44px coarse targets, 16px inputs, short-landscape hero cap, reduced-motion fallback, content visible without scripting
 
 ## Colors
 
-A blue-tinted night palette with one amber signal voice and a single light band at the close.
+All colour and face tokens live in `src/app/tokens.css` under `@theme static`; `globals.css` references only tokens (no colour literals). Semantic aliases (`--color-paper`, `--color-ink`, `--color-accent`, `--color-focus`, etc.) exist for base rules.
 
-### Primary
+### Paper and ink
 
-- **Amber Signal** (oklch(76% 0.15 78)): The only chromatic accent on the night surfaces. It appears as lane rules in the hero, the 3px rule under stat and case figures, the sweep under a hovered work row, the signal status line, text selection, and caret. **Amber Focus** (oklch(74% 0.17 78)) is its sibling for the instant `:focus-visible` outline (2px solid, 3px offset).
+- **Paper** (`#F3EFE4`): the page ground and primary text colour on night.
+- **Paper 2 / Paper 3** (`#E9E2D2`, `#DDD4C0`): plates, commit graph empty cells, fill and hover tint on paper.
+- **Ink / Ink 2 / Ink dim** (`#10121C`, `#2B2E3D`, `#5B5D6B`): display and strong body, reading text, secondary meta.
+- **Line / Line strong** (`#CFC6B4`, `#8D8778`): hairlines, dashed dividers, ghost-button borders.
 
-### Secondary
+### Signal
 
-- **Cyan Trace** (oklch(79% 0.13 195)): Defined in the theme tokens as the trace voice. In the shipped home and case surfaces the painted sweeps and rules are amber, so treat cyan as a defined token of the palette rather than a second applied accent until a surface actually paints with it.
+- **Cobalt** (`#2545E8`): the single accent — italic hero word, chapter numerals, links, focus ring, commit graph levels, hover fill of the primary button.
+- **Cobalt deep / bright** (`#17279A`, `#7C96FF`): error ink and light-on-night accent, defined in the palette.
+- **Acid** (`#EFE64C`): highlighter — selection, row hover numerals, the hovered Case pill, the hero seal ring, night-panel links and status line.
 
-### Neutral
+### Night
 
-- **Night Ground** (oklch(12% 0.02 250)): The page ground (`--bg`, exposed as paper) and the black of the README dropdown panels.
-- **Night Raised** (oklch(17% 0.022 250)): Raised panel surfaces (`--bg-raised`, paper-2).
-- **Lane Scale** (d1-d5): A five-step blue-tinted neutral ramp from dark to near-light (oklch(21% 0.02 250) through oklch(86% 0.01 240)) used for commit cells, scrollbars, the raised step behind hovered primary buttons, and the secondary ink step.
-- **Signal Ink** (oklch(95% 0.01 240)): Primary text and inverted-hover surfaces. **Muted Ink** (oklch(78% 0.015 250)) carries secondary text, meta lanes, and quiet labels.
-- **Rule** (oklch(31% 0.02 250)) and **Rule Strong** (oklch(48% 0.025 250)): The 1px hairlines that divide strips, rows, panels, and the nav bar. **Rule Faint** (oklch(95% 0.01 240 / 0.07)) is the measuring-ground lane hairline. **Night Scrim** (oklch(12% 0.02 250 / 0.88)) backs overlays such as the menu.
-- **Day Surface** (oklch(90% 0.012 240)), **Day Ink** (oklch(16% 0.02 250)), **Day Dim** (oklch(42% 0.02 250)), **Day Amber** (oklch(44% 0.16 75)): The white-day close band and its inks; the mail panel inside the band stays on the night tokens.
-
-### Named Rules
-
-**The Blue-Tinted Neutral Rule.** Neutrals are tinted toward the trace hue (240-250); no surface is a pure absolute black or white.
-
-**The Accent-Is-A-Rule Rule.** Amber paints lines (2-3px rules, sweeps, small status text), not large surfaces. If amber fills an area, it is wrong.
+- **Night / Night 2 / Night line** (`#0F111B`, `#181B29`, `#2E3245`): dark grounds for Signal, footer, README drop, boot, menu scrim, Easter-egg cards.
+- **Night ink / Night dim** (`#F3EFE4`, `#A8AAB6`): text and meta on night ground (always set explicitly with the background).
 
 ## Typography
 
-**Display Font:** Archivo (with ui-sans-serif, sans-serif fallback), loaded heavy at 700-900
-**Body Font:** Archivo (with system-ui, sans-serif fallback), loaded regular at 400-600
-**Label/Mono Font:** JetBrains Mono (with monospace fallback), figures, code, and logs only
-
-**Character:** One grotesk does every verbal job at two weights; the mono is an outlier instrument voice, not a second text face. Display is uppercase at stage scale with tight tracking in the hero, and sentence-case heavy at chapter and case scale.
+**Display / Body:** Bricolage Grotesque (`--font-bricolage` → `--font-display`, `--font-body`), loaded from `next/font/google`.
+**Serif emphasis:** Instrument Serif italic (`--font-instrument` → `--font-serif`).
+**Figures / code:** JetBrains Mono (`--font-jetbrains` → `--font-outlier`, `--font-mono`).
 
 ### Hierarchy
 
-- **Display** (900, clamp(2.75rem, 5vw + 1rem, 5.25rem), line-height 1, letter-spacing -0.02em): Stage-scale headings. The hero head sets clamp(44px, 5.2vw, 76px) at 900 uppercase; chapter titles clamp(40px, 7vw, 104px) at 800; case names clamp(44px, 8vw, 110px) at 900; the footer tagline clamp(52px, 12vw, 190px) at 900.
-- **Headline** (700, clamp(2rem, 2.5vw + 1rem, 3.5rem), line-height 1.05): Section headings (the `--text-section` step).
-- **Title** (700, clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem), line-height 1.2): Subsection heads, including case block heads above their hairline rule.
-- **Body** (400, 1rem, line-height 1.65): Reading text. Leads use `--text-lead` (clamp(1.125rem, 0.35vw + 1rem, 1.375rem)) capped near 38ch in the hero; case paragraphs run 17px capped at 66ch.
-- **Label** (400, 0.875rem, line-height 1.45): Small UI labels, meta lanes, and footnotes, set in the body face, sentence case, untracked. The legacy `.mono` class name now sets this body-face label style.
-- **Figure** (JetBrains Mono, tabular-nums): Numbers with proof attached: stat figures (clamp(48px, 9vw, 140px), line-height 0.9), case numbers (clamp(40px, 6vw, 96px), line-height 0.9), boot and event logs, README code, and the mailto field.
+- **Hero display** (`--text-display`, clamp(3.5rem, 7vw + 0.25rem, 7rem), weight 800, line-height 0.92, letter-spacing -0.045em): "Tackling the *stride*." where *stride* is Instrument Serif italic in cobalt.
+- **Section titles** (`--text-section`, clamp(2.6rem, 5.5vw + 0.5rem, 5.75rem), line-height 0.95): chapter statements set at most 14ch.
+- **Lead** (`--text-lead`, clamp(1.2rem, 0.55vw + 1.05rem, 1.55rem)): hero lede, ambition title, case lede.
+- **Statements**: positioning copy at clamp(1.6rem, 2.4vw + 0.8rem, 2.9rem), one serif italic accent word per statement.
+- **Body**: 1.0625rem, line-height 1.62, max 65ch for bare paragraphs; case paragraphs at 64ch.
+- **Mono** (`--font-mono`): figures (stat values, case numbers), dates, event logs, plate headers, credential dates, README code.
 
 ### Named Rules
 
-**The Mono-Is-Figures-Only Rule.** JetBrains Mono carries figures, code, and logs. Words, labels, and navigation are set in Archivo; mono text that reads as prose is a defect.
+**The One-Accent-Word Rule.** Editorial emphasis is Instrument Serif italic in cobalt, one word per statement; headings are never italic, and display-size text is never set in accent colour.
 
-**The Heavy Display Rule.** The display slot is Archivo at 700-900 with -0.02em tracking. There is no lighter display voice.
+**The No-Eyebrow Rule.** Chapter markers are running heads (`ChapHead`: number, name, rule, note), never tracked uppercase kickers.
 
 ## Layout
 
-A single long page of semantic sections inside a `clamp(20px, 4vw, 64px)` page pad, with chapters capped at 1240px and case pages at 1100px. The theme container is 1440px on a 64px gutter with 32px column gaps; gutter and section gaps step down at 60rem and 40rem (144px section gap to 96px, then 72px). Section rhythm is generous and measured: 120px / 144px / 176px gaps, chapter padding clamp(48px, 9vh, 104px).
+Single long page of semantic sections capped at `--content-max` (1240px) with a `--pad-x` gutter (`clamp(20px, 4vw, 64px)`), stepping to 28px / 20px gutter and 32px / 14px column gap at 60rem / 40rem. Case pages cap at `--case-max` (1100px) and the 404 page shares that width. Section rhythm uses `--section-gap-s` (112px), `--section-gap` (144px), `--section-gap-l` (176px).
 
-The hero is a Stage: type on the left five columns and the dithered artwork contained inside its right-hand track and the hero padding, over faint channel lanes every 96px, minimum 100svh. Below 900px the hero and the two-column grids stack to one column and the artwork centers at its readable width. At 640px the stat, commit-counter, and footer columns go single-column; at 400px the nav sheds its buttons. Landscape phones, notch insets (safe-area padding on nav, hero, chapters, case, and menu), short-landscape caps, and coarse-pointer 44px targets are all part of the layout contract: every surface works from small phones to ultrawide, by touch or mouse.
+The hero is a two-column poster: copy on the left (dateline, headline, lede, primary + ghost actions, note) and the `stride-portrait` plate at 3:4 on the right with an acid-bordered circular `hand-orb` seal overlapping and a caption beneath. Below 980px it stacks, and short landscape viewports cap the hero plate height so the headline and actions stay in view.
+
+Chapters read in order: 00 Hero, 01 Who, 02 Work, 03 Commits, 04 Toolbox, 05 Log, 06 Life, 07 Signal, footer. `--z-*` tokens stack masthead (300), modal menu (400), toast (500), boot (800).
 
 ## Elevation & Depth
 
-Flat. The card shadow token is `none`, and depth is carried by tonal steps (night ground to raised panels to the lane scale), 1px hairline borders, and full inversion on hover and focus (ink surfaces with ground text). Nothing lifts, floats, or drops a shadow.
-
-### Named Rules
-
-**The Flat-By-Default Rule.** Surfaces are flat at rest. State change is shown by inversion and by the amber trace sweep, never by shadow.
+Paper surfaces are flat, separated by 1px ink or line rules. Only two things lift: the README drop (`box-shadow: 0 24px 48px` ink-mix over rows below, so rows never shift) and the menu overlay scrim. Dark plates (`.hero-plate`, `.who-plate`, `.log-plate`, `.life-stage`) are night grounds that frame 1-bit imagery.
 
 ## Shapes
 
-Square corners everywhere the eye lands: the card radius token is 0px, buttons and chips are bordered rectangles, and panels are hairline-bordered blocks with a filename heading row. The theme also defines a pill radius token, but the built surfaces stay square. Geometry is ruled, not rounded: 1px hairlines divide lanes, 2px amber traces sweep across hovered rows, and 3px amber rules sit under every proof figure. Artwork sits inside its framed track at the stage edge; the full border stays within the hero boundary.
+- **Plates and media**: `--radius-plate` (26px), 1px ink border.
+- **Controls**: pill radius (`--radius-pill`, 999px) for `.btn`, masthead buttons, outline buttons, and chips.
+- **Fields**: 12px radius, 1px line-strong border, cobalt focus border with 2px offset.
+- **Commit cells**: 3px radius squares in five cobalt/paper levels.
 
 ## Components
 
-### Buttons
+### Masthead
+Sticky paper strip, 1px ink bottom border, 64px min height plus safe-area inset, `.masthead-mark` handle with a cobalt square bullet, coordinates, then live IST clock, scroll percentage, Email link, Index button, and Motion toggle. Coordinates, clock, and percentage hide below 980px.
 
-- **Shape:** Square (0px radius), minimum 48px tall on primary actions, 44px minimum targets on coarse pointers.
-- **Primary:** Signal-ink block on the night ground with 0 20px padding and 600 weight; hover or focus raises it to lane-1 with an inset 2px amber ring. Every real control presses 1px down.
-- **Hover / Focus:** Instant inversion (ink field, ground text) and the amber focus outline (2px solid, 3px offset). No animated fills beyond the trace sweep.
-- **Secondary / Ghost:** Transparent with a 1px rule-strong border; hover or focus inverts to ink. Case links, the top button, and footer links follow the same bordered-rectangle, invert-on-hover pattern; disabled controls sit at 0.55 opacity.
+### Hero
+Poster layout described above. Dateline uses `/` separators in cobalt; primary action "See the work" scrolls to `#work`; ghost action "Résumé" links `/resume.pdf`. An acid offset block sits behind the portrait plate on paper.
 
-### Navigation
+### Plates
+`.plate` (paper-2, 1px ink border, 26px radius) with `.plate-head` (mono filename left, meta right, 1px ink bottom border) and `.plate-body` (24px padding, 20px on small screens). Used by `who.dat`, `principles`, `audit.log`, `events.log`, `certs`, `skills`, `mailto`, and case headers.
 
-- **Style:** Edge-aligned top bar fixed to the viewport top, 64px plus safe-area inset, night-ground fill, 1px rule bottom border, page-pad inline padding. Muted small buttons (minimum 44px tall, 2px 8px padding) invert to ink on hover, focus, or pressed. The meta lane carries live clock and coordinates text, hidden progressively on small screens.
+### Work rows and README drop
+Rows preserve the kept grid fields: `#num`, name, one-line, stack, year, status, Case/GitHub pill, plus the touch-only `Readme ▾ open` strip (hidden on hover-capable devices). Hover/focus-within inverts the row to ink with acid numeral and an acid Case pill. The README unfolds as an absolute night panel directly under the row, scroll capped at `min(480px, 62dvh)` with `overscroll-behavior: contain`; rendered README HTML keeps full-colour images and link styling. On touch (`@media (hover: none)`) the panel becomes an in-flow night card under the row instead of a hover overlay.
 
-### Cards / Containers
+### Statistics and case numbers
+Three-column `.stats` grids with top/bottom rules; values in JetBrains Mono clamp scale, unit line bold, label dim. Case pages reuse `.plate` for the lede, `Problem / Approach / Numbers / Limits, honestly / Links` blocks with `case-numbers` cards.
 
-- **Corner Style:** Square (0px).
-- **Background:** Night raised for panels; day-surface panels appear only inside the white-day close, where the mail panel deliberately stays night.
-- **Shadow Strategy:** None (see Elevation & Depth).
-- **Border:** 1px rule on every edge; the heading row splits filename left and meta right over a 1px rule, body padding 16px.
-- **Internal Padding:** 16px panel body; case number blocks pad clamp(20px, 4vh, 36px).
+### Life slideshow
+Four-photo client slideshow (`stride-classroom`, `stride-award`, `portrait-id`, `stride-portrait`) in a 16:9 night stage (4:3 on small phones), with Prev / Pause-Play / Next pill controls, a mono `01 / 04` counter, caption and credit line. Auto-advances every 5s; reduced motion disables auto-advance and the toggle, and the first slide loads eager while the rest are lazy.
 
-### Inputs / Fields
-
-- **Style:** The mailto field is the signature input: night-ground fill, 1px rule border, outlier mono at 14px (16px on small phones so iOS does not auto-zoom), minimum 48px tall, 10px padding, square corners.
-- **Focus:** The global amber focus outline at zero offset inside the field.
-- **Error / Disabled:** No error state is built; disabled controls dim to 0.55 opacity.
-
-### Signature Components
-
-- **Hero Visual Panel:** The Creation of Adam clip (muted looping MP4, grayscale poster frame, live 1-bit filter) in a hairline frame under the hero actions, with its own pause control; the dithered hand-orb sits framed inside its track opposite it.
-- **Stat and Case Figures:** Huge tabular mono values (stat clamp(48px, 9vw, 140px); case clamp(40px, 6vw, 96px)) each carrying a full-width 3px amber rule directly beneath the glyphs, then unit and label in body-face small text. The rule is part of the figure, never decoration beside it.
-- **Work Row and README Dropdown:** Index rows in a named grid (number, name, line, meta, status, case link) separated by hairlines. Hover or focus-within inverts the row to ink and sweeps the 2px amber trace along its bottom edge (scaleX, 220ms ease-out). The README unfolds as an absolute black panel beneath the hovered row (night-ground fill, 1px ink border, scroll capped at min(480px, 62dvh)) so rows below never shift; on touch devices a full-width tap strip unfolds the same panel instead of hover. The case link stays legible in both states.
-- **Section Foot Folios:** A dim small line at the foot of the proof sections states its source and freshness (the résumé-and-repos line, the GitHub sync line, the cache and snapshot line). It is the receipt under each channel, set in the body face at label size.
-- **Signal Close:** The white-day band (day-surface, day-ink text, day-amber status) contains the index rows, the email line, and the night mailto panel. Rows invert to day-ink on hover. The mast footer follows with its stage-scale tagline, three link columns, and top button.
+### Signal, footer, overlays
+Signal and footer share the night ground. Signal holds the closing CTA, large email link with copy button, five-row numbered social index, a paper `mailto` plate (`#mailto-subject`, `#mailto-body`, no backend), and the degree status line. The footer is a colophon: tagline, chapters/cases/status columns, copyright, serif quote with acid italic "I am", and back-to-top. Menu overlay, Easter-egg cards, boot preloader (night canvas wipe, mono log), and the 404 page follow the same tokens.
 
 ## Do's and Don'ts
 
 ### Do:
-
-- **Do** build on the blue-tinted night tokens (`night-ground`, lane scale, signal-ink) and keep amber as rules and sweeps under figures.
-- **Do** set every proof figure in JetBrains Mono with tabular numbers, with its 2-3px amber rule attached.
-- **Do** set labels, navigation, and prose in Archivo; reserve mono for figures, code, and logs.
-- **Do** keep surfaces square, flat, and hairline-divided; show state by inversion, not shadow.
-- **Do** support every width by touch and mouse, with 44px coarse-pointer targets, safe-area insets, instant amber focus rings, and reduced-motion fallbacks that still the marquee, blink, and reveals.
-- **Do** open the README in an absolute panel that never shifts the rows beneath it, by hover on capable devices and by tap strip on touch.
-- **Do** keep the visible identity to the handle; the legal name lives only in invisible JSON-LD metadata and no phone number ever appears on the site.
+- **Do** keep every colour, font, radius, duration, and layer in `tokens.css` (`@theme static`); reference tokens only.
+- **Do** keep site imagery 1-bit dithered PNGs inside plates, with manifest dimensions on every image.
+- **Do** keep the README drop full-colour on its night panel, capped at `min(480px, 62dvh)`, contained overscroll, and tap-accessible.
+- **Do** show content without JavaScript; reveals never hide content at rest.
+- **Do** keep the visible identity to the handle; the legal name lives only in JSON-LD, and the phone number never appears.
+- **Do** keep "B.Tech in Artificial Intelligence & ML" as the degree wording everywhere.
+- **Do** support coarse pointers (44px targets, 16px inputs), safe-area insets, short landscape, and `prefers-reduced-motion`.
 
 ### Don't:
-
-- **Don't** paint large surfaces amber, cyan, or any second chromatic fill; cyan-trace is a defined token, not an applied accent on the built surfaces.
-- **Don't** set words in JetBrains Mono, and don't track small labels into uppercase eyebrows; labels are body-face, sentence case, untracked.
-- **Don't** add drop shadows, rounded cards, or pill shapes; the radius token is 0px and the shadow token is none.
-- **Don't** detach the amber rule from its figure, or publish a figure with no source line beneath its section.
-- **Don't** put the legal name or a phone number in any visible surface.
-- **Don't** let the README panel, marquee, or reveal motion survive a reduced-motion setting.
+- **Don't** add eyebrows or tracked uppercase labels, uppercase text-transform, or positive letter-spacing on small text.
+- **Don't** use gradient text, purple-blue gradients, side-stripe borders, or `transition: all`.
+- **Don't** fill more than one button recipe at rest or put accent fills on viewport-scale surfaces.
+- **Don't** add card-in-card nesting, OS-window chrome, or drop shadows on flat paper surfaces.
+- **Don't** invent metrics or add projects hidden by `HIDDEN_REPOS` (WHITEJACK5, RAG-BASICS, ML_PROJECT, PROJECT-A, WHITE-COLLARS, DYNAMIC-QR).

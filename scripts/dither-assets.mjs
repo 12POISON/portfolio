@@ -1,10 +1,9 @@
-// 1-BIT RENAISSANCE asset pipeline.
-// raw/ personal photos → Bayer 8×8 ordered dithering → true 1-bit PNG + AVIF in public/d/
-// Also writes src/data/asset-manifest.json (exact sizes for CLS-safe <img>).
-// portrait-id.jpg: prints the owner's legal name at the bottom — that band is
-// cropped off automatically (no name anywhere on the site, by design).
+// Late Edition asset pipeline — the hand-orb hero seal only.
+// raw/hand-orb.jpg → Bayer 8×8 ordered dithering → true 1-bit PNG + AVIF in public/d/
+// Merges into src/data/asset-manifest.json (exact sizes for CLS-safe <img>).
+// The four photography plates are produced by scripts/dither-stride.mjs.
 // Run: `npm run assets`
-import { mkdirSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import sharp from "sharp";
 
 // Bayer 8×8 ordered-dithering matrix (values 0..63 → threshold /64)
@@ -20,11 +19,6 @@ const BAYER = [
 ];
 
 const JOBS = [
-  { in: "raw/portrait-field.png", name: "portrait-field", w: 860 }, // (unused since rev.2 — kept for rollback)
-  { in: "raw/portrait-id.jpg", name: "portrait-id", w: 620, cropBottom: 0.16 }, // name band cropped
-  { in: "raw/life-concert.png", name: "life-concert", w: 760 },
-  { in: "raw/life-street.jpg", name: "life-street", w: 760 },
-  { in: "raw/life-mirror.jpg", name: "life-mirror", w: 760 },
   // hero orb: source is already 1-bit dithered — never re-contrast it; 2× nearest upscale keeps pixels hard
   { in: "raw/hand-orb.jpg", name: "hand-orb", w: 1440, normalise: false, upscale: true },
 ];
@@ -32,19 +26,15 @@ const JOBS = [
 mkdirSync("public/d", { recursive: true });
 mkdirSync("src/data", { recursive: true });
 
-const manifest = {};
+const manifestPath = "src/data/asset-manifest.json";
+const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : {};
 
 for (const job of JOBS) {
   if (!existsSync(job.in)) {
     console.warn(`!! missing ${job.in} — skipped (drop the photo into raw/ and re-run)`);
     continue;
   }
-  let img = sharp(job.in).rotate(); // respect EXIF orientation
-  if (job.cropBottom) {
-    const meta = await img.metadata();
-    const cut = Math.max(0, Math.floor((meta.height ?? 0) * job.cropBottom));
-    img = img.extract({ left: 0, top: 0, width: meta.width, height: (meta.height ?? 0) - cut });
-  }
+  const img = sharp(job.in).rotate(); // respect EXIF orientation
   // grayscale, optional auto contrast, sRGB-linear-ish → single-channel raw bytes
   let pipe = img.resize({
     width: job.w,
@@ -81,5 +71,5 @@ for (const job of JOBS) {
   );
 }
 
-writeFileSync("src/data/asset-manifest.json", JSON.stringify(manifest, null, 2));
+writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 console.log("manifest → src/data/asset-manifest.json");

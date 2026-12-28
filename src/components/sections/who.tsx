@@ -2,106 +2,121 @@ import ChapHead from "@/components/bits/chap-head";
 import CountUp from "@/components/bits/count-up";
 import DitherImg from "@/components/bits/dither-img";
 import Em from "@/components/bits/em";
-import Win from "@/components/bits/win";
+import Plate from "@/components/bits/plate";
 import { AMBITIONS, OWNER } from "@/lib/content";
 
-// 01 — WHO: three positioning sentences, the ID window (name band cropped in
-// the pipeline), then ONE ambition and the compact formal record — the
-// who.dat window is sized to the portrait, not the other way round.
+// 01 — WHO: three positioning statements set large, the hackathon-floor
+// portrait with its credit, then the compact formal record, four principles
+// and three honest figures.
 
 export default function Who() {
   return (
     <section data-chapter="who" id="who" className="chapter who" aria-label="who">
-      <div className="who-statements">
-        {OWNER.positioning.map((s, i) => (
-          <p key={i} className="statement serif" data-reveal>
-            <Em text={s} />
-          </p>
-        ))}
-      </div>
+      <div className="wrap">
+        <ChapHead num="01" title="Who" note={OWNER.handle} />
 
-      <div className="who-grid">
-        <div className="who-portrait" data-reveal>
-          <Win title="" meta="">
-            <DitherImg
-              name="portrait-id"
-              alt="dithered 1-bit ID-style portrait"
-              className="who-img"
-            />
-          </Win>
+        <h2 className="chapter-title" data-reveal>
+          The person behind the numbers.
+        </h2>
+
+        <div className="who-statements">
+          {OWNER.positioning.map((s, i) => (
+            <p key={i} className="statement" data-reveal>
+              <Em text={s} />
+            </p>
+          ))}
         </div>
 
-        <div className="who-right">
-          <Win title="who.dat">
-            <p className="mono win-sec">Ambition</p>
-            <ol className="principles principles-sm">
-              <li className="principle">
-                <span className="mono principle-id">{AMBITIONS[0].id}</span>
-                <span className="principle-t serif">{AMBITIONS[0].t}</span>
-                <span className="mono principle-d">{AMBITIONS[0].d}</span>
-              </li>
-            </ol>
+        <div className="who-grid">
+          <figure className="who-figure" data-reveal>
+            <div className="who-plate">
+              <DitherImg
+                name="portrait-id"
+                alt="1-bit dithered photo of students gathered around a laptop on a hackathon floor"
+                className="who-img"
+                sizes="(max-width: 900px) 100vw, 560px"
+              />
+            </div>
+            <figcaption className="who-caption">
+              Hackathon floor, students around a laptop. Photo: Photo Circle RAIT.
+            </figcaption>
+          </figure>
 
-            <div className="edu-div" aria-hidden="true" />
+          <div className="who-sheet" data-reveal>
+            <Plate title="who.dat" meta="Record 01">
+              <div className="who-block">
+                <span className="who-label">Ambition</span>
+                <div className="ambition">
+                  <span className="ambition-id mono">{AMBITIONS[0].id}</span>
+                  <div>
+                    <p className="ambition-t">{AMBITIONS[0].t}.</p>
+                    <p className="ambition-d">{AMBITIONS[0].d}</p>
+                  </div>
+                </div>
+              </div>
 
-            <p className="mono win-sec">Education</p>
-            <dl className="edu">
-              <div className="edu-row">
-                <dt className="mono">Institute</dt>
-                <dd className="edu-v serif">{OWNER.education.school}</dd>
-              </div>
-              <div className="edu-row">
-                <dt className="mono">Program</dt>
-                <dd className="edu-v serif">B.Tech · Artificial Intelligence &amp; ML</dd>
-              </div>
-              <div className="edu-row">
-                <dt className="mono">Span</dt>
-                <dd className="edu-v mono edu-strong">{OWNER.education.span}</dd>
-              </div>
-              <div className="edu-row">
-                <dt className="mono">GPA</dt>
-                <dd className="edu-v mono edu-strong">{OWNER.education.gpa}</dd>
-              </div>
-              <div className="edu-row">
-                <dt className="mono">Campus</dt>
-                <dd className="edu-v serif">{OWNER.education.place}, IN</dd>
-              </div>
-            </dl>
+              <div className="who-div" aria-hidden="true" />
 
-            <p className="mono who-count">No pause. The degree is the floor</p>
-          </Win>
-        </div>
-      </div>
+              <div className="who-block">
+                <span className="who-label">Education</span>
+                <dl className="edu">
+                  <div className="edu-row">
+                    <dt>Institute</dt>
+                    <dd>{OWNER.education.school}</dd>
+                  </div>
+                  <div className="edu-row">
+                    <dt>Program</dt>
+                    <dd>B.Tech in Artificial Intelligence &amp; ML</dd>
+                  </div>
+                  <div className="edu-row">
+                    <dt>Span</dt>
+                    <dd className="mono edu-strong">{OWNER.education.span}</dd>
+                  </div>
+                  <div className="edu-row">
+                    <dt>GPA</dt>
+                    <dd className="mono edu-strong">{OWNER.education.gpa}</dd>
+                  </div>
+                  <div className="edu-row">
+                    <dt>Campus</dt>
+                    <dd>{OWNER.education.place}, IN</dd>
+                  </div>
+                </dl>
+              </div>
 
-      <div className="who-stats" data-reveal>
-        {OWNER.stats.map((s) => (
-          <div className="stat" key={s.unit}>
-            <span className="stat-v mono">
-              <CountUp value={s.v} decimals={s.decimals} />
-            </span>
-            <span className="stat-u mono">{s.unit}</span>
-            <span className="stat-l mono">{s.label}</span>
+              <p className="who-count">No pause. The degree is the floor.</p>
+            </Plate>
           </div>
-        ))}
-      </div>
-      <p className="mono who-foot" data-reveal>
-        * From résumé and public repos, as of {OWNER.as_of}
-      </p>
+        </div>
 
-      <div className="who-principles" data-reveal>
-        <Win title="principles.txt" meta="Read-only">
-          <ol className="principles">
-            {OWNER.principles.map((p) => (
-              <li key={p.id} className="principle">
-                <span className="mono principle-id">{p.id}</span>
-                <span className="principle-t serif">{p.t}</span>
-                <span className="mono principle-d">{p.d}</span>
-              </li>
-            ))}
-          </ol>
-        </Win>
+        <div className="stats who-stats" data-reveal>
+          {OWNER.stats.map((s) => (
+            <div className="stat" key={s.unit}>
+              <span className="stat-v mono">
+                <CountUp value={s.v} decimals={s.decimals} />
+              </span>
+              <span className="stat-u">{s.unit}</span>
+              <span className="stat-l">{s.label}</span>
+            </div>
+          ))}
+        </div>
+        <p className="foot-note" data-reveal>
+          * From résumé and public repos, as of {OWNER.as_of}.
+        </p>
+
+        <div className="who-principles" data-reveal>
+          <Plate title="principles" meta="Four working rules">
+            <ol className="principles">
+              {OWNER.principles.map((p) => (
+                <li key={p.id} className="principle">
+                  <span className="principle-id mono">{p.id}</span>
+                  <span className="principle-t">{p.t}</span>
+                  <span className="principle-d">{p.d}</span>
+                </li>
+              ))}
+            </ol>
+          </Plate>
+        </div>
       </div>
-      <ChapHead num="01" title="Who" note={OWNER.handle} />
     </section>
   );
 }

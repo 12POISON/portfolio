@@ -26,7 +26,7 @@
 3. Fraud graphs, calibrated credit risk, citation-grounded retrieval — all of it
    built while tackling the stride.
 
-Tagline (appears as text on the site): TACKLING THE STRIDE.
+Tagline (appears as text on the site): Tackling the stride.
 
 ## Principles
 
@@ -92,6 +92,7 @@ BOCW benefit tracking.
   PowerShell)
 - ml: scikit-learn, XGBoost, LightGBM, SHAP, MLflow, Evidently (explored:
   PyTorch, TensorFlow, Keras, NetworkX, Pandas, NumPy)
+- llm: LangChain, LangGraph, Vector DBs
 - backend: FastAPI, Flask, Node.js, PostgreSQL, MongoDB (explored: Express,
   Spring, SQLite, Supabase, Firebase, Neo4j, Prisma, OpenStack, Apache Tomcat,
   Apache Maven)
@@ -110,11 +111,13 @@ BOCW benefit tracking.
 
 ## About this site
 
-- Theme: "1-Bit Renaissance" — everything (photos included) is 1-bit black/white
-  Bayer 8×8 dithered; OS-window chrome as the framing device; Swiss-style mono
-  annotations; one liquid-chrome WebGL object rendered in true 1-bit.
+- Theme: "Late Edition" — a newspaper/print editorial world: warm paper ground,
+  midnight ink, one broadcast cobalt accent, acid highlighter, night grounds for
+  Signal and the footer. Display and body are Bricolage Grotesque, emphasis is
+  Instrument Serif italic, figures and code are JetBrains Mono. Every site photo
+  is pre-dithered 1-bit (Bayer 8×8) PNG inside paper plates; the live GitHub
+  README drop and the LIFE slideshow keep their own rules.
 - Stack: Next.js 15 + React 19 + TypeScript; GSAP (centrally managed timelines),
-  Framer Motion (micro-interactions only), anime.js (text), ogl WebGL shaders,
-  Lenis smooth scroll.
+  Framer Motion (micro-interactions only), ogl WebGL boot wipe, Lenis smooth scroll.
 - Easter eggs (for humans, harmless to crawlers): typing "whitejack5",
   the Konami code, "333", "poison", triple-clicking the HUD clock.

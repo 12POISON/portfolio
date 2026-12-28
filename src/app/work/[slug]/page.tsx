@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Win from "@/components/bits/win";
+import Plate from "@/components/bits/plate";
 import { PROJECTS } from "@/lib/content";
 
 // /work/[slug] — case pages: PROBLEM → APPROACH → NUMBERS → LIMITS → LINKS.
@@ -33,26 +33,24 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
   return (
     <article className="case" data-chapter="work">
-      <p className="mono" style={{ marginBottom: 16 }}>
-        <Link href="/" data-hover className="footer-link">
+      <p className="case-top">
+        <Link href="/" data-hover className="case-back">
           Back to index
         </Link>
       </p>
 
       <header className="case-head">
-        <span className="mono" style={{ color: "var(--ink-dim)" }}>
-          #{p.num}
-        </span>
-        <h1 className="case-name serif">{p.name}</h1>
-        <span className="mono" style={{ color: "var(--ink-dim)" }}>
+        <span className="case-num mono">#{p.num}</span>
+        <h1 className="case-name">{p.name}</h1>
+        <span className="case-meta">
           {p.year}, {p.status ?? "Shipped"}
         </span>
       </header>
 
       <div className="case-block" data-reveal>
-        <Win title={`${p.slug}.case`} meta={p.stack}>
-          <p className="case-p">{p.line}</p>
-        </Win>
+        <Plate title={`${p.slug}.case`} meta={p.stack}>
+          <p className="case-p case-lede">{p.line}</p>
+        </Plate>
       </div>
 
       <section className="case-block">
@@ -77,9 +75,9 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
         <h2 className="case-h">Numbers</h2>
         <div className="case-numbers">
           {cs.numbers.map((n) => (
-            <div key={n.k}>
+            <div className="case-num-item" key={n.k}>
               <span className="case-num-v mono">{n.v}</span>
-              <span className="case-num-k mono">{n.k}</span>
+              <span className="case-num-k">{n.k}</span>
             </div>
           ))}
         </div>
@@ -87,7 +85,7 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
 
       <section className="case-block">
         <h2 className="case-h">Limits, honestly</h2>
-        <ul className="case-limits" style={{ paddingLeft: 16 }}>
+        <ul className="case-limits">
           {cs.limits.map((t, i) => (
             <li key={i} data-reveal>
               {t}
@@ -99,31 +97,33 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
       <section className="case-block">
         <h2 className="case-h">Links</h2>
         <div className="case-links">
-          <a className="case-link mono" data-hover href={p.repo} target="_blank" rel="noreferrer">
+          <a className="case-link" data-hover href={p.repo} target="_blank" rel="noreferrer">
             Repository
           </a>
           {p.demo ? (
-            <a className="case-link mono" data-hover href={p.demo} target="_blank" rel="noreferrer">
+            <a className="case-link" data-hover href={p.demo} target="_blank" rel="noreferrer">
               Live demo
             </a>
           ) : null}
           {p.site ? (
-            <a className="case-link mono" data-hover href={p.site} target="_blank" rel="noreferrer">
+            <a className="case-link" data-hover href={p.site} target="_blank" rel="noreferrer">
               Site
             </a>
           ) : null}
-          <a className="case-link mono" data-hover href="/resume.pdf" target="_blank" rel="noreferrer">
+          <a className="case-link" data-hover href="/resume.pdf" target="_blank" rel="noreferrer">
             Résumé
           </a>
         </div>
       </section>
 
-      <nav className="case-nav mono" aria-label="project navigation">
-        <Link href={`/work/${prev.slug}`} data-hover>
-          {prev.name}
+      <nav className="case-nav" aria-label="project navigation">
+        <Link className="case-nav-link" href={`/work/${prev.slug}`} data-hover>
+          <span className="case-nav-dir">Previous</span>
+          <span className="case-nav-name">{prev.name}</span>
         </Link>
-        <Link href={`/work/${next.slug}`} data-hover>
-          {next.name}
+        <Link className="case-nav-link case-nav-next" href={`/work/${next.slug}`} data-hover>
+          <span className="case-nav-dir">Next</span>
+          <span className="case-nav-name">{next.name}</span>
         </Link>
       </nav>
     </article>

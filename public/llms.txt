@@ -7,7 +7,7 @@
 
 ## Identity
 - Handle: WHITEJACK5 (public identity; visible site intentionally shows no name)
-- This site: 1-bit monochrome, dithered-imagery brutalist editorial
+- This site: "Late Edition", newspaper/print editorial on warm paper, midnight ink, cobalt accent, acid highlighter; 1-bit dithered photos in paper plates
 - Tags: applied-ai, ml-systems, fraud-detection, full-stack, nextjs, fastapi
 
 ## Key work (verified numbers)
